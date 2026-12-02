@@ -4328,6 +4328,70 @@
    "package": "com.shortdrama.episodes.watch.love.story.tv",
    "review": "The short-drama app climbing fastest this week — ReelDrama: AI Drama Series, from サウズヒロ (original productions by VTN Global), came out 11 days ago and already has 58,000 installs with a 4.5-star rating from 106 reviews, updated on Nov 23, 2026, and ranked No. 7 in Top New Free Overall in Portugal. It serves original short drama series in episodes just a few minutes long, with a picture-in-picture floating window so the story keeps playing while you use other apps, plus a watchlist and full history so you never lose your place. Pros: genuinely quick episodes for short gaps in the day, a handy PiP player, and a light 64.8 MB download rated for everyone. Cons: only 106 ratings so far, so it is still proving itself; ads interrupt free viewing; and the developer has a thin track record on the Play Store. Best for Pakistani drama fans who want short vertical dramas on the go — try the free episodes first before paying for anything.",
    "slug": "reeldrama-ai-drama-series"
+  },
+  {
+   "category": "entertainment",
+   "developer": "Kara Small Opal",
+   "features": [
+    "Short drama episodes you can finish in a few minutes",
+    "Romance, suspense, revenge and family stories for every mood",
+    "Made for short gaps in the day — no long episodes to commit to",
+    "Free to watch with ads, runs on Android 7.0 and up",
+    "Light 57.3 MB download, rated Medium Maturity",
+    "Ranked No. 2 in Top New Free Entertainment in Portugal"
+   ],
+   "name": "Flash TV Pro",
+   "package": "com.flashtv.media.pro",
+   "review": "The short-drama app climbing fastest this week — Flash TV Pro, from Kara Small Opal, came out in November 2026 and already has 96,000 installs with a 4.7-star rating from 1,863 reviews, updated on Nov 24, 2026, and ranked No. 2 in Top New Free Entertainment in Portugal. It serves bite-size romance, suspense, revenge and family dramas made for the gaps in your day — a sweet romance on the way home, a suspenseful secret after a long day — with no long episodes to commit to. Pros: genuinely quick episodes that fit short breaks, stories for every mood, and a light 57.3 MB download that runs on Android 7.0 and up. Cons: only 1,863 ratings so far, so it is still proving itself; ads interrupt free viewing; and the same developer also runs Flash TV, a near-identical app, so check you are installing the Pro edition. Best for Pakistani drama fans who want short vertical stories on the go — try the free episodes first before paying for anything.",
+   "slug": "flash-tv-pro"
+  },
+  {
+   "category": "entertainment",
+   "developer": "JigsawInvest",
+   "features": [
+    "Short vertical drama episodes built for mobile viewing",
+    "Romance, betrayal and comeback revenge stories, plus hidden-identity suspense",
+    "Personalised recommendations that learn what you like",
+    "Resume playback so you pick up right where you left off",
+    "Free to watch with ads, runs on Android 7.0 and up",
+    "Ranked No. 2 in Top New Free Entertainment in Saudi Arabia"
+   ],
+   "name": "Glint Reels Pro",
+   "package": "com.glintreels.shortdrama.pro",
+   "review": "Another short-drama app rising fast — Glint Reels Pro, from JigsawInvest, came out in November 2026 and already has 50,000 installs with a 4.9-star rating from 1,036 reviews, updated on Nov 23, 2026, and ranked No. 2 in Top New Free Entertainment in Saudi Arabia. Its library is built around four hooks — romantic reunions, betrayal and revenge comebacks, hidden-identity suspense and personalised picks — with resume playback so a story waits exactly where you left it. Pros: a strong 4.9-star score from early viewers, stories paced for short mobile sessions, and a light 51 MB download that runs on Android 7.0 and up. Cons: one early review says ads interrupt almost every episode, only 1,036 ratings so far, and the developer is new with a thin track record — the same dev also runs the base Glint Reels app. Best for Pakistani viewers who love fast, emotional mini-dramas and can live with the ads.",
+   "slug": "glint-reels-pro"
+  },
+  {
+   "category": "social",
+   "developer": "Luis Carbajal Saldana",
+   "features": [
+    "Turn your own videos and photos into animated WhatsApp stickers in a few taps",
+    "One-tap background removal for clean photo cutouts",
+    "Add text with colours, sizes and outlines, then frame with drag and zoom",
+    "Build packs of 1 to 30 stickers and add them to WhatsApp in one tap",
+    "Community library with thousands of stickers across 18 categories",
+    "Private by default, no watermark, no account needed just to create"
+   ],
+   "name": "TTStickers: Animated WASticker",
+   "package": "pro.ttstickers.app",
+   "review": "The sticker maker WhatsApp users are adopting fastest — TTStickers: Animated WASticker, from Luis Carbajal Saldana, came out in November 2026 and already has 360,000 installs with a 4.3-star rating from 3,958 reviews, updated on Nov 28, 2026, and ranked No. 1 in Top New Free Overall in Saudi Arabia. It turns your own videos and photos into animated WhatsApp stickers in a few taps — trim the moment, remove the background in one tap, add text, then drop the pack straight into WhatsApp — plus a community library of thousands of stickers across 18 categories, from memes to football. Pros: truly free to create with no watermark on your stickers, private by default with no account needed just to make stickers, and a light 55.1 MB download on Android 7.0 and up. Cons: ads appear outside the editor, animated stickers carry no sound, community pack quality varies, and the developer is a new account. Best for Pakistani WhatsApp users who want their own face, pet or friends as stickers instead of the same old packs.",
+   "slug": "ttstickers-animated-wasticker"
+  },
+  {
+   "category": "gaming",
+   "developer": "Dave Studio",
+   "features": [
+    "Walk uncharted grid dungeons one tile at a time — every move costs food",
+    "Build the perfect backpack: fit and merge weapons and armour like a puzzle",
+    "Lead Mika and a 4-hero party against the final boss",
+    "Shops on every floor let you pick the gear you want — no praying to RNG",
+    "Endless dungeon modes plus Blood Arena PvP decided by party and backpack",
+    "Idle rewards and full voice dialogue, rated Low Maturity"
+   ],
+   "name": "Mika: Dungeon Backpacker",
+   "package": "com.davestudio.mika",
+   "review": "The highest-rated new dungeon game of the week — Mika: Dungeon Backpacker, from Dave Studio, came out in September 2026 and already has 320,000 installs with a 4.8-star rating from 15,242 reviews, updated on Nov 21, 2026, and ranked No. 2 in Top Free Simulation in South Korea. You walk grid dungeons one tile at a time in the world of Stonia, where every move costs food — scour each floor for loot, save your rations for the boss, and pack your backpack like a puzzle, merging identical weapons into legendary gear. Pros: a fresh backpack-inventory twist on dungeon crawling, full voice dialogue with a cute art style, and idle rewards that respect short sessions. Cons: the 280 MB download is heavy, some reviewers call the combat shallow and mostly automatic, the haptics cannot be switched off, and the interface text runs small on phones. Best for Pakistani players who love dungeon crawlers and inventory puzzles and have room to spare on their phone.",
+   "slug": "mika-dungeon-backpacker"
   }
  ],
  "categories": [
@@ -4614,6 +4678,12 @@
    "excerpt": "Slow evenings, load-shedding breaks and long bus rides — these calm games are the antidote to stressful days.",
    "slug": "best-cozy-relaxing-games-pakistan-2026",
    "title": "Best Cozy & Relaxing Games in Pakistan 2026"
+  },
+  {
+   "content": "1. Flash TV Pro \\u2014 the fastest-climbing short-drama app of the week: bite-size romance, suspense and revenge stories for short breaks. Our review: /apps/flash-tv-pro/.\\n2. Glint Reels Pro \\u2014 another fast-rising vertical drama app, rated 4.9 stars from its first thousand reviewers, with resume playback. Our review: /apps/glint-reels-pro/.\\n3. TTStickers: Animated WASticker \\u2014 turn your own videos and photos into animated WhatsApp stickers, free and with no watermark. Our review: /apps/ttstickers-animated-wasticker/.\\n4. Mika: Dungeon Backpacker \\u2014 a 4.8-star grid dungeon crawler where your backpack is the puzzle: fit and merge gear, then take on the final boss. Our review: /apps/mika-dungeon-backpacker/.\\n5. All four are free on the Google Play Store \\u2014 install only from the official listing linked on each review page, never from APK sites. Check the cons in each review before installing: ads, in-app purchases and new-app bugs are called out honestly.\\n",
+   "excerpt": "Flash TV Pro, Glint Reels Pro, TTStickers and Mika: Dungeon Backpacker \\u2014 the four new Android apps worth installing in Pakistan this December.",
+   "slug": "best-new-android-apps-december-2026",
+   "title": "Best New Android Apps in Pakistan \\u2014 December 2026"
   }
  ]
 }
