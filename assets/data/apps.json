@@ -4456,6 +4456,70 @@
    "package": "com.rabbits.rabbitscam",
    "review": "The pro camera app made for creators — Rabbit Cam, from RabbitFilms in Brazil, came out on Nov 21, 2026 with 1,000+ installs and no Play rating yet, so it is brand new. It puts a physical camera panel on your phone: manual ISO, shutter, white balance and shutter angle, 4K video at 24 to 60 fps, slow motion at 120 and 240 fps, a 10-bit log profile with your own .cube LUTs, RAW (DNG) photos and WAV audio up to 96 kHz, plus zebras, focus peaking and a histogram to monitor the shot — and a second phone can even act as a wireless monitor. Pros: proper manual control at a cheap $5.99 a year after a 3-day trial, video, photo and audio in one app, and monitoring tools most phone cameras hide. Cons: recording needs the subscription once the trial ends, there is no Play rating yet to judge it by, and the developer warns long 4K clips can overheat phones. Best for Pakistani creators, wedding and event shooters who want real manual control from their phone.",
    "slug": "rabbit-cam"
+  },
+  {
+   "category": "entertainment",
+   "developer": "Holy Water Limited",
+   "features": [
+    "80+ exclusive original short dramas, with new episodes every week",
+    "Billionaire romance, werewolf, mafia, BL/GL and K-drama-style stories in vertical HD",
+    "Every series free to start \\u2014 no card needed for the first episode",
+    "Download episodes and watch offline when the signal drops",
+    "Daily rewards unlock free drama and premium episodes",
+    "Smart feed learns your taste and suggests new series"
+   ],
+   "name": "My Drama - Short Dramas Stream",
+   "package": "com.dashdramas",
+   "review": "The Webby-winning short-drama app \\u2014 My Drama, from Holy Water Limited, won the Webby Award 2025 for Best Streaming Service and has passed 11 million installs with a 4.2-star rating. It serves complete stories in short vertical episodes \\u2014 billionaire and CEO romance, werewolf passion, mafia intrigue, BL and GL love stories and K-drama-style dorama \\u2014 with 80+ exclusive originals and new episodes every week, all free to start with no card needed. Episodes stream in crisp 1080p, download for offline watching, and a smart feed keeps finding series to match your taste. Pros: a huge free-to-start library with a new episode pipeline every week, offline downloads for commutes and load-shedding, and daily rewards that unlock premium episodes without paying. Cons: the full library sits behind VIP unlocks, the catalogue leans almost entirely on romance tropes, and short episodes mean a full story can take many sittings. Best for Pakistani viewers who love fast, emotional mini-dramas in English and want a free, legal alternative to scrolling random clips.",
+   "slug": "my-drama-short-dramas-stream"
+  },
+  {
+   "category": "lifestyle",
+   "developer": "Rasmus Lantz",
+   "features": [
+    "Build a 24 or 25-day digital Advent calendar as a personal gift",
+    "Hide a letter, memory, photo, video, audio clip, PDF, link or personal voucher behind each door",
+    "Ten visual collections to style the calendar your way",
+    "Share with a link or QR code, with an optional PIN for privacy",
+    "Doors open on the date and time you set, in the time zone you pick",
+    "Receiving a calendar is free, and you can start a draft without signing up"
+   ],
+   "name": "Noelli",
+   "package": "com.rasmuslantz.noelli",
+   "review": "The most December-perfect new app of the month \\u2014 Noelli, from Rasmus Lantz, came out on Nov 22, 2026 and already holds a 4.7-star early rating with 1,000+ installs. It turns a countdown into a gift: build a 24 or 25-day digital Advent calendar for one person or a whole group, hiding a letter, a memory, a photo, a video, an audio clip, a PDF, a link or even a promised dinner behind each door. You pick from ten visual collections, share the finished calendar with a link or QR code, add an optional PIN, and each door opens on the date and time you set \\u2014 in whatever time zone the receiver is in. Receiving costs nothing and you can start a draft without signing up. Pros: a genuinely personal gift idea that works across distance, no account needed to start, and timezone-aware openings that land on time. Cons: the richer media tools, premium collections and a second calendar sit behind the annual Noelli Pro subscription, the price only shows at checkout, and it is really a December app \\u2014 after the 25th it waits a year. Best for Pakistanis with family or a partner abroad who want to send something more personal than a forwarded greeting.",
+   "slug": "noelli"
+  },
+  {
+   "category": "utilities",
+   "developer": "Synpet",
+   "features": [
+    "Encrypted vault for passwords, PINs, cards, notes, passkeys and two-factor codes",
+    "Attach encrypted photos, videos and documents to any entry",
+    "No aWallet server and no aWallet account \\u2014 your vault stays yours",
+    "Sync through Dropbox, Google Drive or your own WebDAV server, or keep it on-device only",
+    "Autofill in apps and browsers behind biometric unlock",
+    "Free tier includes unlimited entries, password history, generator, templates and CSV import/export"
+   ],
+   "name": "aWallet Next Password Manager",
+   "package": "org.awallet.next",
+   "review": "The ground-up successor to aWallet, rebuilt for modern phones \\u2014 aWallet Next, from Synpet, came out on Nov 3, 2026 with a 4.3-star early rating. It keeps passwords, PINs, cards, notes, passkeys and two-factor codes in one encrypted vault, and can attach encrypted photos, videos and documents to any entry. The big idea: there is no aWallet server and no aWallet account \\u2014 you sync the vault through Dropbox, Google Drive or your own WebDAV server, or keep it on the phone only, and the same vault opens on Android and iPhone. Autofill works in apps and browsers behind biometric unlock, and you can import from other password managers and browsers, including folders and one-time codes. Pros: your vault lives in your own cloud storage, not a password company's servers; the free tier is generous with unlimited entries; and it handles passkeys and 2FA in one place. Cons: sync and Autofill \\u2014 the features most people consider essential \\u2014 are paid Pro extras, and it has only a small early user base so far. Best for Pakistanis who juggle JazzCash, Easypaisa, banking and email logins and want them locked down without handing them to a third-party cloud.",
+   "slug": "awallet-next"
+  },
+  {
+   "category": "utilities",
+   "developer": "Soluce Technologies",
+   "features": [
+    "Free, open-source email client \\u2014 no ads, no in-app purchases, no middleman server",
+    "Works with Gmail, Yahoo and any IMAP/SMTP provider in one unified inbox",
+    "Mail sorted into Primary, Transactions, Updates and Promotions",
+    "Full-text search, offline reading, swipe actions and background sync",
+    "Remote images blocked by default, so tracking pixels cannot report back",
+    "Light and dark themes, attachments and contact suggestions; source public under MPL 2.0"
+   ],
+   "name": "Open Mailbox",
+   "package": "com.soluce.openmailbox",
+   "review": "A private inbox with nothing in the middle \\u2014 Open Mailbox, from Soluce Technologies, came out on Nov 11, 2026 and already holds a 4.5-star early rating with 1,000+ installs. It is a free, open-source email client that connects straight to your mail provider, with no middleman server reading or relaying your messages \\u2014 the one design choice that is the whole pitch. It handles several accounts in a unified inbox and works with Gmail, Yahoo and other IMAP and SMTP providers, sorting mail into Primary, Transactions, Updates and Promotions, with full-text search, offline reading, swipe actions and background sync. Messages are stored on your phone, remote images are blocked by default so tracking pixels cannot report back, and the source code is public under the Mozilla Public License 2.0. Pros: completely free with no ads and no account to create, your mail never passes through the app maker's servers, and it covers the email basics well. Cons: it is a first release with a small user base, so expect rough edges; it lacks the deep calendar and productivity extras of Outlook or Gmail; and Thunderbird is the more established open-source rival. Best for Pakistanis who want a clean, private email app and are tired of slick clients quietly routing their inbox through someone else's cloud.",
+   "slug": "open-mailbox"
   }
  ],
  "categories": [
@@ -4748,6 +4812,12 @@
    "excerpt": "Flash TV Pro, Glint Reels Pro, TTStickers and Mika: Dungeon Backpacker \\u2014 the four new Android apps worth installing in Pakistan this December.",
    "slug": "best-new-android-apps-december-2026",
    "title": "Best New Android Apps in Pakistan \\u2014 December 2026"
+  },
+  {
+   "slug": "best-privacy-apps-pakistan",
+   "title": "Best Privacy-Focused Apps in Pakistan — 2026",
+   "excerpt": "Six apps that keep your messages, passwords, email and browsing private — no middleman servers, no tracking.",
+   "content": "1. aWallet Next Password Manager — the new password vault that stores nothing on the maker's servers: your encrypted vault syncs through your own Dropbox, Google Drive or WebDAV, or stays on your phone only. Our review: /apps/awallet-next/.\n2. Open Mailbox — a free, open-source email client that connects straight to Gmail, Yahoo or any IMAP provider, with no middleman server reading your mail and tracking images blocked by default. Our review: /apps/open-mailbox/.\n3. Signal — the gold standard for private messaging: end-to-end encrypted chats and calls, no ads, no trackers, and disappearing messages. Our review: /apps/signal/.\n4. 1.1.1.1 (WARP) — Cloudflare's free app that encrypts your connection on public Wi-Fi in cafes, universities and offices. Our review: /apps/warp-1111/.\n5. BitChat — Bluetooth-based messaging that works without internet or a phone number, handy when the network is down. Our review: /apps/bitchat/.\n6. SocialLite — blocks Reels and Shorts inside your social apps, cutting the tracking-heavy short-video feed without deleting the apps. Our review: /apps/sociallite-block-reels-shorts/.\n7. The rule for Pakistan: if an app is free and asks for your contacts, location and photos, you are the product. Prefer open-source apps and ones that work without an account, keep your banking and JazzCash/Easypaisa logins in a password vault, and install only from the official Play Store listing linked on each review page — never from APK sites."
   }
  ]
 }
