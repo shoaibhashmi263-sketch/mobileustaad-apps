@@ -4520,6 +4520,70 @@
    "package": "com.soluce.openmailbox",
    "review": "A private inbox with nothing in the middle \\u2014 Open Mailbox, from Soluce Technologies, came out on Nov 11, 2026 and already holds a 4.5-star early rating with 1,000+ installs. It is a free, open-source email client that connects straight to your mail provider, with no middleman server reading or relaying your messages \\u2014 the one design choice that is the whole pitch. It handles several accounts in a unified inbox and works with Gmail, Yahoo and other IMAP and SMTP providers, sorting mail into Primary, Transactions, Updates and Promotions, with full-text search, offline reading, swipe actions and background sync. Messages are stored on your phone, remote images are blocked by default so tracking pixels cannot report back, and the source code is public under the Mozilla Public License 2.0. Pros: completely free with no ads and no account to create, your mail never passes through the app maker's servers, and it covers the email basics well. Cons: it is a first release with a small user base, so expect rough edges; it lacks the deep calendar and productivity extras of Outlook or Gmail; and Thunderbird is the more established open-source rival. Best for Pakistanis who want a clean, private email app and are tired of slick clients quietly routing their inbox through someone else's cloud.",
    "slug": "open-mailbox"
+  },
+  {
+   "category": "gaming",
+   "developer": "ConcernedApe",
+   "features": [
+    "Build a farm from scratch: crops, animals, fishing, mining and crafting",
+    "Befriend — or marry — the villagers of Pelican Town across four seasons",
+    "The big 1.6 update with the Meadowlands Farm and Mastery system",
+    "Touch-friendly controls with auto-select tools and auto-attack in the mines",
+    "One-time $4.99 purchase — no ads and no in-app purchases, ever",
+    "Hundreds of hours of play in a single purchase, with an Editors' Choice badge"
+   ],
+   "name": "Stardew Valley",
+   "package": "com.chucklefish.stardewvalley",
+   "review": "The paid game climbing the trending charts again — Stardew Valley, from ConcernedApe, has over 5 million installs on Google Play with a 4.6-star rating, and installs jumped 95 percent week over week after a price drop and fresh hype around the 1.6 update. You inherit a run-down farm and build a new life: grow crops, raise animals, fish, explore the mines and make friends in Pelican Town, all rebuilt for touch screens with auto-select tools and auto-attack. It costs $4.99 once, with no ads and no in-app purchases. Pros: one of the best-loved games ever made, now complete on mobile with the 1.6 update; a single payment buys hundreds of hours; and it runs on Android 5.0 and up, so even older phones in Pakistan can play it. Cons: the $4.99 upfront price is real money where most games are free; there is no multiplayer on the mobile version; and the pixel-art style will not suit players who want modern 3D graphics. Best for Pakistani players who want a deep, relaxing game they own outright instead of another ad-filled free-to-play grind.",
+   "slug": "stardew-valley"
+  },
+  {
+   "category": "music",
+   "developer": "xlollx",
+   "features": [
+    "Keep playlists identical across Spotify, Apple Music, YouTube Music, TIDAL and Deezer",
+    "Schedule syncs hourly, every 6 hours, daily or weekly — or run them by hand",
+    "Additions only, mirror removals, or two-way sync between two playlists",
+    "Preview every sync before it runs, and fix unmatched tracks yourself",
+    "AI playlist generator using your own OpenAI, Anthropic or Gemini key",
+    "Import and export CSV, M3U and JSON, with dated backups of every playlist"
+   ],
+   "name": "Trackhop – playlist sync",
+   "package": "com.xlollx.songport",
+   "review": "The new playlist-sync app for people who live on more than one music service — Trackhop, from xlollx, launched on November 14, 2026 and is free with no subscriptions, no in-app purchases and no ads. It keeps your playlists identical across Spotify, Apple Music, YouTube Music, TIDAL and Deezer: pick a source and a target, preview exactly what will change, then sync on a schedule or by hand. It also handles liked songs, albums, artists and podcasts, works with your own self-hosted music server, and keeps everything on your phone — tokens are encrypted with the Android Keystore and never pass through the developer's servers. Pros: genuinely free with no ads or paywall, a privacy-first design with no account to create, and scheduled syncs that run on the phone itself. Cons: setting up Spotify and YouTube Music needs a free developer key created in your own name, which takes a couple of minutes; some connectors are still marked beta; and with only a 3.3-star early rating it is still proving itself. Best for Pakistani listeners who split their music between Spotify and YouTube Music and are tired of rebuilding the same playlist twice.",
+   "slug": "trackhop-playlist-sync"
+  },
+  {
+   "category": "gaming",
+   "developer": "Game Pickle",
+   "features": [
+    "Pilot a high-speed motorbike through sky tracks, stunts and time trials",
+    "Stunning 3D graphics with realistic flying physics and challenging obstacles",
+    "Customise your motorbike with colours, styles and performance upgrades",
+    "Race against the clock to beat your best time across varied levels",
+    "Offline single-player play — no internet needed once installed",
+    "Proven hit with over 9 million installs and a 4.8-star rating"
+   ],
+   "name": "Flying Motorbike Simulator",
+   "package": "com.pickle.flyingtaxibike",
+   "review": "The biggest comeback on this week's trending charts — Flying Motorbike Simulator, from Game Pickle, is a six-year-old game that grew 24 times week over week, with 280,000 installs in seven days and over 9 million installs in total, holding a 4.8-star rating. You pilot a high-speed motorbike through the clouds, racing sky tracks, pulling stunts and beating your best time, with 3D graphics, realistic flying physics and plenty of bike customisation. It plays offline as a single-player game, which suits Pakistani users on patchy connections. Pros: a proven, highly rated arcade game that runs well on modest phones; free to install and fully offline; and the comeback proves it still holds up in 2026. Cons: it is an older game, so the graphics and mission variety feel dated next to new releases; ads appear in the free version; and the last update was October 23, 2026, so new content arrives slowly. Best for Pakistani players who want a light, fun, offline flying game that works on almost any Android phone.",
+   "slug": "flying-motorbike-simulator"
+  },
+  {
+   "category": "entertainment",
+   "developer": "HTP HIGH",
+   "features": [
+    "Short dramas and mini series in one-minute episodes, made for free moments",
+    "Romance, suspense, revenge and family stories in vertical format",
+    "New episodes and series added regularly since its November 2026 launch",
+    "Free to watch with ads, on Android 7.0 and up, in a light 35.8 MB download",
+    "Browse by mood and pick up a story in seconds — no long commitment",
+    "Ranked in the top new free entertainment charts across several countries"
+   ],
+   "name": "DramaOn+: Drama Shorts",
+   "package": "com.dramaon.dramatv.reels",
+   "review": "The fast-rising short-drama app on this week's trending charts — DramaOn+: Drama Shorts, from HTP HIGH, launched in November 2026 and already has over 100,000 installs with a 4.8-star rating from more than 2,300 reviews, updated on November 27, 2026. It serves one-minute dramas and mini series — romance, suspense, revenge and family stories — made for commutes, queues and short breaks, free to watch with ads in a light 35.8 MB download that runs on Android 7.0 and up. Pros: genuinely quick episodes that fit any free moment, a 4.8-star rating from early viewers, and a small download that suits budget phones in Pakistan. Cons: Play Store reviewers complain about heavy ads, including ads on startup; the library is still small as a November 2026 launch; and as a new app from a Vietnamese developer, its catalogue has no Urdu or Pakistani dramas yet. Best for Pakistani viewers who love fast, emotional mini-dramas and want another free, legal short-drama option alongside My Drama and Bullet.",
+   "slug": "dramaon-drama-shorts"
   }
  ],
  "categories": [
@@ -4814,10 +4878,10 @@
    "title": "Best New Android Apps in Pakistan \\u2014 December 2026"
   },
   {
-   "slug": "best-privacy-apps-pakistan",
-   "title": "Best Privacy-Focused Apps in Pakistan — 2026",
+   "content": "1. aWallet Next Password Manager — the new password vault that stores nothing on the maker's servers: your encrypted vault syncs through your own Dropbox, Google Drive or WebDAV, or stays on your phone only. Our review: /apps/awallet-next/.\n2. Open Mailbox — a free, open-source email client that connects straight to Gmail, Yahoo or any IMAP provider, with no middleman server reading your mail and tracking images blocked by default. Our review: /apps/open-mailbox/.\n3. Signal — the gold standard for private messaging: end-to-end encrypted chats and calls, no ads, no trackers, and disappearing messages. Our review: /apps/signal/.\n4. 1.1.1.1 (WARP) — Cloudflare's free app that encrypts your connection on public Wi-Fi in cafes, universities and offices. Our review: /apps/warp-1111/.\n5. BitChat — Bluetooth-based messaging that works without internet or a phone number, handy when the network is down. Our review: /apps/bitchat/.\n6. SocialLite — blocks Reels and Shorts inside your social apps, cutting the tracking-heavy short-video feed without deleting the apps. Our review: /apps/sociallite-block-reels-shorts/.\n7. The rule for Pakistan: if an app is free and asks for your contacts, location and photos, you are the product. Prefer open-source apps and ones that work without an account, keep your banking and JazzCash/Easypaisa logins in a password vault, and install only from the official Play Store listing linked on each review page — never from APK sites.",
    "excerpt": "Six apps that keep your messages, passwords, email and browsing private — no middleman servers, no tracking.",
-   "content": "1. aWallet Next Password Manager — the new password vault that stores nothing on the maker's servers: your encrypted vault syncs through your own Dropbox, Google Drive or WebDAV, or stays on your phone only. Our review: /apps/awallet-next/.\n2. Open Mailbox — a free, open-source email client that connects straight to Gmail, Yahoo or any IMAP provider, with no middleman server reading your mail and tracking images blocked by default. Our review: /apps/open-mailbox/.\n3. Signal — the gold standard for private messaging: end-to-end encrypted chats and calls, no ads, no trackers, and disappearing messages. Our review: /apps/signal/.\n4. 1.1.1.1 (WARP) — Cloudflare's free app that encrypts your connection on public Wi-Fi in cafes, universities and offices. Our review: /apps/warp-1111/.\n5. BitChat — Bluetooth-based messaging that works without internet or a phone number, handy when the network is down. Our review: /apps/bitchat/.\n6. SocialLite — blocks Reels and Shorts inside your social apps, cutting the tracking-heavy short-video feed without deleting the apps. Our review: /apps/sociallite-block-reels-shorts/.\n7. The rule for Pakistan: if an app is free and asks for your contacts, location and photos, you are the product. Prefer open-source apps and ones that work without an account, keep your banking and JazzCash/Easypaisa logins in a password vault, and install only from the official Play Store listing linked on each review page — never from APK sites."
+   "slug": "best-privacy-apps-pakistan",
+   "title": "Best Privacy-Focused Apps in Pakistan — 2026"
   }
  ]
 }
