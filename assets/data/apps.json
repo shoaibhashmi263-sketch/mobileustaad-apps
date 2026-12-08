@@ -4712,6 +4712,38 @@
    "package": "app.tellyscope",
    "review": "The 3 MB app that declutters the Android TV in your lounge — Tellyscope, from Shlorp Labs, cleans up Android TV, Google TV, Fire TV and NVIDIA Shield from your phone over Wi-Fi, with no root and no PC. It matches your TV against 330+ tested device lists, shows you every app it will switch off before it touches anything, and only disables bloatware — never uninstalls it — so one tap brings everything back. It also installs APKs, transfers files, works as a remote and watches CPU, RAM and network use live. Released in October 2026, it already has 2,700+ GitHub stars; the one-time setup needs Developer options and wireless debugging switched on, which takes a few minutes.",
    "slug": "tellyscope"
+  },
+  {
+   "category": "lifestyle",
+   "developer": "Luma Labs, Inc.",
+   "features": [
+    "Create a beautiful event page in minutes and send email and SMS invites",
+    "Collect registrations, manage guest lists and chat with attendees in-app",
+    "Discover local meetups, tech talks, workshops and community gatherings near you",
+    "Sell tickets and check guests in with a QR code on the day",
+    "Free to use with no ads, rated 4.9 stars from 5,000+ reviews",
+    "Syncs across Android, iOS and web so organisers can manage events from anywhere"
+   ],
+   "name": "Luma: Events & Invites",
+   "package": "com.luma.mobile",
+   "review": "Luma: Events & Invites, from Luma Labs, Inc., is the event app Google Play picked for its December 2026 rising-stars list — and it is the easiest way to run a university society event, a startup meetup or a community gathering in Karachi, Lahore or Islamabad. You build a clean event page, send invites by email or SMS, collect registrations, chat with guests and check them in by QR code, all free and with no ads; it already has 500,000+ installs and a 4.9-star rating. Event discovery is still thinner in Pakistan than in the US, so most value comes from hosting your own events rather than browsing, and a Luma account is needed to organise.",
+   "slug": "luma-events-invites"
+  },
+  {
+   "category": "entertainment",
+   "developer": "Crunchyroll, LLC",
+   "features": [
+    "Hundreds of manga titles, from the series behind your favourite anime to new stories",
+    "Unlimited, ad-free reading included with a Crunchyroll Ultimate membership",
+    "Offline reading so chapters work on the metro or during load-shedding",
+    "Clean reader with series discovery across fantasy, romance and adventure",
+    "New chapters and series added regularly from multiple licensors",
+    "Free to install, rated 4.6 stars from 3,000+ reviews"
+   ],
+   "name": "Crunchyroll Manga",
+   "package": "com.crunchyroll.manga",
+   "review": "Crunchyroll Manga, from Crunchyroll, LLC, is the dedicated manga reader Google Play highlighted in its December 2026 new-apps list — hundreds of licensed titles, including the manga behind popular anime, in one ad-free app. Ultimate members read everything unlimited, while Mega and Fan members can add full access for a fee; offline downloads mean a chapter keeps working on a slow Pakistani connection or during load-shedding. It has 100,000+ installs and a 4.6-star rating, but be aware the full catalogue sits behind a paid subscription (in-app items range from $13.99 to $179.99) and the app carries a Mature 17+ rating.",
+   "slug": "crunchyroll-manga"
   }
  ],
  "categories": [
