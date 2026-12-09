@@ -4744,6 +4744,70 @@
    "package": "com.crunchyroll.manga",
    "review": "Crunchyroll Manga, from Crunchyroll, LLC, is the dedicated manga reader Google Play highlighted in its December 2026 new-apps list — hundreds of licensed titles, including the manga behind popular anime, in one ad-free app. Ultimate members read everything unlimited, while Mega and Fan members can add full access for a fee; offline downloads mean a chapter keeps working on a slow Pakistani connection or during load-shedding. It has 100,000+ installs and a 4.6-star rating, but be aware the full catalogue sits behind a paid subscription (in-app items range from $13.99 to $179.99) and the app carries a Mature 17+ rating.",
    "slug": "crunchyroll-manga"
+  },
+  {
+   "category": "utilities",
+   "developer": "AppsLab Co",
+   "features": [
+    "Live wallpaper that changes with real weather: rain, snow, sunshine, clouds, storms and clear skies",
+    "Dynamic day and night scenes with sunrise, sunset, stars and the real moon phase",
+    "Five hand-drawn themes: Weather Base, Colorized, Winter, Summer and Monsoon",
+    "Matches your phone's Material Theme colours in one tap",
+    "8 clock designs and 15 date formats, plus a custom weather mode",
+    "No ads and no account; one-time purchase, battery-friendly"
+   ],
+   "name": "WeatherLand",
+   "package": "com.appslab.weatherland.wallpaper",
+   "review": "WeatherLand, from AppsLab Co, turns your home screen into a live window on the weather outside — rain, snow, sunshine, sunrise and the real moon phase, all animated in real time across five hand-drawn themes. It matches your Material Theme colours, offers 8 clock designs and 15 date formats, and works with your location or any city you pick manually, with no ads and no account. It costs $0.39 as a one-time purchase and holds a 4.6-star rating from 260 reviews on Google Play, making it a lovely pick for Pakistani users who want a live wallpaper without subscriptions or tracking; the only catch is that it is paid, so check the preview on the Play listing first if you prefer free options.",
+   "slug": "weatherland"
+  },
+  {
+   "category": "lifestyle",
+   "developer": "GAINS COACH PTY LTD",
+   "features": [
+    "AI workout plans built around your body, goals, equipment and schedule",
+    "Strength Score that compares you with people of your age, gender and body weight",
+    "300+ trainer-led exercise videos with form guidance",
+    "Works at home, in the gym or outdoors, with custom workout settings",
+    "Message real coaches in-app for workout and diet advice",
+    "Rated 4.8 stars from 9,000+ reviews on Google Play"
+   ],
+   "name": "Gravl",
+   "package": "com.liteup.getgains",
+   "review": "Gravl, from GAINS COACH PTY LTD, is an AI personal trainer that builds strength workouts around your body, goals, equipment and schedule — at home, in the gym or outdoors — and adjusts the plan as you train. It scores your strength against people of your age, gender and body weight, includes 300+ trainer-led exercise videos, and lets you message real coaches in-app. With a 4.8-star rating from 9,000+ reviews, it is one of the best-rated fitness apps on Google Play and a strong pick for Pakistani gym-goers who want a structured plan without hiring a trainer; the free tier only covers a few workouts before a subscription kicks in, and the app is in English only.",
+   "slug": "gravl"
+  },
+  {
+   "category": "utilities",
+   "developer": "Fabsurd",
+   "features": [
+    "One-tap system-wide grayscale to drain the colour from doomscrolling apps",
+    "Switch from the app, a notification card or a resizable home-screen widget",
+    "Optional lifetime Pro unlock adds per-app triggers and a floating button",
+    "Core grayscale switching works offline, with no ads, no account and no tracking",
+    "No internet permission; nothing you do leaves your phone",
+    "Free to download with an optional one-time Pro unlock"
+   ],
+   "name": "Stop Rot",
+   "package": "com.fabsurd.stoprot",
+   "review": "Stop Rot, from indie developer Fabsurd, is the simplest focus app on Google Play: one tap turns your whole screen grayscale, draining the colour that keeps you scrolling Instagram and YouTube late at night. Switch it from the app, a notification card or a home-screen widget, and an optional lifetime Pro unlock adds per-app triggers and a floating button — all with no ads, no account and no tracking, and the core switch even works offline. It is free and a smart pick for Pakistani students and late-night scrollers who want to cut screen time without deleting their apps; it uses Android's accessibility service to flip the setting, and grayscale is a blunt tool, so it will not help if your distraction is text-heavy reading rather than colourful feeds.",
+   "slug": "stop-rot"
+  },
+  {
+   "category": "utilities",
+   "developer": "Piyush M.",
+   "features": [
+    "Pie menu at the screen edge: back, home, recent apps, toggles and media in one thumb swipe",
+    "Over 70 actions including brightness, volume, flashlight, screenshot and Do Not Disturb",
+    "Handles sit on the left or right edge and move above the keyboard",
+    "Steps aside in games, full-screen video, landscape and on the lock screen",
+    "Curved sliders for brightness, media, ring and alarm volume, and song position",
+    "Free download; Pro is a one-time purchase with more rings, themes and advanced actions"
+   ],
+   "name": "Sensu",
+   "package": "com.piyush.pie",
+   "review": "Sensu, from indie developer Piyush M. (the maker of Oto Music), puts a pie menu at the edge of your screen so everything is reachable with one thumb — back, home, recent apps, quick toggles, brightness, volume and media controls, over 70 actions in total. You swipe in from a small handle, slide onto a slice and let go, with handles that sit above the keyboard and step aside in games and full-screen video; Pro is a one-time purchase that adds more rings, themes and advanced actions. Launched on Google Play in November 2026 with a 4.6-star rating from 135 reviews, it is a genuinely useful fix for big-screen phones in Pakistan, where one-handed use on a crowded bus or rickshaw is a daily reality; it does need accessibility access to draw over other apps, so grant it only if you are comfortable with that.",
+   "slug": "sensu"
   }
  ],
  "categories": [
@@ -5048,6 +5112,12 @@
    "excerpt": "No ads, no tracking, no account needed — the best free open-source Android apps for Pakistan, led by December's new arrivals.",
    "slug": "best-free-open-source-apps-pakistan",
    "title": "Best Free Open-Source Apps in Pakistan — 2026"
+  },
+  {
+   "slug": "best-focus-one-handed-apps-pakistan",
+   "title": "Best Focus and One-Handed Apps in Pakistan — 2026",
+   "excerpt": "Grayscale your screen, reach everything with one thumb, and make a big phone feel small — the best focus and one-handed apps for Pakistan.",
+   "content": "1. Stop Rot — one tap turns your whole screen grayscale, draining the colour that keeps you doomscrolling late at night. No ads, no account, works offline. Our review: /apps/stop-rot/.\n2. Sensu — a pie menu at the screen edge puts back, home, toggles, brightness and volume under one thumb, with 70+ actions. Our review: /apps/sensu/.\n3. Focus Friend by Hank Green — a gentle focus timer with a bean you keep alive by staying off your phone, built for study sessions. Our review: /apps/focus-friend-by-hank-green/.\n4. Animated Launcher — a lively home-screen replacement with animated icons and video wallpapers, so your phone feels personal and stays organised. Our review: /apps/animated-launcher/.\n5. WeatherLand — a live weather wallpaper that shows rain, sunshine and the moon phase on your home screen, with no ads and no account. Our review: /apps/weatherland/.\n6. Why it matters in Pakistan: phones here keep getting bigger while buses, rickshaws and crowded streets leave you one hand free. A grayscale switch and a thumb-reach menu cut screen time and fumbling without deleting the apps you love — install only from the official Play Store listing linked on each review page, never from APK sites."
   }
  ]
 }
