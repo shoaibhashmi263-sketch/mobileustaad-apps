@@ -4808,6 +4808,54 @@
    "package": "com.piyush.pie",
    "review": "Sensu, from indie developer Piyush M. (the maker of Oto Music), puts a pie menu at the edge of your screen so everything is reachable with one thumb — back, home, recent apps, quick toggles, brightness, volume and media controls, over 70 actions in total. You swipe in from a small handle, slide onto a slice and let go, with handles that sit above the keyboard and step aside in games and full-screen video; Pro is a one-time purchase that adds more rings, themes and advanced actions. Launched on Google Play in November 2026 with a 4.6-star rating from 135 reviews, it is a genuinely useful fix for big-screen phones in Pakistan, where one-handed use on a crowded bus or rickshaw is a daily reality; it does need accessibility access to draw over other apps, so grant it only if you are comfortable with that.",
    "slug": "sensu"
+  },
+  {
+   "category": "gaming",
+   "developer": "AdHoc Studio",
+   "features": [
+    "First four of eight episodes free; one-time unlock for the full season",
+    "Branching choices that shape who trusts you and how the story ends",
+    "Deploy heroes from an emergency map — every call carries risk and reward",
+    "Manage a roster of ex-villains: level up skills and unlock new abilities",
+    "Cinematic widescreen or Dynamic vertical mode, rebuilt for touch controls",
+    "Star cast including Aaron Paul, Laura Bailey and Jeffrey Wright"
+   ],
+   "name": "Dispatch",
+   "package": "com.adhoc.dispatch",
+   "review": "Dispatch, from AdHoc Studio, is a superhero workplace comedy from the writers and directors of Tales from the Borderlands and The Wolf Among Us, rebuilt for phones and launched on Google Play on 9 December 2026. You play Robert Robertson, a fallen hero now dispatching a team of ex-villains: every choice matters, from breakroom banter to life-or-death calls in the field, and your decisions shape who trusts you. The first four of eight episodes are free, and the full season is a one-time $19.99 unlock (currently $17.99 with the launch discount on Google Play until 16 December 2026). With over five million players on PC and consoles since its 2025 debut, it is one of the best-written games on Android right now and a strong pick for Pakistani players who love story games; the full unlock is pricey, the download is large, and the game is in English only, so start with the free episodes before paying.",
+   "slug": "dispatch"
+  },
+  {
+   "category": "gaming",
+   "developer": "Atari, Inc.",
+   "features": [
+    "Cinematic 2.5D pixel-art world with modern lighting and depth-of-field effects",
+    "Play as R.E.A.C.H., an AI trapped in a human body, uncovering the Phoenix Corporation's secrets",
+    "Fluid melee and ranged combat with counters, dodges and on-screen touch controls",
+    "Explore decaying districts, neon-lit alleys and underground labs",
+    "Moody synth-driven soundtrack that builds the cyberpunk atmosphere",
+    "One Google Play Games purchase covers phone, tablet and PC"
+   ],
+   "name": "REPLACED",
+   "package": "com.thunderful.replaced4mobile",
+   "review": "REPLACED, developed by Sad Cat Studios and published by Atari, is a cinematic 2.5D cyberpunk platformer that reached Android on 8 December 2026 after winning over 900,000 players on PC and Xbox. You play R.E.A.C.H., an artificial intelligence trapped in a human body in an alternate 1980s America, fighting the Phoenix Corporation through a decaying city where body parts are traded like currency. It costs $17.99 during the launch sale (regular price $19.99, sale ends 21 December 2026), with the first 30 minutes free to try, and one Google Play Games purchase covers phone, tablet and PC. A Best Debut Indie nominee at The Game Awards 2026, it is the most atmospheric premium game on Android this month and a great pick for Pakistani players who love story-driven action; it is rated Mature 17+, so it is not a kids' game, and the price is steep, so use the free trial first and check the listing on your own phone for compatibility before buying.",
+   "slug": "replaced"
+  },
+  {
+   "category": "gaming",
+   "developer": "KillHouse Games",
+   "features": [
+    "Real-time tactics with pause-and-plan: freeze time, plot every breach, then watch it unfold",
+    "Three distinct units: US Army Rangers, a CIA team and a local SWAT team",
+    "Handcrafted campaign plus endless missions for replay value",
+    "Import your PC saves to continue on your phone",
+    "No ads on the Play listing; one-time $9.99 purchase",
+    "Sequel to the 2014 tactics classic named Best Tactics Game of 2014"
+   ],
+   "name": "Door Kickers 2",
+   "package": "com.khg.doorkickers2",
+   "review": "Door Kickers 2, from KillHouse Games, brings serious top-down tactics to Android: you command special-operations teams in real time, pausing at will to plan every entry, then watching the plan unfold — one wrong door can end a run. It launched on Google Play on 2 December 2026 as a one-time $9.99 purchase with no ads, three genuinely different units (US Army Rangers, a CIA team and a local SWAT team), a handcrafted campaign plus endless missions, and PC save transfer for players coming from the computer version. Early reviews average 4.7 stars, and it is the most serious strategy game on Android this month — a strong pick for Pakistani players who want a thinking game rather than another auto-battler; it needs Android 10 or newer, there is no free trial, and the slow, deliberate tactics will not suit anyone looking for a quick casual game.",
+   "slug": "door-kickers-2"
   }
  ],
  "categories": [
@@ -5114,10 +5162,16 @@
    "title": "Best Free Open-Source Apps in Pakistan — 2026"
   },
   {
-   "slug": "best-focus-one-handed-apps-pakistan",
-   "title": "Best Focus and One-Handed Apps in Pakistan — 2026",
+   "content": "1. Stop Rot — one tap turns your whole screen grayscale, draining the colour that keeps you doomscrolling late at night. No ads, no account, works offline. Our review: /apps/stop-rot/.\n2. Sensu — a pie menu at the screen edge puts back, home, toggles, brightness and volume under one thumb, with 70+ actions. Our review: /apps/sensu/.\n3. Focus Friend by Hank Green — a gentle focus timer with a bean you keep alive by staying off your phone, built for study sessions. Our review: /apps/focus-friend-by-hank-green/.\n4. Animated Launcher — a lively home-screen replacement with animated icons and video wallpapers, so your phone feels personal and stays organised. Our review: /apps/animated-launcher/.\n5. WeatherLand — a live weather wallpaper that shows rain, sunshine and the moon phase on your home screen, with no ads and no account. Our review: /apps/weatherland/.\n6. Why it matters in Pakistan: phones here keep getting bigger while buses, rickshaws and crowded streets leave you one hand free. A grayscale switch and a thumb-reach menu cut screen time and fumbling without deleting the apps you love — install only from the official Play Store listing linked on each review page, never from APK sites.",
    "excerpt": "Grayscale your screen, reach everything with one thumb, and make a big phone feel small — the best focus and one-handed apps for Pakistan.",
-   "content": "1. Stop Rot — one tap turns your whole screen grayscale, draining the colour that keeps you doomscrolling late at night. No ads, no account, works offline. Our review: /apps/stop-rot/.\n2. Sensu — a pie menu at the screen edge puts back, home, toggles, brightness and volume under one thumb, with 70+ actions. Our review: /apps/sensu/.\n3. Focus Friend by Hank Green — a gentle focus timer with a bean you keep alive by staying off your phone, built for study sessions. Our review: /apps/focus-friend-by-hank-green/.\n4. Animated Launcher — a lively home-screen replacement with animated icons and video wallpapers, so your phone feels personal and stays organised. Our review: /apps/animated-launcher/.\n5. WeatherLand — a live weather wallpaper that shows rain, sunshine and the moon phase on your home screen, with no ads and no account. Our review: /apps/weatherland/.\n6. Why it matters in Pakistan: phones here keep getting bigger while buses, rickshaws and crowded streets leave you one hand free. A grayscale switch and a thumb-reach menu cut screen time and fumbling without deleting the apps you love — install only from the official Play Store listing linked on each review page, never from APK sites."
+   "slug": "best-focus-one-handed-apps-pakistan",
+   "title": "Best Focus and One-Handed Apps in Pakistan — 2026"
+  },
+  {
+   "content": "1. Dispatch — a superhero workplace comedy from the makers of Tales from the Borderlands: the first four of eight episodes are free, and the full season is a one-time $19.99 unlock (10% launch discount on Google Play until 16 December 2026). Our review: /apps/dispatch/.\n2. REPLACED — a cinematic 2.5D cyberpunk platformer and Best Debut Indie nominee at The Game Awards: $17.99 during the launch sale (regular $19.99, ends 21 December 2026), with the first 30 minutes free to try. Our review: /apps/replaced/.\n3. Door Kickers 2 — pause-and-plan SWAT tactics, the most serious strategy game on Android this month: $9.99 one-time, no ads, with PC save transfer. Our review: /apps/door-kickers-2/.\n4. All three are premium games with no ads — buy only from the official Google Play listing linked on each review page, and check the listing on your own phone for compatibility before paying.\n5. Short on budget? Start with Dispatch: its first four episodes cost nothing, so you can play half the story before deciding whether the full season is worth it.",
+   "excerpt": "Dispatch, REPLACED and Door Kickers 2 all landed on Google Play in December 2026 — the three big premium games worth your money this month.",
+   "slug": "best-new-android-games-pakistan-december-2026",
+   "title": "Best New Android Games in Pakistan — December 2026"
   }
  ]
 }
