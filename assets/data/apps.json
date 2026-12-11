@@ -4856,6 +4856,54 @@
    "package": "com.khg.doorkickers2",
    "review": "Door Kickers 2, from KillHouse Games, brings serious top-down tactics to Android: you command special-operations teams in real time, pausing at will to plan every entry, then watching the plan unfold — one wrong door can end a run. It launched on Google Play on 2 December 2026 as a one-time $9.99 purchase with no ads, three genuinely different units (US Army Rangers, a CIA team and a local SWAT team), a handcrafted campaign plus endless missions, and PC save transfer for players coming from the computer version. Early reviews average 4.7 stars, and it is the most serious strategy game on Android this month — a strong pick for Pakistani players who want a thinking game rather than another auto-battler; it needs Android 10 or newer, there is no free trial, and the slow, deliberate tactics will not suit anyone looking for a quick casual game.",
    "slug": "door-kickers-2"
+  },
+  {
+   "slug": "stockspk",
+   "name": "StocksPK",
+   "developer": "CDC Pakistan",
+   "category": "finance",
+   "package": "com.cdc.asaanconnect",
+   "features": [
+    "One-time digital KYC: verify your identity once and reuse the same profile with multiple brokers",
+    "Apply for brokerage accounts with several participating brokers from a single interface",
+    "Paperless onboarding with in-app document upload and management",
+    "Track the status of your account-opening requests online",
+    "Joint account holder option, added in the November 2026 update",
+    "Built by CDC under the SECP with PSX, NCCPL and PMEX — download only from the official CDC Pakistan listing"
+   ],
+   "review": "StocksPK is Pakistan's official gateway to the stock market, formally launched by the SECP on 10 December 2026 and built by the Central Depository Company (CDC) with the Pakistan Stock Exchange, NCCPL and PMEX. Instead of repeating paperwork at every broker, you create one digital profile, complete KYC once, and submit account-opening applications to multiple participating brokers from a single app, with document management and application tracking built in. For first-time Pakistani investors who were put off by branch visits and paper forms, this removes the biggest barrier to opening a PSX account. Be clear on what it is not: StocksPK is an account-opening gateway, not a trading app and not investment advice — you still trade through your chosen broker, the full list of connected brokers and any charges were not published at launch, and investing in shares always carries risk, so never put in money you cannot afford to lose."
+  },
+  {
+   "slug": "my-hero-ultra-rumble-mobile",
+   "name": "MY HERO ULTRA RUMBLE Mobile",
+   "developer": "BANDAI NAMCO ENTERTAINMENT INC.",
+   "category": "gaming",
+   "package": "com.bandainamcoent.heroacaur_us",
+   "features": [
+    "24-player battle royale: eight teams of three, last squad standing wins",
+    "Play as My Hero Academia characters with their signature Quirk abilities",
+    "Full character roster from the console and PC versions, rebuilt for touch controls",
+    "Shorter matches designed for mobile sessions",
+    "iOS and Android players can team up together",
+    "Free to play with in-app purchases, loot boxes and an optional paid Ultra Hero Pass"
+   ],
+   "review": "MY HERO ULTRA RUMBLE Mobile, from Bandai Namco, brought the My Hero Academia battle royale to phones on 2 December 2026: 24 players in eight teams of three fight in a shrinking arena as heroes and villains from the anime, each with their own Quirk skills. It is a genuinely big launch for Pakistani anime fans — the full console roster, touchscreen controls and shorter matches suit quick sessions, and Android and iPhone players can squad up together. Early Google Play reviews average 3.9 stars, so expect launch rough edges. Two honest warnings: there is no cross-play or progress transfer with the PC and console versions, so existing players start fresh, and the free-to-play model includes loot boxes and a paid pass, so set a spending limit before the gacha pulls start."
+  },
+  {
+   "slug": "cut-the-rope-remastered",
+   "name": "Cut the Rope Remastered",
+   "developer": "ZeptoLab",
+   "category": "gaming",
+   "package": "com.zeptolab.ctr.remastered",
+   "features": [
+    "261+ levels gathered from five Cut the Rope games, rebuilt in full 3D",
+    "New exclusive levels starring Om Nom and his family",
+    "Classic rope-cutting physics: guide the candy to Om Nom and collect three stars",
+    "Fully offline play after download — no internet needed",
+    "No ads and no in-app purchases; one-time purchase",
+    "Requires Android 9 or newer"
+   ],
+   "review": "Cut the Rope Remastered, from ZeptoLab, arrived on Google Play on 3 December 2026 after years as an Apple Arcade exclusive — its first time on Android. It collects the best levels from five Cut the Rope games, rebuilds them in 3D, and adds new stages built around Om Nom's family, for 261-plus puzzles of slicing ropes and timing swings to feed the candy to Om Nom. For Pakistani families it is close to ideal: one payment, no ads, no in-app purchases, full offline play for load-shedding hours and long journeys, and a gentle difficulty curve kids can handle. The trade-offs are the upfront price — $3.99 regular, with a $2.99 launch discount reported, so check the price on your own Play Store button — and the fact that veteran players have seen many of these levels before in the free originals."
   }
  ],
  "categories": [
