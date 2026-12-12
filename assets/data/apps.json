@@ -4858,11 +4858,8 @@
    "slug": "door-kickers-2"
   },
   {
-   "slug": "stockspk",
-   "name": "StocksPK",
-   "developer": "CDC Pakistan",
    "category": "finance",
-   "package": "com.cdc.asaanconnect",
+   "developer": "CDC Pakistan",
    "features": [
     "One-time digital KYC: verify your identity once and reuse the same profile with multiple brokers",
     "Apply for brokerage accounts with several participating brokers from a single interface",
@@ -4871,14 +4868,14 @@
     "Joint account holder option, added in the November 2026 update",
     "Built by CDC under the SECP with PSX, NCCPL and PMEX — download only from the official CDC Pakistan listing"
    ],
-   "review": "StocksPK is Pakistan's official gateway to the stock market, formally launched by the SECP on 10 December 2026 and built by the Central Depository Company (CDC) with the Pakistan Stock Exchange, NCCPL and PMEX. Instead of repeating paperwork at every broker, you create one digital profile, complete KYC once, and submit account-opening applications to multiple participating brokers from a single app, with document management and application tracking built in. For first-time Pakistani investors who were put off by branch visits and paper forms, this removes the biggest barrier to opening a PSX account. Be clear on what it is not: StocksPK is an account-opening gateway, not a trading app and not investment advice — you still trade through your chosen broker, the full list of connected brokers and any charges were not published at launch, and investing in shares always carries risk, so never put in money you cannot afford to lose."
+   "name": "StocksPK",
+   "package": "com.cdc.asaanconnect",
+   "review": "StocksPK is Pakistan's official gateway to the stock market, formally launched by the SECP on 10 December 2026 and built by the Central Depository Company (CDC) with the Pakistan Stock Exchange, NCCPL and PMEX. Instead of repeating paperwork at every broker, you create one digital profile, complete KYC once, and submit account-opening applications to multiple participating brokers from a single app, with document management and application tracking built in. For first-time Pakistani investors who were put off by branch visits and paper forms, this removes the biggest barrier to opening a PSX account. Be clear on what it is not: StocksPK is an account-opening gateway, not a trading app and not investment advice — you still trade through your chosen broker, the full list of connected brokers and any charges were not published at launch, and investing in shares always carries risk, so never put in money you cannot afford to lose.",
+   "slug": "stockspk"
   },
   {
-   "slug": "my-hero-ultra-rumble-mobile",
-   "name": "MY HERO ULTRA RUMBLE Mobile",
-   "developer": "BANDAI NAMCO ENTERTAINMENT INC.",
    "category": "gaming",
-   "package": "com.bandainamcoent.heroacaur_us",
+   "developer": "BANDAI NAMCO ENTERTAINMENT INC.",
    "features": [
     "24-player battle royale: eight teams of three, last squad standing wins",
     "Play as My Hero Academia characters with their signature Quirk abilities",
@@ -4887,14 +4884,14 @@
     "iOS and Android players can team up together",
     "Free to play with in-app purchases, loot boxes and an optional paid Ultra Hero Pass"
    ],
-   "review": "MY HERO ULTRA RUMBLE Mobile, from Bandai Namco, brought the My Hero Academia battle royale to phones on 2 December 2026: 24 players in eight teams of three fight in a shrinking arena as heroes and villains from the anime, each with their own Quirk skills. It is a genuinely big launch for Pakistani anime fans — the full console roster, touchscreen controls and shorter matches suit quick sessions, and Android and iPhone players can squad up together. Early Google Play reviews average 3.9 stars, so expect launch rough edges. Two honest warnings: there is no cross-play or progress transfer with the PC and console versions, so existing players start fresh, and the free-to-play model includes loot boxes and a paid pass, so set a spending limit before the gacha pulls start."
+   "name": "MY HERO ULTRA RUMBLE Mobile",
+   "package": "com.bandainamcoent.heroacaur_us",
+   "review": "MY HERO ULTRA RUMBLE Mobile, from Bandai Namco, brought the My Hero Academia battle royale to phones on 2 December 2026: 24 players in eight teams of three fight in a shrinking arena as heroes and villains from the anime, each with their own Quirk skills. It is a genuinely big launch for Pakistani anime fans — the full console roster, touchscreen controls and shorter matches suit quick sessions, and Android and iPhone players can squad up together. Early Google Play reviews average 3.9 stars, so expect launch rough edges. Two honest warnings: there is no cross-play or progress transfer with the PC and console versions, so existing players start fresh, and the free-to-play model includes loot boxes and a paid pass, so set a spending limit before the gacha pulls start.",
+   "slug": "my-hero-ultra-rumble-mobile"
   },
   {
-   "slug": "cut-the-rope-remastered",
-   "name": "Cut the Rope Remastered",
-   "developer": "ZeptoLab",
    "category": "gaming",
-   "package": "com.zeptolab.ctr.remastered",
+   "developer": "ZeptoLab",
    "features": [
     "261+ levels gathered from five Cut the Rope games, rebuilt in full 3D",
     "New exclusive levels starring Om Nom and his family",
@@ -4903,7 +4900,58 @@
     "No ads and no in-app purchases; one-time purchase",
     "Requires Android 9 or newer"
    ],
-   "review": "Cut the Rope Remastered, from ZeptoLab, arrived on Google Play on 3 December 2026 after years as an Apple Arcade exclusive — its first time on Android. It collects the best levels from five Cut the Rope games, rebuilds them in 3D, and adds new stages built around Om Nom's family, for 261-plus puzzles of slicing ropes and timing swings to feed the candy to Om Nom. For Pakistani families it is close to ideal: one payment, no ads, no in-app purchases, full offline play for load-shedding hours and long journeys, and a gentle difficulty curve kids can handle. The trade-offs are the upfront price — $3.99 regular, with a $2.99 launch discount reported, so check the price on your own Play Store button — and the fact that veteran players have seen many of these levels before in the free originals."
+   "name": "Cut the Rope Remastered",
+   "package": "com.zeptolab.ctr.remastered",
+   "review": "Cut the Rope Remastered, from ZeptoLab, arrived on Google Play on 3 December 2026 after years as an Apple Arcade exclusive — its first time on Android. It collects the best levels from five Cut the Rope games, rebuilds them in 3D, and adds new stages built around Om Nom's family, for 261-plus puzzles of slicing ropes and timing swings to feed the candy to Om Nom. For Pakistani families it is close to ideal: one payment, no ads, no in-app purchases, full offline play for load-shedding hours and long journeys, and a gentle difficulty curve kids can handle. The trade-offs are the upfront price — $3.99 regular, with a $2.99 launch discount reported, so check the price on your own Play Store button — and the fact that veteran players have seen many of these levels before in the free originals.",
+   "slug": "cut-the-rope-remastered"
+  },
+  {
+   "category": "lifestyle",
+   "developer": "Pushup RPG",
+   "features": [
+    "Front-camera rep counting for push-ups and squats, with pose detection done on your phone",
+    "Story campaign across eight realms with 48 enemies and bosses to beat with real reps",
+    "Endless Descent roguelike dungeon, weekly Proving, daily and weekly quests",
+    "Live duels and Arena matches, plus guilds with a shared weekly world boss",
+    "XP, four stats, loot rarity, gear loadout and a three-path skill tree",
+    "Free to download and fully playable; optional Vigil Membership adds convenience only"
+   ],
+   "name": "Pushup RPG: Fitness Quest",
+   "package": "com.pushuprpg",
+   "review": "Pushup RPG turns a home workout into a boss fight: prop your phone up, drop into a plank, and the front camera counts each honest push-up or squat and turns it into damage on the monster in front of you. The Play listing shows a 4.7-star rating from about 3,400 ratings, and the full campaign, rep tracking and levelling are free, with an optional membership for extras. Pros: no gym or equipment is needed, which suits students and hostel rooms in Pakistan; pose detection stays on-device, so camera video is not uploaded for counting; and quests, streaks and duels give a reason to return daily. Cons: you need floor space, decent light and a stable place to prop the phone; camera counting can struggle on very low-end phones; and it is general fitness entertainment, not medical advice, so stop if you feel pain. Best for anyone in Pakistan who wants to build a push-up habit at home without paying for a gym.",
+   "slug": "pushup-rpg-fitness-quest"
+  },
+  {
+   "category": "gaming",
+   "developer": "COGNOSPHERE PTE. LTD.",
+   "features": [
+    "Cozy galactic life sim from HoYoverse, launched globally on 4 December 2026",
+    "Build and decorate your own little planet: home, land, coastline and skies",
+    "Fuzzy Neighbors with their own stories, gifts, shared meals and strolls",
+    "Farm, fish, catch bugs, beachcomb and cook new recipes",
+    "Explore the Starsea by boat and gather at the Galactic Bazaar to trade and meet players",
+    "Free download with in-app purchases; also on PC, with cross-platform play"
+   ],
+   "name": "Petit Planet",
+   "package": "com.HoYoverse.Planet",
+   "review": "Petit Planet is HoYoverse's cozy life sim, launched on 4 December 2026: instead of fighting, you shape a tiny planet, decorate your home and skies, farm, fish and cook alongside fuzzy Neighbors, then sail the Starsea to the Galactic Bazaar. The Play listing shows about 3.8 stars from roughly 6,100 ratings at our check, so early players are still split. Pros: it is a genuinely relaxing, no-pressure game from the Genshin Impact studio; your planet is deeply customisable; and it is free to start with PC and mobile in the same world. Cons: HoYoverse asks for about 12 GB of free space on Android, which is a lot on a 32 GB or 64 GB phone in Pakistan, so download on Wi-Fi; in-app purchases include random-item packs, so set a spending limit; and the mixed early rating suggests launch bugs. Best for Pakistani players who love Animal Crossing-style decorating and can spare the storage.",
+   "slug": "petit-planet"
+  },
+  {
+   "category": "gaming",
+   "developer": "FunTaste",
+   "features": [
+    "Merge fruits, seafood, desserts and spices to complete customer orders",
+    "Cook global dishes with juicers, grills, ovens and steamers",
+    "Restore Kawa Island: renovate restaurants and unlock themed areas",
+    "Story-led play following Sera rebuilding her family restaurant",
+    "Hundreds of ingredients and recipes to discover",
+    "Free to download; updated on Google Play in December 2026"
+   ],
+   "name": "Juicy Journey: Merge & Cook",
+   "package": "com.quzizi.juicyjourney.google",
+   "review": "Juicy Journey is a merge-and-cook game set on Kawa Island, where Sera returns home to rebuild the family restaurant while the island's old food-festival mystery slowly surfaces. You drag and merge ingredients, cook dishes from around the world, serve orders and renovate themed restaurant areas. The Play listing shows about 4.7 stars from roughly 460 ratings at our check, a promising start for a new game. Pros: merging plus cooking plus renovation gives three satisfying loops in one app; sessions are short and relaxing for bus rides and load-shedding breaks; and the story gives the puzzles a reason to continue. Cons: it is still a small, new game, so expect balance changes and occasional bugs; merge games usually add energy limits and in-app purchases as you progress; and the download is large for a casual game, so use Wi-Fi. Best for Pakistani players who enjoy cozy merge puzzles and restaurant makeovers.",
+   "slug": "juicy-journey-merge-cook"
   }
  ],
  "categories": [
@@ -5220,6 +5268,12 @@
    "excerpt": "Dispatch, REPLACED and Door Kickers 2 all landed on Google Play in December 2026 — the three big premium games worth your money this month.",
    "slug": "best-new-android-games-pakistan-december-2026",
    "title": "Best New Android Games in Pakistan — December 2026"
+  },
+  {
+   "content": "1. Pushup RPG: Fitness Quest — the camera counts your push-ups and squats and turns every rep into an attack on a boss. No gym, no equipment, and pose detection stays on your phone. Our review: /apps/pushup-rpg-fitness-quest/.\n2. Gravl — a strength-training companion that builds your workouts and tracks progress set by set. Our review: /apps/gravl/.\n3. Levla: Habit Tracker RPG — turn daily habits into quests and level up your character by actually doing them. Our review: /apps/levla-habit-tracker-rpg/.\n4. Step Counter: Daily Walker — the simplest fitness habit of all: count your steps on walks to the bazaar, university or office. Our review: /apps/step-counter-daily-walker/.\n5. Focus Friend by Hank Green — not exercise, but the focus timer that keeps you off your phone long enough to train. Our review: /apps/focus-friend-by-hank-green/.\n6. Start free and stay safe: every app above is free on Google Play, so install only from the official listing linked on each review page, never from APK sites. Warm up first, use a stable surface for camera workouts, and stop if you feel pain — these apps are for general fitness, not medical advice.",
+   "excerpt": "Camera-counted push-ups, habit RPGs and step counters — free ways to stay fit at home in Pakistan, no gym needed.",
+   "slug": "best-home-workout-fitness-apps-pakistan-2026",
+   "title": "Best Home Workout & Fitness Apps in Pakistan 2026"
   }
  ]
 }
