@@ -108,7 +108,8 @@ def category_page(c, apps):
     cards = ''.join(
         f'<a class="card" href="{BASE}/apps/{a["slug"]}/"><div class="ic">{card_icon(a, "📲")}</div><b>{h.escape(a["name"])}</b><div class="d">{h.escape(a["developer"])}</div></a>'
         for a in apps if a['category'] == c['slug'])
-    return (head(f'{c["name"]} Apps in Pakistan | App Ustaad', c['description'], f'{BASE}/categories/{c["slug"]}/') +
+    return (head(c.get('seo_title') or f'{c["name"]} Apps in Pakistan | App Ustaad',
+                 c.get('seo_description') or c['description'], f'{BASE}/categories/{c["slug"]}/') +
         f'<div class="cathead"><div class="ic">{c["icon"]}</div><h1>{h.escape(c["name"])} Apps</h1></div><p class="tag">{h.escape(c["description"])}</p>'
         f'<div class="grid">{cards}</div>' + FOOT)
 
@@ -121,8 +122,8 @@ def app_page(a, cats):
           "url": f'{BASE}/apps/{a["slug"]}/',
           "installUrl": play_url(a['package'])}
     og = f'<meta property="og:image" content="{BASE}/assets/app-icons/{h.escape(a["slug"])}.png" />\n' if os.path.exists(_icon_file(a['slug'])) else ''
-    return (head(f'{a["name"]} for Android — Review & Download | App Ustaad',
-                 f'{a["name"]} by {a["developer"]}: review, features and official Google Play Store download link for Pakistan.',
+    return (head(a.get('seo_title') or f'{a["name"]} for Android — Review & Download | App Ustaad',
+                 a.get('seo_description') or f'{a["name"]} by {a["developer"]}: review, features and official Google Play Store download link for Pakistan.',
                  f'{BASE}/apps/{a["slug"]}/')
         .replace('</head>', f'{og}<script type="application/ld+json">{json.dumps(ld)}</script>\n</head>') +
         f'{app_icon(a["name"], a["slug"])}<h1>{h.escape(a["name"])}</h1>'
@@ -134,7 +135,8 @@ def app_page(a, cats):
 
 def guide_page(g):
     steps = ''.join(f'<li>{h.escape(x.strip())}</li>' for x in g['content'].split('\n') if x.strip())
-    return (head(f'{g["title"]} | App Ustaad', g['excerpt'], f'{BASE}/guides/{g["slug"]}/') +
+    return (head(g.get('seo_title') or f'{g["title"]} | App Ustaad',
+                 g.get('seo_description') or g['excerpt'], f'{BASE}/guides/{g["slug"]}/') +
         f'<h1>{h.escape(g["title"])}</h1><p class="tag">{h.escape(g["excerpt"])}</p>'
         f'<ol class="steps">{steps}</ol>' + FOOT)
 
