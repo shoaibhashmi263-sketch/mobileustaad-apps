@@ -5017,6 +5017,78 @@
    "package": "com.quzizi.juicyjourney.google",
    "review": "Juicy Journey is a merge-and-cook game set on Kawa Island, where Sera returns home to rebuild the family restaurant while the island's old food-festival mystery slowly surfaces. You drag and merge ingredients, cook dishes from around the world, serve orders and renovate themed restaurant areas. The Play listing shows about 4.7 stars from roughly 460 ratings at our check, a promising start for a new game. Pros: merging plus cooking plus renovation gives three satisfying loops in one app; sessions are short and relaxing for bus rides and load-shedding breaks; and the story gives the puzzles a reason to continue. Cons: it is still a small, new game, so expect balance changes and occasional bugs; merge games usually add energy limits and in-app purchases as you progress; and the download is large for a casual game, so use Wi-Fi. Best for Pakistani players who enjoy cozy merge puzzles and restaurant makeovers.",
    "slug": "juicy-journey-merge-cook"
+  },
+  {
+   "category": "social",
+   "developer": "ChatT Messenger",
+   "features": [
+    "End-to-end encrypted one-to-one and group chats (public channels excepted)",
+    "Voice and video calls, group calls, screen sharing and shareable call links",
+    "Private invite-only groups plus public channels to follow",
+    "Photos, videos, voice notes, files, polls and temporary live-location sharing",
+    "Urdu and English interface; web version at web.chat-t.pk linked to your phone",
+    "Free with no ads or tracking; account recovery with a private recovery phrase"
+   ],
+   "name": "ChatT Messenger",
+   "package": "com.computism.chatt",
+   "review": "ChatT Messenger is a new messenger built specifically for Pakistan, and it reached Google Play in December 2026 after a beta that opened on 1 December. Its big idea is data sovereignty: accounts, messages and files are stored on servers inside Pakistan, on the Pakistan Cloud Engine run by the Pakistan Digital Authority, rather than in a foreign data centre. The Play listing showed about 4.8 stars from 58 ratings at our check. Pros: messages and calls are end-to-end encrypted; it works in Urdu and English with groups, channels and a linked web version; and it is free with no ads or tracking. Cons: it is still in beta, so places can be limited and features are still arriving; your family and friends are probably still on WhatsApp, so ChatT only works if your circle joins too; and if you lose your recovery phrase, nobody can restore your account for you. Best for Pakistani users who want to try a home-grown messenger and care where their data lives.",
+   "seo_description": "ChatT Messenger is Pakistan’s own chat app: end-to-end encrypted messages, voice and video calls, groups and channels, with data stored on servers inside Pakistan. Free on Google Play.",
+   "seo_title": "ChatT Messenger App Download — Pakistan Chat App | App Ustaad",
+   "slug": "chatt-messenger-pakistan"
+  },
+  {
+   "category": "utilities",
+   "developer": "Sadaqah Code",
+   "features": [
+    "Five daily prayer times, next-prayer countdown and Hijri date on the home screen",
+    "Intentional app opening: a reflection prompt before opening apps you choose",
+    "Ibadah Mode — a quieter home screen for worship, with optional Do Not Disturb",
+    "Eight built-in tools: Qibla, Tasbih, Dua Collection, Adhkar, Asmaul Husna and more",
+    "Urdu among six languages; choose your prayer-time and Hijri data providers",
+    "Free and open source (GPL-3.0), no ads, no analytics, no account required"
+   ],
+   "name": "Muslim Launcher",
+   "package": "com.sadaqahcode.muslimlauncher",
+   "review": "Muslim Launcher arrived on Google Play on 12 December 2026, and it replaces your Android home screen with one built around prayer and intention. The five daily prayers, a countdown to the next one and the Hijri date sit right on Home, while apps you open out of habit can show a short reflection prompt first — you can always continue, the choice stays yours. Pros: it is completely free and open source with no ads, analytics or account; Urdu is one of its six languages, and you can pick your prayer-time calculation provider; and tools like Qibla, Tasbih and a zakat calculator are built in. Cons: it is a young project, so expect bugs and rough edges; changing your whole launcher takes a few days to get used to; and prayer times are only as accurate as the provider and location you select, so double-check against your local masjid. Best for Pakistani users who want their phone to support their deen instead of distracting from it.",
+   "seo_description": "Muslim Launcher is a free, open-source Android launcher with prayer times, Hijri date, Ibadah Mode, Qibla, Tasbih and Urdu support. No ads, no account. Download from Google Play.",
+   "seo_title": "Muslim Launcher App Download — Prayer Times Launcher | App Ustaad",
+   "slug": "muslim-launcher"
+  },
+  {
+   "category": "photography",
+   "developer": "FaceSwap Lab",
+   "features": [
+    "Real-time face swap from a gallery photo — it follows your head, smile and blinks",
+    "Works fully offline on your phone; photos and recordings are never uploaded",
+    "Two-person swap: you and a friend wear each other’s faces live",
+    "22 3D props, makeup and face paint, beauty sliders and 16 colour filters",
+    "Hair colour changer with 13 colours, plus background blur and replacement",
+    "Record videos with voice effects, GIFs and 9:16 clips for stories and shorts"
+   ],
+   "name": "FaceSwap Lab: Live Face Swap",
+   "package": "ph.mart.faceswap",
+   "review": "FaceSwap Lab is a live face-swap camera that launched in early December 2026, and its selling point is privacy: every swap runs on your own phone, works offline even in airplane mode, and never uploads your photos. Pick a clear front-facing photo and the selfie camera wears that face while you talk, laugh and record — it tracks hundreds of points on your face to follow your expressions. Pros: no account, no ads, no subscription and no daily limit, according to the listing; it is tuned for budget Android phones, which suits most Pakistani users; and the props, makeup and hair-colour tools make it a fun Snapchat-style filter camera even without swapping. Cons: results depend on a clear, well-lit photo, so blurry pictures look odd; face swapping can be misused, so only use photos of people who agreed — the app adds a small 'Face swapped' label for this reason; and heavy real-time effects will drain the battery on older phones. Best for making funny reels and reaction videos without sending your face to a server.",
+   "seo_description": "FaceSwap Lab swaps faces live on your selfie camera, fully offline and on-device — no uploads, no account, no ads. Funny filters, hair colours and video recording, free on Google Play.",
+   "seo_title": "FaceSwap Lab App Download — Live Face Swap Camera | App Ustaad",
+   "slug": "faceswap-lab-live-face-swap"
+  },
+  {
+   "category": "finance",
+   "developer": "Muhammad Saqlain Hamayon",
+   "features": [
+    "Digital khata book replacing the paper register — customers, balances and history",
+    "Udhar tracking: who owes you, how much, and what has been repaid",
+    "Daily sales and expense log you can update in seconds",
+    "Daily, weekly and monthly summaries of your shop’s activity",
+    "Works offline, so load-shedding or weak signal never stops your entries",
+    "Send customers their balance on WhatsApp (per the December 2026 update)"
+   ],
+   "name": "Zayyrah Business",
+   "package": "com.zayyrah.app",
+   "review": "Zayyrah Business is a digital khata app made for shopkeepers and small business owners in Pakistan, updated on Google Play in December 2026 with WhatsApp balance-sending and quicker sale entry. It replaces the paper register most dukaan owners still keep: add your customers, record udhar given and payments received, and log daily sales and expenses in seconds. Pros: it works offline, which matters during load-shedding and in areas with weak signal; customer balances and transaction history stay organised instead of getting lost in a notebook; and daily-to-monthly summaries show how the shop is actually doing. Cons: it is a small, newer app, so keep your paper backup until you trust it fully; your data lives on your device, so losing the phone without a backup could lose your records; and it is a ledger, not full accounting software, so bigger businesses will outgrow it. Best for grocery stores, tailors and small shops moving their udhar register onto the phone.",
+   "seo_description": "Zayyrah Business is a free digital khata (ledger) app for Pakistani shopkeepers: track udhar, daily sales and customer balances, even offline. Download from Google Play.",
+   "seo_title": "Zayyrah Business App Download — Digital Khata Book | App Ustaad",
+   "slug": "zayyrah-business-khata"
   }
  ],
  "categories": [
