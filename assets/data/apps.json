@@ -5089,6 +5089,78 @@
    "seo_description": "Zayyrah Business is a free digital khata (ledger) app for Pakistani shopkeepers: track udhar, daily sales and customer balances, even offline. Download from Google Play.",
    "seo_title": "Zayyrah Business App Download — Digital Khata Book | App Ustaad",
    "slug": "zayyrah-business-khata"
+  },
+  {
+   "slug": "pakistan-tv-digital",
+   "name": "Pakistan TV Digital",
+   "category": "entertainment",
+   "developer": "Pakistan TV Digital",
+   "package": "com.pakistantvdigital.app",
+   "seo_title": "Pakistan TV Digital App Download — PTV News & Kasauti | App Ustaad",
+   "seo_description": "Pakistan TV Digital is PTV’s official news app: live blogs, breaking alerts, short news videos, an interactive news globe and the AI-powered Kasauti quiz game. Free on Google Play.",
+   "features": [
+    "Interactive news globe — tap any country to see its last 24 hours of news",
+    "Live blogs on big stories plus breaking-news alerts as news happens",
+    "Sections for Latest, World, Pakistan, South Asia, Opinion and Sports",
+    "Short news videos and full Pakistan TV Digital show episodes in-app",
+    "Kasauti daily game: guess the personality in 20 questions and 3 guesses",
+    "Save stories for later, light/dark themes and adjustable text size"
+   ],
+   "review": "Pakistan TV Digital is the official app of Pakistan Television’s English-language digital news channel, formally launched in Islamabad in December 2026 for PTV’s 62nd anniversary. It mixes straight news — live blogs, breaking alerts and short video reports — with a playful extra: an AI-powered revival of Kasauti, the classic 1968 PTV quiz, where you identify a celebrity by asking up to 20 questions with three guesses. Pros: it is an official PTV app, so the news source is clear and accountable; the spinning news globe is a genuinely fun way to browse world headlines; and Kasauti gives you a reason to open it daily beyond headlines. Cons: coverage is English-language and news-focused, so drama and entertainment fans should look elsewhere; it is a brand-new app, so expect early bugs; and video streaming will eat mobile data if you are not on Wi-Fi. Best for Pakistanis at home and overseas who want PTV’s own take on Pakistan and world news, plus a daily quiz habit."
+  },
+  {
+   "slug": "snapdownloader-hd-video-saver",
+   "name": "SnapDownloader: HD Video Saver",
+   "category": "utilities",
+   "developer": "SnapDownloader",
+   "package": "com.snapdownloader",
+   "seo_title": "SnapDownloader App Download — HD Video Saver & Editor | App Ustaad",
+   "seo_description": "SnapDownloader saves videos, photos and profile pictures from public posts in HD, with a built-in trimmer, compressor and GIF maker. No login needed. Free with ads on Google Play.",
+   "features": [
+    "Paste a link or use Share — the video saves to the app library and your gallery",
+    "Auto link detection: copy a link, open the app, tap Save",
+    "Photo, profile-picture (DP) and thumbnail saver in the best size available",
+    "Built-in editor: trim, compress, merge clips, make GIFs, extract audio",
+    "Reframe videos to 9:16, 1:1 or 4:5 for stories and posts",
+    "No sign-up or login; edits run on your phone, nothing is uploaded"
+   ],
+   "review": "SnapDownloader is a video downloader and editor from a Faisalabad-based developer, updated on Google Play in December 2026 with home-screen widgets for quick saving. The idea is simple: copy a link to a public post, open the app, and it detects the link and saves the video in the best quality the source offers — then lets you trim, compress or reframe it without a second app. Pros: no account or login is needed; the built-in editor (trimmer, compressor, merger, GIF maker, audio extractor) covers what most people open CapCut for; and profile-picture and thumbnail saving is handy for creators. Cons: the Play rating sat around 3.1 stars from about 1,259 ratings at our check, so some links will fail and you may need to retry on another server; the free version carries ads, with folders and faster saving behind Premium; and like every downloader, it only works with public content you have the right to save — respect copyright and each platform’s terms. Best for Pakistani creators and students saving their own clips, lectures and public videos for offline use."
+  },
+  {
+   "slug": "polkadot-private-chat-payments",
+   "name": "Polkadot",
+   "category": "social",
+   "developer": "POLKADOT COMMUNITY PTE. LTD.",
+   "package": "io.pcf.polkadotapp",
+   "seo_title": "Polkadot App Download — Private Chat & CASH Payments | App Ustaad",
+   "seo_description": "Polkadot is a free, open-source private messenger: end-to-end encrypted chats, voice and video calls and fee-free CASH payments, with no phone number or email needed. On Google Play.",
+   "features": [
+    "End-to-end encrypted messages, photos, videos and transfers by default",
+    "Voice and video calls inside the same conversation as your chat",
+    "Send CASH (1 CASH = 1 US dollar) in-chat with no sending or holding fees",
+    "Sign up with only a username — no phone number, no email address",
+    "No ads, no tracking, no analytics and no message-metadata collection",
+    "Open source; account keys are generated and kept on your phone"
+   ],
+   "review": "Polkadot is a new private messenger from the Polkadot Community Foundation, launched on Google Play on 9 December 2026. It combines end-to-end encrypted chat, voice and video calls and built-in payments in CASH, a US-dollar balance you can send inside a conversation with no fees. The Play listing showed about 4.7 stars from 152 ratings and over 1,000 downloads at our check. Pros: registration needs only a username, so your phone number stays private; everything is encrypted by default and the code is open source; and payments sit inside the chat instead of a separate wallet app. Cons: almost nobody in Pakistan is on it yet, so it only works if your circle joins too; topping up CASH depends on card and bank providers in your country, which may ask for ID verification and charge their own fees, so check Pakistan support before relying on it; and losing your recovery phrase can mean losing the account. Best for privacy-minded users who want a WhatsApp alternative with payments built in — and who understand it is still very new."
+  },
+  {
+   "slug": "bixberry-earn-rewards",
+   "name": "Bixberry",
+   "category": "finance",
+   "developer": "CLOUDSQUAD, UAB",
+   "package": "ai.bixberry.app",
+   "seo_title": "Bixberry App Download — Earn Rewards Sharing Internet | App Ustaad",
+   "seo_description": "Bixberry rewards you for sharing spare internet so AI services can fetch live web data. Read our honest review first: gift cards only, slow payouts and real risks. Free on Google Play.",
+   "features": [
+    "Shares a portion of your connection so AI services can fetch live web data",
+    "You approve sharing first and can pause or stop it anytime in settings",
+    "Wi-Fi-only mode available so your mobile data package is not touched",
+    "Activity dashboard showing status, requests completed and rewards",
+    "Rewards redeemable for gift cards from thousands of brands",
+    "Referral programme for inviting friends"
+   ],
+   "review": "Bixberry is an earning app with a simple pitch: let AI companies route small web checks — prices, listings, opening hours — through your internet connection, and earn rewards in return. It is run by Cloudsquad, a registered company in Lithuania, and the Play listing showed about 4.1 stars from roughly 26,866 ratings at our check. Read the cons before installing. Pros: it runs quietly in the background with no daily tasks; you control sharing and can limit it to Wi-Fi only; and the company says it never touches your files, photos, messages or browsing. Cons: this is bandwidth-sharing, meaning your IP address becomes an exit point for other people’s requests — Bixberry’s own terms warn this can breach some internet providers’ agreements and may trigger extra CAPTCHAs on websites; payouts are gift cards only, not Easypaisa, JazzCash or cash, with a first cash-out around $10 and $20 after that, which can take months on a Pakistani connection; and similar bandwidth apps have been removed from Google Play before, so treat any balance as money you might never collect. Best only for curious users on unlimited home Wi-Fi who fully understand IP sharing — most Pakistanis will earn more, safely, from reselling or freelancing apps instead."
   }
  ],
  "categories": [
@@ -5417,6 +5489,12 @@
    "excerpt": "Camera-counted push-ups, habit RPGs and step counters — free ways to stay fit at home in Pakistan, no gym needed.",
    "slug": "best-home-workout-fitness-apps-pakistan-2026",
    "title": "Best Home Workout & Fitness Apps in Pakistan 2026"
+  },
+  {
+   "slug": "best-made-in-pakistan-apps-2026",
+   "title": "Best Made-in-Pakistan Apps 2026",
+   "excerpt": "ChatT, StocksPK, Pakistan TV Digital and more — the best Pakistani apps of 2026 for chat, investing, news, business and earning, all free on Google Play.",
+   "content": "1. ChatT Messenger — Pakistan’s own messenger with end-to-end encrypted chats and calls, Urdu interface and data stored on servers inside Pakistan. Our review: /apps/chatt-messenger-pakistan/.\n2. StocksPK — the SECP and CDC’s official gateway to the Pakistan Stock Exchange: one-time digital KYC and applications to multiple brokers from your phone. Our review: /apps/stockspk/.\n3. Pakistan TV Digital — PTV’s official news app with live blogs, an interactive news globe and the AI-powered Kasauti quiz. Our review: /apps/pakistan-tv-digital/.\n4. Zayyrah Business — a digital khata book for shopkeepers: udhar tracking, daily sales and customer balances, even offline. Our review: /apps/zayyrah-business-khata/.\n5. Markaz — resell products on WhatsApp and Facebook with zero investment while Markaz handles stock, delivery and returns; profit lands in Easypaisa or JazzCash. Our review: /apps/markaz/.\n6. Muslim Launcher — a free, open-source home screen built around prayer times, Hijri date, Qibla and Tasbih, with Urdu support and no ads. Our review: /apps/muslim-launcher/.\n7. JazzCash and Easypaisa — the two mobile wallets almost every Pakistani phone needs for bills, transfers and payments. Our reviews: /apps/jazzcash/ and /apps/easypaisa/.\n8. Stay safe: install only from the official Google Play listings linked on each review page, never from APK sites, and never pay anyone who promises to 'activate' a Pakistani government or banking app for you."
   }
  ]
 }
