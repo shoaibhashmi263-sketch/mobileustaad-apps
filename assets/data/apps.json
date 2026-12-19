@@ -5449,6 +5449,76 @@
     "Visit neighbours' islands and decorate your own corner"
    ],
    "review": "Island 17: Merge & Build is the official mobile game of Daha 17, the Turkish drama known internationally as Torn Apart, and it has been climbing free-game charts since its late-November 2026 release, passing 100,000 installs on Google Play. You merge items on a board to fill characters' orders, then spend the rewards building cafés, paths and buildings on your own island. Pros: Turkish dramas have a huge audience in Pakistan, and playing inside that world with familiar characters is the main attraction; merge gameplay is relaxing and easy to learn in minutes; and daily tasks plus neighbourhood visits give reasons to return. Cons: it needs an internet connection, so it is not an offline game for load-shedding hours; in-app purchases run up to premium prices, so watch accidental taps, especially with kids; and at roughly 700 MB it is heavy for low-storage phones. Best for Turkish-drama fans and casual players who enjoy merge-and-build games with a story flavour."
+  },
+  {
+   "slug": "video-downloader-fast-easy",
+   "name": "Video Downloader: Fast & Easy",
+   "category": "utilities",
+   "developer": "GOD HITECH JOINT STOCK COMPANY",
+   "package": "com.godhitech.video.downloader",
+   "seo_title": "Video Downloader — Save Videos Offline | App Ustaad",
+   "seo_description": "Video Downloader: Fast & Easy saves videos from most websites for offline viewing, with a built-in browser, quality choice and PIN-locked private folder. Free on Google Play.",
+   "features": [
+    "Paste a link or browse in the built-in browser to find videos",
+    "Choose quality up to 1080p when the source offers it, with file size shown first",
+    "Save audio only, or rename the file before saving",
+    "Up to 3 downloads at once, with resume and Wi-Fi-only option",
+    "PIN or fingerprint private folder that stays out of the gallery",
+    "Built-in player with pop-up playback and screen-off listening"
+   ],
+   "review": "Video Downloader: Fast & Easy is a straightforward offline saver for videos you own or have permission to keep: paste a link, or open the page in its built-in browser and tap download when a video is detected. Files land in your gallery, and the Wi-Fi-only setting is genuinely useful in Pakistan, where a few HD downloads can eat a small mobile data bundle. Pros: quality and file size are shown before you commit, so storage surprises are rare on budget phones; failed downloads resume instead of restarting from zero; and the PIN-locked private folder keeps saved clips out of the gallery. Cons: YouTube downloads are not supported, as Play Store policy requires; private or login-only videos cannot be saved; and it is ad-supported, so expect ads between downloads. Best for students and travellers who save lectures, recipes or their own clips to watch offline during load-shedding or long bus rides — only download content you have the rights or permission to save."
+  },
+  {
+   "slug": "reelshort-stream-drama-tv",
+   "name": "ReelShort - Stream Drama & TV",
+   "category": "entertainment",
+   "developer": "NewLeaf Publishing",
+   "package": "com.newleaf.app.android.victor",
+   "seo_title": "ReelShort App — Short Dramas Pakistan | App Ustaad",
+   "seo_description": "ReelShort streams one-minute vertical drama episodes in HD, with free episodes unlocked by ads, coins or a VIP subscription. Free to download on Google Play.",
+   "features": [
+    "One-minute vertical drama episodes made for phone viewing",
+    "Romance, revenge and billionaire melodrama series in HD",
+    "New shows and hundreds of episodes added every month",
+    "Free episodes via daily check-in, reward coins and watching ads",
+    "VIP subscription removes coins and ads for unlimited access"
+   ],
+   "review": "ReelShort is the short-drama app behind the one-minute vertical series format that has flooded social feeds: cliffhanger episodes of romance, revenge and secret-billionaire stories, each ending exactly where you need the next one. It is a legitimate Play Store streaming service, free to download, and early episodes of most series play without paying. Pros: episodes fit perfectly into rickshaw rides, tea breaks and load-shedding gaps; new series arrive constantly, so the catalogue never feels stale; and daily check-ins plus ad unlocks let patient viewers watch free. Cons: the coin system gets expensive fast once a series hooks you, and VIP pricing is steep in rupee terms; stories are melodramatic by design, not quality television; and streaming in HD uses serious data, so Wi-Fi is your friend. Best for Pakistani drama fans who enjoy Turkish and Urdu serial twists in bite-size form — set a spending limit before the cliffhangers do it for you."
+  },
+  {
+   "slug": "google-one",
+   "name": "Google One",
+   "category": "utilities",
+   "developer": "Google LLC",
+   "package": "com.google.android.apps.subscriptions.red",
+   "seo_title": "Google One — Backup & Storage Pakistan | App Ustaad",
+   "seo_description": "Google One backs up your phone and manages Google Account storage across Drive, Gmail and Photos, starting with the free 15 GB. Free on Google Play.",
+   "features": [
+    "Automatic backup of photos, contacts and messages",
+    "See how your 15 GB free storage is split across Drive, Gmail and Photos",
+    "Restore your data when you break, lose or upgrade your phone",
+    "Optional paid membership for more storage space",
+    "Manage your plan and family sharing in one place"
+   ],
+   "review": "Google One is Google's own backup and storage manager, and for most Pakistani Android users it is the simplest protection against a lost, stolen or dead phone. It backs up photos, contacts and messages into the 15 GB that comes free with every Google Account, and shows exactly whether Drive, Gmail or Photos is eating that space. Pros: backup is automatic once set up, so it protects people who never remember to copy files; restoring onto a new phone is built into Android setup; and the storage breakdown finally explains the dreaded 'storage full' warning that also breaks WhatsApp backups. Cons: 15 GB fills quickly if you shoot lots of video, and extra space means a monthly subscription; it only covers Google services, not every app's data; and large backups need Wi-Fi and charging time. Best for anyone whose family photos and contacts live only on one phone — set it up before you need it, not after."
+  },
+  {
+   "slug": "applock-photo-vault",
+   "name": "AppLock",
+   "category": "utilities",
+   "developer": "PIPS Tech",
+   "package": "com.domobile.applock.ind",
+   "seo_title": "AppLock App — Lock Apps & Hide Photos Pakistan | App Ustaad",
+   "seo_description": "AppLock locks WhatsApp, gallery and other apps with PIN, pattern or fingerprint, and hides photos and videos in a vault. Free on Google Play.",
+   "features": [
+    "Lock WhatsApp, Instagram, Facebook, gallery and any chosen app",
+    "PIN, pattern, invisible pattern and fingerprint unlock",
+    "Photo and video vault with folder, audio and file lockers",
+    "Intruder selfie captures who tried to open locked apps",
+    "Disguise the icon as a calculator or compass",
+    "Incognito private browser and time-based auto-lock"
+   ],
+   "review": "AppLock is one of Pakistan's most downloaded tools apps for a simple reason: phones here are often shared with family, and not everything on them is for everyone. It puts a PIN, pattern or fingerprint in front of WhatsApp, gallery, banking and social apps, and hides private photos and videos in a separate vault. Pros: fingerprint unlock keeps it fast enough to use every day, not just once; the intruder selfie shows you who kept trying your pattern; and the disguised calculator icon plus invisible pattern stop shoulder-surfers. Cons: it asks for powerful permissions like device administrator and accessibility, so only install it from the official Play Store listing; ads appear in the free version; and forgetting your PIN is a headache, so keep recovery details safe. Best for anyone who hands their phone to kids, cousins or colleagues and wants chats, photos and wallets to stay private."
   }
  ],
  "categories": [
@@ -5795,6 +5865,12 @@
    "title": "Best Micro Task Earning Apps in Pakistan 2026",
    "excerpt": "Earn small amounts from surveys, micro-tasks and offers with no investment — the legitimate apps that pay Pakistanis via JazzCash, Easypaisa or Payoneer.",
    "content": "1. DarePK Worker — Pakistan's own micro-task marketplace: surveys, photo checks and data tasks, no joining fee, withdraw to JazzCash or Easypaisa from Rs 100. Our review: /apps/darepk-worker/.\n2. Toloka: Earn online — AI-training micro-tasks like labelling and answer checking, paid via Payoneer; good if your English is decent. Our review: /apps/toloka-earn-online/.\n3. Freecash: Earn Money — offers, games and surveys with multiple payout options; check which methods actually work from Pakistan before grinding. Our review: /apps/freecash-earn-money/.\n4. Google Opinion Rewards — tiny but reliable: short surveys paid as Google Play credit, perfect for buying apps and games. Our review: /apps/google-opinion-rewards/.\n5. Markaz — not micro-tasks but reselling: share products on WhatsApp, keep the profit, withdraw to JazzCash or Easypaisa. Our review: /apps/markaz/.\n6. PomPak – Learn to Earn — financial-literacy lessons with small rewards; mainly a learning app, backed by a serious programme. Our review: /apps/pompak-learn-to-earn/.\n7. The golden rule: if an earning app asks for a deposit, joining fee or 'activation' payment, it is not earning — it is a risk. Legitimate apps pay you; you never pay them first.\n8. Set expectations: micro-tasks are pocket money, not a salary. Use spare time, withdraw as soon as you hit the minimum, and never share your CNIC or wallet PIN with any app or 'agent'."
+  },
+  {
+   "slug": "best-phone-backup-storage-apps-pakistan-2026",
+   "title": "Best Phone Backup & Storage Apps in Pakistan 2026",
+   "excerpt": "Protect family photos, chats and contacts before your phone is lost or breaks — the free backup and storage apps that actually work in Pakistan, and how to stop 'storage full' for good.",
+   "content": "1. Google One — start here: it backs up photos, contacts and messages into your free 15 GB Google storage and shows whether Drive, Gmail or Photos is filling it. Our review: /apps/google-one/.\n2. Google Photos — automatic photo and video backup that frees space on your phone once copies are safely uploaded. Our review: /apps/google-photos/.\n3. Google Drive — keep documents, CNIC scans, CVs and receipts in the cloud, reachable from any phone or computer. Our review: /apps/google-drive/.\n4. Files by Google — finds duplicate photos, huge videos and junk files so backups stay small and fast on slow connections. Our review: /apps/files-by-google/.\n5. Zapya - File Transfer — move everything to a new phone over Wi-Fi without internet, useful when upgrading or handing a phone to family. Our review: /apps/zapya-file-transfer/.\n6. The WhatsApp rule: chat backups fail when Google storage is full, so check Google One monthly and delete old forwarded videos before they block your backup.\n7. Back up on Wi-Fi while charging, ideally overnight — a half-finished backup on mobile data helps nobody and eats your bundle.\n8. Never trust one copy: cloud backup plus an occasional copy to a laptop or memory card means a lost phone is an inconvenience, not a disaster."
   }
  ]
 }
