@@ -4,11 +4,20 @@
 Reads assets/data/apps.json, writes index.html, categories/, apps/, guides/,
 robots.txt and sitemap.xml. Official Play Store links only — never APKs.
 """
-import json, os, html as h
+import json, os, re, html as h, hashlib
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(BASE_DIR, 'site')
-DATA = json.load(open(os.path.join(BASE_DIR, 'assets/data/apps.json'), encoding='utf-8'))
+def _clean(o):
+    # Fix double-escaped literals in data (\\n, \\u2014) durably at load time.
+    if isinstance(o, str):
+        o = re.sub(r'\\u([0-9a-fA-F]{4})', lambda m: chr(int(m.group(1), 16)), o)
+        return o.replace('\\n', '\n').replace('\\t', ' ')
+    if isinstance(o, list): return [_clean(x) for x in o]
+    if isinstance(o, dict): return {k: _clean(v) for k, v in o.items()}
+    return o
+
+DATA = _clean(json.load(open(os.path.join(BASE_DIR, 'assets/data/apps.json'), encoding='utf-8')))
 BASE = 'https://apps.mobileustaad.com'
 MAIN = 'https://mobileustaad.com'
 
@@ -58,7 +67,8 @@ def head(title, desc, canon, og_img=None):
 <a class="back" href="{BASE}/">📱 App Ustaad</a> <span class="meta">· by <a href="{MAIN}/">Mobile Ustaad</a></span>
 """
 
-FOOT = f"""<footer><p>App Ustaad · Safe Android apps for Pakistan · All downloads via official Google Play Store links only. We never host APK files.</p></footer>
+FOOT = f"""<footer><p>App Ustaad · Safe Android apps for Pakistan · All downloads via official Google Play Store links only. We never host APK files.</p>
+<p><a href="{BASE}/about/">About</a> · <a href="{BASE}/contact/">Contact</a> · <a href="{BASE}/privacy-policy/">Privacy Policy</a> · <a href="{BASE}/terms/">Terms &amp; Disclaimer</a> · <a href="{MAIN}/">Mobile Ustaad</a></p></footer>
 </div>
 </body>
 </html>"""
@@ -113,7 +123,44 @@ def category_page(c, apps):
         f'<div class="cathead"><div class="ic">{c["icon"]}</div><h1>{h.escape(c["name"])} Apps</h1></div><p class="tag">{h.escape(c["description"])}</p>'
         f'<div class="grid">{cards}</div>' + FOOT)
 
-def app_page(a, cats):
+CONTACT_EMAIL = 'shoaibhashmi263@gmail.com'  # already public on mobileustaad.com/contact
+
+def _pick(slug, options):
+    return options[int(hashlib.md5(slug.encode()).hexdigest(), 16) % len(options)]
+
+def app_title(a):
+    if a.get('seo_title'):
+        return a['seo_title']
+    return _pick(a['slug'], [
+        f'{a["name"]} for Android — Review & Download | App Ustaad',
+        f'{a["name"]} App Download in Pakistan — Review | App Ustaad',
+        f'{a["name"]} Android App Review & Play Store Link | App Ustaad',
+        f'{a["name"]} for Android: Features, Pros & Cons | App Ustaad',
+        f'{a["name"]} App Review for Pakistan — Safe Download | App Ustaad',
+    ])
+
+def app_desc(a, c):
+    if a.get('seo_description'):
+        return a['seo_description']
+    feat = a['features'][0].rstrip('.') if a['features'] else 'key features'
+    feat = feat[0].lower() + feat[1:]
+    if len(feat) > 70:
+        feat = feat[:67].rsplit(' ', 1)[0] + '…'
+    return _pick(a['slug'] + 'd', [
+        f'{a["name"]} by {a["developer"]}: {c["name"].lower()} app review for Pakistan — {feat}. Pros, cons and official Google Play link.',
+        f'Review of {a["name"]} ({c["name"]}) for Android in Pakistan: {feat}, honest pros and cons, plus the official Play Store download link.',
+        f'{a["name"]} Android app: {feat}. Read our Pakistan-focused review and get it safely from the official Google Play Store.',
+        f'Is {a["name"]} worth installing? Our {c["name"].lower()} review covers {feat}, pros and cons, with the official Google Play link for Pakistan.',
+        f'{a["name"]} for Android in Pakistan — {feat}. Features, pros, cons and the safe official Google Play Store download link.',
+    ])[:165]
+
+CLAIM_RE = re.compile(
+    r'(\d(\.\d)?\s*(★|-star|stars?\b)|\d+(\.\d+)?\s*[MK]?\s*\+?\s*(installs|downloads)'
+    r'|top\s+(free|new|grossing)|#\s?\d+\s+(in|on|among)|number one|chart)', re.I)
+CLAIM_NOTE = ('<p class="meta">Note: ratings, install counts and chart positions mentioned above are '
+              'as listed on Google Play when reviewed; figures change — check the current listing before deciding.</p>')
+
+def app_page(a, cats, apps):
     c = next(x for x in cats if x['slug'] == a['category'])
     feats = ''.join(f'<li>{h.escape(f)}</li>' for f in a['features'])
     ld = {"@context": "https://schema.org", "@type": "MobileApplication",
@@ -122,35 +169,123 @@ def app_page(a, cats):
           "url": f'{BASE}/apps/{a["slug"]}/',
           "installUrl": play_url(a['package'])}
     og = f'<meta property="og:image" content="{BASE}/assets/app-icons/{h.escape(a["slug"])}.png" />\n' if os.path.exists(_icon_file(a['slug'])) else ''
-    return (head(a.get('seo_title') or f'{a["name"]} for Android — Review & Download | App Ustaad',
-                 a.get('seo_description') or f'{a["name"]} by {a["developer"]}: review, features and official Google Play Store download link for Pakistan.',
-                 f'{BASE}/apps/{a["slug"]}/')
-        .replace('</head>', f'{og}<script type="application/ld+json">{json.dumps(ld)}</script>\n</head>') +
+    note = CLAIM_NOTE if CLAIM_RE.search(a['review'] + ' ' + ' '.join(a['features'])) else ''
+    related = [x for x in apps if x['category'] == a['category'] and x['slug'] != a['slug']][:4]
+    rel = ''
+    if related:
+        cards = ''.join(
+            f'<a class="card" href="{BASE}/apps/{x["slug"]}/"><div class="ic">{card_icon(x, c["icon"])}</div><b>{h.escape(x["name"])}</b><div class="d">{h.escape(x["developer"])}</div></a>'
+            for x in related)
+        rel = f'<h2>More {h.escape(c["name"])} Apps</h2><div class="grid">{cards}</div>'
+    return (head(app_title(a), app_desc(a, c), f'{BASE}/apps/{a["slug"]}/')
+        .replace('</head>', f'{og}<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n</head>') +
         f'{app_icon(a["name"], a["slug"])}<h1>{h.escape(a["name"])}</h1>'
         f'<p class="meta">By {h.escape(a["developer"])} · Category: <a href="{BASE}/categories/{c["slug"]}/">{h.escape(c["name"])}</a></p>'
-        f'<p>{h.escape(a["review"])}</p>'
+        f'<p>{h.escape(a["review"])}</p>{note}'
         f'<div class="feat"><ul>{feats}</ul></div>'
         f'<a class="btn" href="{play_url(a["package"])}" rel="noopener">⬇ Get it on Google Play</a>'
-        f'<div class="warn">Always download from the official Play Store link above. Never install APK files from random websites.</div>' + FOOT)
+        f'<div class="warn">Always download from the official Play Store link above. Never install APK files from random websites.</div>'
+        + rel + FOOT)
 
-def guide_page(g):
-    steps = ''.join(f'<li>{h.escape(x.strip())}</li>' for x in g['content'].split('\n') if x.strip())
+def _linkify(text, apps_by_slug):
+    # Turn plain-text "/apps/{slug}/" references into clickable internal links.
+    esc = h.escape(text)
+    def sub(m):
+        slug = m.group(1)
+        name = apps_by_slug.get(slug, {}).get('name')
+        label = f'{h.escape(name)} review' if name else f'/apps/{slug}/'
+        return f'<a href="{BASE}/apps/{slug}/">{label}</a>'
+    return re.sub(r'/apps/([a-z0-9-]+)/', sub, esc)
+
+def guide_page(g, apps_by_slug):
+    steps = ''.join(f'<li>{_linkify(x.strip(), apps_by_slug)}</li>'
+                    for x in g['content'].split('\n') if x.strip())
     return (head(g.get('seo_title') or f'{g["title"]} | App Ustaad',
                  g.get('seo_description') or g['excerpt'], f'{BASE}/guides/{g["slug"]}/') +
         f'<h1>{h.escape(g["title"])}</h1><p class="tag">{h.escape(g["excerpt"])}</p>'
         f'<ol class="steps">{steps}</ol>' + FOOT)
 
+TRUST_PAGES = [
+ ('privacy-policy', 'Privacy Policy — App Ustaad | App Ustaad',
+  'How App Ustaad (apps.mobileustaad.com) handles privacy, cookies and Google advertising, and why we only link to official Google Play Store listings.',
+  'Privacy Policy', f'''
+<p class="meta">Last updated: 20 December 2026 · Applies to apps.mobileustaad.com (App Ustaad), operated by Mobile Ustaad.</p>
+<h2>What this site is</h2>
+<p>App Ustaad publishes reviews and guides about Android apps for users in Pakistan. We do not host, distribute or sell apps or APK files. Every download button links to the app's official listing on the Google Play Store, where Google and the app developer handle the download and installation.</p>
+<h2>Information we collect</h2>
+<p>You can read this site without creating an account. We do not ask for your name, phone number or payment details. Like most websites, our hosting provider may record standard server logs (IP address, browser type, pages visited, time of visit) for security and performance purposes.</p>
+<h2>Cookies and Google advertising</h2>
+<p>This site may display advertising served by Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this and other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and other sites on the internet.</p>
+<p>You may opt out of personalised advertising by visiting <a href="https://adssettings.google.com" rel="noopener">Google Ads Settings</a>. You can also opt out of some third-party vendors' use of cookies for personalised advertising at <a href="https://www.aboutads.info/choices/" rel="noopener">aboutads.info</a>. For details of how Google uses data, see <a href="https://policies.google.com/technologies/ads" rel="noopener">Google's advertising policies</a> and the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
+<p>Third-party ad networks may also place cookies or use web beacons to measure ad performance. We do not control those cookies; please check the relevant vendor's privacy policy for how to opt out.</p>
+<h2>External links: Google Play and app developers</h2>
+<p>When you tap a download button you leave this site for the Google Play Store. Apps you install are provided by their developers, and each app's own privacy policy governs the data it collects. Always review an app's Data safety section and permissions on its Play Store listing before installing, and only install from the official listing.</p>
+<h2>Children's privacy</h2>
+<p>This site is intended for a general audience and is not directed at children under 13. We do not knowingly collect personal information from children. Some apps reviewed here (for example live-streaming and social apps) carry their own age ratings on Google Play; parents should check those ratings and supervise younger users.</p>
+<h2>Your choices</h2>
+<p>You can block or delete cookies in your browser settings, opt out of personalised ads using the links above, and contact us about any privacy question at <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a>.</p>
+<h2>Changes to this policy</h2>
+<p>We may update this policy when our practices or advertising arrangements change. The date at the top shows the latest version.</p>'''),
+ ('about', 'About App Ustaad — Safe Android App Reviews for Pakistan | App Ustaad',
+  'About App Ustaad: how we review Android apps for Pakistan, our official Play Store-only download policy, and how ratings and claims are checked.',
+  'About App Ustaad', f'''
+<p>App Ustaad is the apps companion of <a href="{MAIN}/">Mobile Ustaad</a>, Pakistan's mobile phone price and review site. We review Android apps that Pakistani users actually install — games, video editors, finance and wallet apps, education, social and utility apps — and explain in plain language what each app does, who it suits, and what its drawbacks are.</p>
+<h2>How we review</h2>
+<p>Each app page is written by the App Ustaad team from the app's official Google Play Store listing and our knowledge of how the app behaves on the phones and networks common in Pakistan: budget devices, limited storage and mobile data costs all factor into our verdicts. We list honest pros and cons, flag safety issues such as stranger contact in live-chat apps or unrealistic earning claims, and say plainly when an app is new or unproven.</p>
+<p>Ratings, install counts and chart positions mentioned in a review are as listed on Google Play when the review was written. Those figures change over time, so always check the current listing before deciding.</p>
+<h2>Our download policy</h2>
+<p>We only link to official Google Play Store listings. We never host APK files and never link to APK mirror or mod sites, because sideloaded files are the most common route for Android malware in Pakistan. If an app is not on Google Play, we do not offer it for download.</p>
+<h2>Corrections</h2>
+<p>Apps change quickly. If you spot an outdated feature, a wrong developer name or a broken link, tell us via our <a href="{BASE}/contact/">contact page</a> and we will check and correct it.</p>'''),
+ ('contact', 'Contact App Ustaad — Corrections, App Suggestions & Copyright | App Ustaad',
+  'Contact App Ustaad for corrections, app suggestions, broken links or copyright concerns about apps.mobileustaad.com.',
+  'Contact App Ustaad', f'''
+<p>Questions, corrections or an app you want us to review? Email us at <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a>, or use the contact page of our main site, <a href="{MAIN}/contact/">Mobile Ustaad — Contact</a>.</p>
+<h2>What to include</h2>
+<ul>
+<li><strong>Corrections:</strong> the page link and what is wrong (feature, developer, category or link).</li>
+<li><strong>App suggestions:</strong> the app name and its official Google Play Store link. We only review apps listed on Google Play.</li>
+<li><strong>Copyright concerns:</strong> the page link, what material you own, and how to reach you. App names, icons and trademarks belong to their respective owners and are used here only to identify the apps reviewed.</li>
+<li><strong>Privacy questions:</strong> see our <a href="{BASE}/privacy-policy/">Privacy Policy</a> first; email us if anything is unclear.</li>
+</ul>
+<p>We read every message, but as a small team we cannot guarantee a reply to every email. We never ask for passwords, PINs or one-time codes — anyone asking for those in our name is a scammer.</p>'''),
+ ('terms', 'Terms & Disclaimer — App Ustaad | App Ustaad',
+  'Terms of use and disclaimer for App Ustaad: informational reviews, no affiliation with Google or app developers, earning and finance cautions, and legal-use-only download guidance.',
+  'Terms & Disclaimer', f'''
+<p class="meta">Last updated: 20 December 2026</p>
+<h2>Informational content only</h2>
+<p>App Ustaad provides reviews and guides for general information. App features, prices, ratings and availability change frequently and may differ from what a review describes; the official Google Play Store listing is the authoritative source at the time you install. Ratings, install counts and chart positions in reviews are as listed on Google Play when reviewed.</p>
+<h2>No affiliation</h2>
+<p>App Ustaad is not affiliated with, endorsed by or sponsored by Google, the Google Play Store, or any app developer reviewed here. Google Play and the Google Play logo are trademarks of Google LLC. All app names, icons and trademarks belong to their respective owners and are used only to identify the apps under review.</p>
+<h2>Downloads and your responsibility</h2>
+<p>We link only to official Google Play Store listings and never host APK files. Installing and using any app is your decision and responsibility: check the developer name, permissions and Data safety section on the listing before installing. Downloader and file-transfer apps must only be used for content you own or have permission to save; downloading or sharing copyrighted material without rights may violate the law and platform rules, and we do not support piracy.</p>
+<h2>Earning and finance apps</h2>
+<p>Reviews of earning, survey, wallet and finance apps are not financial advice and never guarantee income. Earning apps typically pay small amounts; never pay a deposit or "activation fee" to unlock earnings, and never share your PIN, OTP or CNIC images with anyone.</p>
+<h2>External links and liability</h2>
+<p>Links to Google Play and other sites are provided for convenience; we are not responsible for their content, policies or the apps they offer. To the extent permitted by law, App Ustaad is not liable for losses arising from reliance on review content or from apps installed via external links.</p>
+<h2>Contact</h2>
+<p>Questions about these terms: <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a> or our <a href="{BASE}/contact/">contact page</a>.</p>'''),
+]
+
+def trust_page(slug, title, desc, h1, body):
+    return (head(title, desc, f'{BASE}/{slug}/') +
+            f'<h1>{h.escape(h1)}</h1>{body}' + FOOT)
+
 def main():
     apps, cats, guides = DATA['apps'], DATA['categories'], DATA['guides']
+    apps_by_slug = {a['slug']: a for a in apps}
     write(f'{SITE}/index.html', home(apps, cats, guides))
     for c in cats:
         write(f'{SITE}/categories/{c["slug"]}/index.html', category_page(c, apps))
     for a in apps:
-        write(f'{SITE}/apps/{a["slug"]}/index.html', app_page(a, cats))
+        write(f'{SITE}/apps/{a["slug"]}/index.html', app_page(a, cats, apps))
     for g in guides:
-        write(f'{SITE}/guides/{g["slug"]}/index.html', guide_page(g))
+        write(f'{SITE}/guides/{g["slug"]}/index.html', guide_page(g, apps_by_slug))
+    for slug, title, desc, h1, body in TRUST_PAGES:
+        write(f'{SITE}/{slug}/index.html', trust_page(slug, title, desc, h1, body))
     urls = [BASE + '/'] + [f'{BASE}/categories/{c["slug"]}/' for c in cats] + \
-           [f'{BASE}/apps/{a["slug"]}/' for a in apps] + [f'{BASE}/guides/{g["slug"]}/' for g in guides]
+           [f'{BASE}/apps/{a["slug"]}/' for a in apps] + [f'{BASE}/guides/{g["slug"]}/' for g in guides] + \
+           [f'{BASE}/{slug}/' for slug, *_ in TRUST_PAGES]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
          ''.join(f'  <url><loc>{u}</loc><changefreq>weekly</changefreq></url>\n' for u in urls) + '</urlset>'
     write(f'{SITE}/sitemap.xml', sm)
