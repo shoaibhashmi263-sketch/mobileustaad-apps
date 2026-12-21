@@ -1509,16 +1509,18 @@
    "category": "entertainment",
    "developer": "ARY SERVICES LTD.",
    "features": [
-    "24/7 live streams of ARY Digital, ARY News, A Sports and more",
-    "Live A Sports HD: PSL, ICC tournaments and La Liga action in Pakistan",
-    "Full on-demand archive of ARY Digital's hit dramas and telefilms",
-    "Snips: trending short-form highlights and viral TV clips",
-    "Free tier with ads, plus a Premium option (around PKR 299-499/month) for ad-free viewing"
+    "Popular ARY dramas and series on demand, including trending and classic titles",
+    "Live sports streaming for major events as they happen",
+    "Exclusive originals and premium titles only on ARY Plus",
+    "Snips: short-form vertical videos for quick viewing",
+    "Live channels for real-time programming",
+    "Personalised recommendations and HD streaming on mobile"
    ],
-   "name": "ARY ZAP — Live TV, Sports & Dramas",
+   "name": "ARY Plus (formerly ARY ZAP)",
    "package": "com.release.arylive",
-   "review": "ARY ZAP is the official streaming home of the ARY network — dramas, news and sports in a single app. For Pakistani drama lovers it is the most complete way to watch ARY Digital's catalogue, and during PSL season the A Sports HD live stream makes it essential. Pros: official, legal streams of all ARY channels, strong live-sports coverage for cricket fans, free tier is genuinely usable. Cons: premium pricing adds up if you also pay for other services, and live matches can slow down at peak times. Best for drama fans and cricket followers who want ARY's content on their phone.",
-   "seo_title": "ARY ZAP App — Live TV, Sports & Dramas Download | App Ustaad",
+   "review": "ARY Plus, formerly ARY ZAP, is the official streaming home of ARY, and since ARY Digital dramas moved off YouTube it has become one of the most downloaded free apps in Pakistan. It combines full drama episodes and exclusive originals with live sports, live channels and short vertical Snips in one free app. Pros: it is the legitimate, official source for ARY dramas, so episodes arrive complete and in proper quality; live sports and channels sit alongside on-demand shows, replacing several separate apps; and Snips give you something to watch in a two-minute break. Cons: its Play Store rating is low, with many users complaining about buffering, sign-in and playback problems, especially on slower connections; streaming dramas in HD eats a mobile data bundle quickly, so Wi-Fi is strongly recommended; and the catalogue is ARY-only, so you still need Tamasha or Hum TV for other channels. Best for Pakistani drama fans who follow ARY serials and want the official app instead of random upload channels — install only the listing by ARY SERVICES LTD.",
+   "seo_description": "ARY Plus (formerly ARY ZAP) is ARY official streaming app for Pakistani dramas, exclusive originals, live sports, live channels and Snips. Free on Google Play.",
+   "seo_title": "ARY Plus App — Pakistani Dramas & Live TV | App Ustaad",
    "slug": "ary-zap"
   },
   {
@@ -5151,13 +5153,8 @@
    "slug": "zayyrah-business-khata"
   },
   {
-   "slug": "pakistan-tv-digital",
-   "name": "Pakistan TV Digital",
    "category": "entertainment",
    "developer": "Pakistan TV Digital",
-   "package": "com.pakistantvdigital.app",
-   "seo_title": "Pakistan TV Digital App Download — PTV News & Kasauti | App Ustaad",
-   "seo_description": "Pakistan TV Digital is PTV’s official news app: live blogs, breaking alerts, short news videos, an interactive news globe and the AI-powered Kasauti quiz game. Free on Google Play.",
    "features": [
     "Interactive news globe — tap any country to see its last 24 hours of news",
     "Live blogs on big stories plus breaking-news alerts as news happens",
@@ -5166,16 +5163,16 @@
     "Kasauti daily game: guess the personality in 20 questions and 3 guesses",
     "Save stories for later, light/dark themes and adjustable text size"
    ],
-   "review": "Pakistan TV Digital is the official app of Pakistan Television’s English-language digital news channel, formally launched in Islamabad in December 2026 for PTV’s 62nd anniversary. It mixes straight news — live blogs, breaking alerts and short video reports — with a playful extra: an AI-powered revival of Kasauti, the classic 1968 PTV quiz, where you identify a celebrity by asking up to 20 questions with three guesses. Pros: it is an official PTV app, so the news source is clear and accountable; the spinning news globe is a genuinely fun way to browse world headlines; and Kasauti gives you a reason to open it daily beyond headlines. Cons: coverage is English-language and news-focused, so drama and entertainment fans should look elsewhere; it is a brand-new app, so expect early bugs; and video streaming will eat mobile data if you are not on Wi-Fi. Best for Pakistanis at home and overseas who want PTV’s own take on Pakistan and world news, plus a daily quiz habit."
+   "name": "Pakistan TV Digital",
+   "package": "com.pakistantvdigital.app",
+   "review": "Pakistan TV Digital is the official app of Pakistan Television’s English-language digital news channel, formally launched in Islamabad in December 2026 for PTV’s 62nd anniversary. It mixes straight news — live blogs, breaking alerts and short video reports — with a playful extra: an AI-powered revival of Kasauti, the classic 1968 PTV quiz, where you identify a celebrity by asking up to 20 questions with three guesses. Pros: it is an official PTV app, so the news source is clear and accountable; the spinning news globe is a genuinely fun way to browse world headlines; and Kasauti gives you a reason to open it daily beyond headlines. Cons: coverage is English-language and news-focused, so drama and entertainment fans should look elsewhere; it is a brand-new app, so expect early bugs; and video streaming will eat mobile data if you are not on Wi-Fi. Best for Pakistanis at home and overseas who want PTV’s own take on Pakistan and world news, plus a daily quiz habit.",
+   "seo_description": "Pakistan TV Digital is PTV’s official news app: live blogs, breaking alerts, short news videos, an interactive news globe and the AI-powered Kasauti quiz game. Free on Google Play.",
+   "seo_title": "Pakistan TV Digital App Download — PTV News & Kasauti | App Ustaad",
+   "slug": "pakistan-tv-digital"
   },
   {
-   "slug": "snapdownloader-hd-video-saver",
-   "name": "SnapDownloader: HD Video Saver",
    "category": "utilities",
    "developer": "SnapDownloader",
-   "package": "com.snapdownloader",
-   "seo_title": "SnapDownloader App Download — HD Video Saver & Editor | App Ustaad",
-   "seo_description": "SnapDownloader saves videos, photos and profile pictures from public posts in HD, with a built-in trimmer, compressor and GIF maker. No login needed. Free with ads on Google Play.",
    "features": [
     "Paste a link or use Share — the video saves to the app library and your gallery",
     "Auto link detection: copy a link, open the app, tap Save",
@@ -5184,16 +5181,16 @@
     "Reframe videos to 9:16, 1:1 or 4:5 for stories and posts",
     "No sign-up or login; edits run on your phone, nothing is uploaded"
    ],
-   "review": "SnapDownloader is a video downloader and editor from a Faisalabad-based developer, updated on Google Play in December 2026 with home-screen widgets for quick saving. The idea is simple: copy a link to a public post, open the app, and it detects the link and saves the video in the best quality the source offers — then lets you trim, compress or reframe it without a second app. Pros: no account or login is needed; the built-in editor (trimmer, compressor, merger, GIF maker, audio extractor) covers what most people open CapCut for; and profile-picture and thumbnail saving is handy for creators. Cons: the Play rating sat around 3.1 stars from about 1,259 ratings at our check, so some links will fail and you may need to retry on another server; the free version carries ads, with folders and faster saving behind Premium; and like every downloader, it only works with public content you have the right to save — respect copyright and each platform’s terms. Best for Pakistani creators and students saving their own clips, lectures and public videos for offline use."
+   "name": "SnapDownloader: HD Video Saver",
+   "package": "com.snapdownloader",
+   "review": "SnapDownloader is a video downloader and editor from a Faisalabad-based developer, updated on Google Play in December 2026 with home-screen widgets for quick saving. The idea is simple: copy a link to a public post, open the app, and it detects the link and saves the video in the best quality the source offers — then lets you trim, compress or reframe it without a second app. Pros: no account or login is needed; the built-in editor (trimmer, compressor, merger, GIF maker, audio extractor) covers what most people open CapCut for; and profile-picture and thumbnail saving is handy for creators. Cons: the Play rating sat around 3.1 stars from about 1,259 ratings at our check, so some links will fail and you may need to retry on another server; the free version carries ads, with folders and faster saving behind Premium; and like every downloader, it only works with public content you have the right to save — respect copyright and each platform’s terms. Best for Pakistani creators and students saving their own clips, lectures and public videos for offline use.",
+   "seo_description": "SnapDownloader saves videos, photos and profile pictures from public posts in HD, with a built-in trimmer, compressor and GIF maker. No login needed. Free with ads on Google Play.",
+   "seo_title": "SnapDownloader App Download — HD Video Saver & Editor | App Ustaad",
+   "slug": "snapdownloader-hd-video-saver"
   },
   {
-   "slug": "polkadot-private-chat-payments",
-   "name": "Polkadot",
    "category": "social",
    "developer": "POLKADOT COMMUNITY PTE. LTD.",
-   "package": "io.pcf.polkadotapp",
-   "seo_title": "Polkadot App Download — Private Chat & CASH Payments | App Ustaad",
-   "seo_description": "Polkadot is a free, open-source private messenger: end-to-end encrypted chats, voice and video calls and fee-free CASH payments, with no phone number or email needed. On Google Play.",
    "features": [
     "End-to-end encrypted messages, photos, videos and transfers by default",
     "Voice and video calls inside the same conversation as your chat",
@@ -5202,16 +5199,16 @@
     "No ads, no tracking, no analytics and no message-metadata collection",
     "Open source; account keys are generated and kept on your phone"
    ],
-   "review": "Polkadot is a new private messenger from the Polkadot Community Foundation, launched on Google Play on 9 December 2026. It combines end-to-end encrypted chat, voice and video calls and built-in payments in CASH, a US-dollar balance you can send inside a conversation with no fees. The Play listing showed about 4.7 stars from 152 ratings and over 1,000 downloads at our check. Pros: registration needs only a username, so your phone number stays private; everything is encrypted by default and the code is open source; and payments sit inside the chat instead of a separate wallet app. Cons: almost nobody in Pakistan is on it yet, so it only works if your circle joins too; topping up CASH depends on card and bank providers in your country, which may ask for ID verification and charge their own fees, so check Pakistan support before relying on it; and losing your recovery phrase can mean losing the account. Best for privacy-minded users who want a WhatsApp alternative with payments built in — and who understand it is still very new."
+   "name": "Polkadot",
+   "package": "io.pcf.polkadotapp",
+   "review": "Polkadot is a new private messenger from the Polkadot Community Foundation, launched on Google Play on 9 December 2026. It combines end-to-end encrypted chat, voice and video calls and built-in payments in CASH, a US-dollar balance you can send inside a conversation with no fees. The Play listing showed about 4.7 stars from 152 ratings and over 1,000 downloads at our check. Pros: registration needs only a username, so your phone number stays private; everything is encrypted by default and the code is open source; and payments sit inside the chat instead of a separate wallet app. Cons: almost nobody in Pakistan is on it yet, so it only works if your circle joins too; topping up CASH depends on card and bank providers in your country, which may ask for ID verification and charge their own fees, so check Pakistan support before relying on it; and losing your recovery phrase can mean losing the account. Best for privacy-minded users who want a WhatsApp alternative with payments built in — and who understand it is still very new.",
+   "seo_description": "Polkadot is a free, open-source private messenger: end-to-end encrypted chats, voice and video calls and fee-free CASH payments, with no phone number or email needed. On Google Play.",
+   "seo_title": "Polkadot App Download — Private Chat & CASH Payments | App Ustaad",
+   "slug": "polkadot-private-chat-payments"
   },
   {
-   "slug": "bixberry-earn-rewards",
-   "name": "Bixberry",
    "category": "finance",
    "developer": "CLOUDSQUAD, UAB",
-   "package": "ai.bixberry.app",
-   "seo_title": "Bixberry App Download — Earn Rewards Sharing Internet | App Ustaad",
-   "seo_description": "Bixberry rewards you for sharing spare internet so AI services can fetch live web data. Read our honest review first: gift cards only, slow payouts and real risks. Free on Google Play.",
    "features": [
     "Shares a portion of your connection so AI services can fetch live web data",
     "You approve sharing first and can pause or stop it anytime in settings",
@@ -5220,16 +5217,16 @@
     "Rewards redeemable for gift cards from thousands of brands",
     "Referral programme for inviting friends"
    ],
-   "review": "Bixberry is an earning app with a simple pitch: let AI companies route small web checks — prices, listings, opening hours — through your internet connection, and earn rewards in return. It is run by Cloudsquad, a registered company in Lithuania, and the Play listing showed about 4.1 stars from roughly 26,866 ratings at our check. Read the cons before installing. Pros: it runs quietly in the background with no daily tasks; you control sharing and can limit it to Wi-Fi only; and the company says it never touches your files, photos, messages or browsing. Cons: this is bandwidth-sharing, meaning your IP address becomes an exit point for other people’s requests — Bixberry’s own terms warn this can breach some internet providers’ agreements and may trigger extra CAPTCHAs on websites; payouts are gift cards only, not Easypaisa, JazzCash or cash, with a first cash-out around $10 and $20 after that, which can take months on a Pakistani connection; and similar bandwidth apps have been removed from Google Play before, so treat any balance as money you might never collect. Best only for curious users on unlimited home Wi-Fi who fully understand IP sharing — most Pakistanis will earn more, safely, from reselling or freelancing apps instead."
+   "name": "Bixberry",
+   "package": "ai.bixberry.app",
+   "review": "Bixberry is an earning app with a simple pitch: let AI companies route small web checks — prices, listings, opening hours — through your internet connection, and earn rewards in return. It is run by Cloudsquad, a registered company in Lithuania, and the Play listing showed about 4.1 stars from roughly 26,866 ratings at our check. Read the cons before installing. Pros: it runs quietly in the background with no daily tasks; you control sharing and can limit it to Wi-Fi only; and the company says it never touches your files, photos, messages or browsing. Cons: this is bandwidth-sharing, meaning your IP address becomes an exit point for other people’s requests — Bixberry’s own terms warn this can breach some internet providers’ agreements and may trigger extra CAPTCHAs on websites; payouts are gift cards only, not Easypaisa, JazzCash or cash, with a first cash-out around $10 and $20 after that, which can take months on a Pakistani connection; and similar bandwidth apps have been removed from Google Play before, so treat any balance as money you might never collect. Best only for curious users on unlimited home Wi-Fi who fully understand IP sharing — most Pakistanis will earn more, safely, from reselling or freelancing apps instead.",
+   "seo_description": "Bixberry rewards you for sharing spare internet so AI services can fetch live web data. Read our honest review first: gift cards only, slow payouts and real risks. Free on Google Play.",
+   "seo_title": "Bixberry App Download — Earn Rewards Sharing Internet | App Ustaad",
+   "slug": "bixberry-earn-rewards"
   },
   {
-   "slug": "freecash-earn-money",
-   "name": "Freecash: Earn Money",
    "category": "finance",
    "developer": "Almedia GmbH",
-   "package": "com.freecash.app2",
-   "seo_title": "Freecash App Download — Earn Money Playing Games | App Ustaad",
-   "seo_description": "Freecash pays coins for playing games, answering surveys and testing apps — 1,000 coins = $1. Honest Pakistan review: gift cards and crypto only, no PayPal. Free on Google Play.",
    "features": [
     "Earn coins by playing games, completing surveys and testing new apps",
     "1,000 coins equals $1 — every offer shows its reward before you start",
@@ -5238,16 +5235,16 @@
     "Daily bonuses and offer streaks for regular users",
     "Also works in a phone browser if you do not want another app installed"
    ],
-   "review": "Freecash is one of the world's biggest get-paid-to apps, run by Almedia GmbH in Berlin since 2020: advertisers pay it to promote games and surveys, and it shares part of that money with you in coins. Pakistanis can join, but read the payout reality first. Pros: it is a real, long-running company, not a fly-by-night earning APK; joining is free and game offers that pay roughly $0.20 to $1.50 do load for Pakistan; and gift cards such as Google Play credit are a usable reward here. Cons: Pakistan is not on Freecash's PayPal list and bank transfer is US/Europe only, so your realistic cash-out is gift cards or crypto (crypto carries about a 7% fee); the first withdrawal can require earning $5 to $20 depending on region, plus an ID check; and offers are thin in Pakistan, tracking sometimes fails, and using a VPN to grab foreign offers usually gets earnings cancelled. Best as pocket money for students who already play mobile games — never a salary, and never pay anyone who promises to 'unlock' Freecash earnings for you."
+   "name": "Freecash: Earn Money",
+   "package": "com.freecash.app2",
+   "review": "Freecash is one of the world's biggest get-paid-to apps, run by Almedia GmbH in Berlin since 2020: advertisers pay it to promote games and surveys, and it shares part of that money with you in coins. Pakistanis can join, but read the payout reality first. Pros: it is a real, long-running company, not a fly-by-night earning APK; joining is free and game offers that pay roughly $0.20 to $1.50 do load for Pakistan; and gift cards such as Google Play credit are a usable reward here. Cons: Pakistan is not on Freecash's PayPal list and bank transfer is US/Europe only, so your realistic cash-out is gift cards or crypto (crypto carries about a 7% fee); the first withdrawal can require earning $5 to $20 depending on region, plus an ID check; and offers are thin in Pakistan, tracking sometimes fails, and using a VPN to grab foreign offers usually gets earnings cancelled. Best as pocket money for students who already play mobile games — never a salary, and never pay anyone who promises to 'unlock' Freecash earnings for you.",
+   "seo_description": "Freecash pays coins for playing games, answering surveys and testing apps — 1,000 coins = $1. Honest Pakistan review: gift cards and crypto only, no PayPal. Free on Google Play.",
+   "seo_title": "Freecash App Download — Earn Money Playing Games | App Ustaad",
+   "slug": "freecash-earn-money"
   },
   {
-   "slug": "ultra-zoom-camera-hd",
-   "name": "Ultra Zoom Camera HD",
    "category": "photography",
    "developer": "ESIN GROUP PTE. LTD.",
-   "package": "com.esin.zoomcamera.camerahd",
-   "seo_title": "Ultra Zoom Camera HD App Download — 100x Zoom Camera | App Ustaad",
-   "seo_description": "Ultra Zoom Camera HD adds up to 100x digital zoom, filters and editing to any Android phone. Honest review: heavy ads and blurry at full zoom. Free on Google Play.",
    "features": [
     "Digital zoom up to 100x for distant subjects like signboards and stages",
     "Photo filters in retro, daylight and foggy styles",
@@ -5256,16 +5253,16 @@
     "Built-in gallery to organise photos and videos",
     "Zoom, filters and basic editing in one app"
    ],
-   "review": "Ultra Zoom Camera HD is climbing Pakistan's Play Store charts because every budget-phone owner wants the long zoom that only flagships advertise. It is a digital zoom camera with filters and a gallery, updated on 12 December 2026, and the Play listing showed about 3.9 stars from roughly 94,400 reviews at our check. Pros: it is free and simple; the zoom slider genuinely helps read a distant board, bus number or stage banner; and filters plus a built-in gallery mean one app instead of three. Cons: 100x here is digital cropping, not a telephoto lens — at full zoom photos turn soft and shaky, especially on Infinix, Tecno and other budget phones; reviews repeatedly complain about very frequent ads before you can even shoot; and your phone's own camera app will usually take a cleaner normal photo. Best as a free magnifier-style helper for distant details — for real photography, keep using your stock camera and move closer when you can."
+   "name": "Ultra Zoom Camera HD",
+   "package": "com.esin.zoomcamera.camerahd",
+   "review": "Ultra Zoom Camera HD is climbing Pakistan's Play Store charts because every budget-phone owner wants the long zoom that only flagships advertise. It is a digital zoom camera with filters and a gallery, updated on 12 December 2026, and the Play listing showed about 3.9 stars from roughly 94,400 reviews at our check. Pros: it is free and simple; the zoom slider genuinely helps read a distant board, bus number or stage banner; and filters plus a built-in gallery mean one app instead of three. Cons: 100x here is digital cropping, not a telephoto lens — at full zoom photos turn soft and shaky, especially on Infinix, Tecno and other budget phones; reviews repeatedly complain about very frequent ads before you can even shoot; and your phone's own camera app will usually take a cleaner normal photo. Best as a free magnifier-style helper for distant details — for real photography, keep using your stock camera and move closer when you can.",
+   "seo_description": "Ultra Zoom Camera HD adds up to 100x digital zoom, filters and editing to any Android phone. Honest review: heavy ads and blurry at full zoom. Free on Google Play.",
+   "seo_title": "Ultra Zoom Camera HD App Download — 100x Zoom Camera | App Ustaad",
+   "slug": "ultra-zoom-camera-hd"
   },
   {
-   "slug": "psca-public-safety-app",
-   "name": "PSCA - Public Safety",
    "category": "utilities",
    "developer": "Punjab Safe Cities Authority",
-   "package": "com.psca.ppic3.publicsafety",
-   "seo_title": "PSCA Public Safety App Download — Punjab Police Alert 15 | App Ustaad",
-   "seo_description": "PSCA Public Safety is Punjab Safe Cities Authority’s official app: Alert-15 emergency button, e-challan and complaints, plus new motorway travel, parking and EV charging tools. Free on Google Play.",
    "features": [
     "Alert-15 emergency button: calls Police-15 and shares live location with authorities and your emergency contacts",
     "New December 2026 update: live Motorway Police advisories on fog, weather, traffic and road closures",
@@ -5274,16 +5271,16 @@
     "Sign-language video support for hearing-impaired citizens",
     "Mera Pyara child safety QR and vehicle QR panic button registration"
    ],
-   "review": "PSCA - Public Safety is the official app of the Punjab Safe Cities Authority, and its 13 December 2026 update turned it from a police-alert tool into a daily travel companion for Punjab. Alongside the Alert-15 emergency button, it now carries live Motorway Police advisories — vital in December fog season — plus parking directions, vehicle fitness centres and EV charging locations. The Play listing showed about 3.6 stars from roughly 6,910 reviews at our check. Pros: it is an official government app, free with no ads; one tap calls Police-15 and sends your live location to authorities and emergency contacts; and support for women, children and hearing-impaired citizens is built in, not an afterthought. Cons: it covers Punjab only, so it will not help in Sindh, KP or Balochistan; the rating shows plenty of users hit bugs or slow responses, so in a real emergency also dial 15 or 1122 directly; and it is a large app that needs location permission to do its job. Best for everyone living or travelling in Punjab — install it from Google Play only, never from APK sites that imitate challan and police apps."
+   "name": "PSCA - Public Safety",
+   "package": "com.psca.ppic3.publicsafety",
+   "review": "PSCA - Public Safety is the official app of the Punjab Safe Cities Authority, and its 13 December 2026 update turned it from a police-alert tool into a daily travel companion for Punjab. Alongside the Alert-15 emergency button, it now carries live Motorway Police advisories — vital in December fog season — plus parking directions, vehicle fitness centres and EV charging locations. The Play listing showed about 3.6 stars from roughly 6,910 reviews at our check. Pros: it is an official government app, free with no ads; one tap calls Police-15 and sends your live location to authorities and emergency contacts; and support for women, children and hearing-impaired citizens is built in, not an afterthought. Cons: it covers Punjab only, so it will not help in Sindh, KP or Balochistan; the rating shows plenty of users hit bugs or slow responses, so in a real emergency also dial 15 or 1122 directly; and it is a large app that needs location permission to do its job. Best for everyone living or travelling in Punjab — install it from Google Play only, never from APK sites that imitate challan and police apps.",
+   "seo_description": "PSCA Public Safety is Punjab Safe Cities Authority’s official app: Alert-15 emergency button, e-challan and complaints, plus new motorway travel, parking and EV charging tools. Free on Google Play.",
+   "seo_title": "PSCA Public Safety App Download — Punjab Police Alert 15 | App Ustaad",
+   "slug": "psca-public-safety-app"
   },
   {
-   "slug": "dream-league-soccer-2027",
-   "name": "Dream League Soccer 2027",
    "category": "gaming",
    "developer": "First Touch Games Ltd.",
-   "package": "com.firsttouchgames.dls7",
-   "seo_title": "Dream League Soccer 2027 Download — DLS 27 Football Game | App Ustaad",
-   "seo_description": "Dream League Soccer 2027 (DLS 27) is out on Google Play: 4,000+ licensed players, new player collections and a revamped kit editor. Free to play with in-app purchases.",
    "features": [
     "Build a dream team from over 4,000 FIFPRO licensed players plus classic greats",
     "New Player Collections: complete sets to earn rewards",
@@ -5292,16 +5289,16 @@
     "Career mode against top clubs plus online multiplayer matches",
     "Free to play, with optional in-app purchases including random items"
    ],
-   "review": "Dream League Soccer 2027 — DLS 27 to its fans — arrived on Google Play on 4 December 2026 as the annual update to First Touch Games' football series, and it is already the version Pakistani players see in the store. The Play listing showed about 4.5 stars from roughly 14.9 million reviews at our check. Pros: over 4,000 licensed real players means your favourite stars are actually in the game; the new player collections give collectors a reason to log in daily; and DLS runs far lighter than the big console-style football games, which matters on the budget phones most Pakistanis play on. Cons: it is free to play but pushes in-app purchases, including random-item packs, so set a spending limit before handing the phone to kids; online matches need a stable connection and can lag on weak 4G; and building a top-rated squad without paying takes patience and grinding. Best for football fans who want a proper team-building game that still runs smoothly on an Infinix or Tecno."
+   "name": "Dream League Soccer 2027",
+   "package": "com.firsttouchgames.dls7",
+   "review": "Dream League Soccer 2027 — DLS 27 to its fans — arrived on Google Play on 4 December 2026 as the annual update to First Touch Games' football series, and it is already the version Pakistani players see in the store. The Play listing showed about 4.5 stars from roughly 14.9 million reviews at our check. Pros: over 4,000 licensed real players means your favourite stars are actually in the game; the new player collections give collectors a reason to log in daily; and DLS runs far lighter than the big console-style football games, which matters on the budget phones most Pakistanis play on. Cons: it is free to play but pushes in-app purchases, including random-item packs, so set a spending limit before handing the phone to kids; online matches need a stable connection and can lag on weak 4G; and building a top-rated squad without paying takes patience and grinding. Best for football fans who want a proper team-building game that still runs smoothly on an Infinix or Tecno.",
+   "seo_description": "Dream League Soccer 2027 (DLS 27) is out on Google Play: 4,000+ licensed players, new player collections and a revamped kit editor. Free to play with in-app purchases.",
+   "seo_title": "Dream League Soccer 2027 Download — DLS 27 Football Game | App Ustaad",
+   "slug": "dream-league-soccer-2027"
   },
   {
-   "slug": "silver-palace",
-   "name": "Silver Palace",
    "category": "gaming",
    "developer": "Elementa Games",
-   "package": "com.elementagames.silverpalace.google",
-   "seo_title": "Silver Palace Download — Open-World Detective RPG | App Ustaad",
-   "seo_description": "Silver Palace launched on Google Play on 14 December 2026 after 35 million pre-registrations. Unreal Engine 5 open-world detective RPG, free to play with in-app purchases.",
    "features": [
     "Open-world detective action RPG set in the city of Silvernia",
     "Built on Unreal Engine 5 with console-style graphics",
@@ -5310,16 +5307,16 @@
     "Also on PC and PS5, so progress can continue off the phone",
     "Free to play, with in-app purchases including random items"
    ],
-   "review": "Silver Palace is the biggest Android launch of December 2026: Elementa Games opened the servers on 14 December after more than 35 million pre-registrations, and the Play listing already shows over a million installs. You play a detective in Silvernia, mixing case-solving and exploration with fast character-based combat, all rendered in Unreal Engine 5. Pros: the graphics are genuinely console-grade for a phone game; the launch rewards are generous, with a free 5-star character and well over a hundred banner draws earnable in the opening weeks; and because it is also on PC and PS5, Pakistani players with a weak phone can still play on a bigger screen. Cons: this is a heavy game — expect a very large in-app download after the store install, so use Wi-Fi and keep plenty of free storage; it really wants a flagship-class phone with lots of RAM, and budget Infinix or Tecno models will struggle; and like other gacha RPGs it sells random-item pulls, so set a spending limit first. Best for gamers with a strong phone who want a proper open-world RPG, not a casual time-killer."
+   "name": "Silver Palace",
+   "package": "com.elementagames.silverpalace.google",
+   "review": "Silver Palace is the biggest Android launch of December 2026: Elementa Games opened the servers on 14 December after more than 35 million pre-registrations, and the Play listing already shows over a million installs. You play a detective in Silvernia, mixing case-solving and exploration with fast character-based combat, all rendered in Unreal Engine 5. Pros: the graphics are genuinely console-grade for a phone game; the launch rewards are generous, with a free 5-star character and well over a hundred banner draws earnable in the opening weeks; and because it is also on PC and PS5, Pakistani players with a weak phone can still play on a bigger screen. Cons: this is a heavy game — expect a very large in-app download after the store install, so use Wi-Fi and keep plenty of free storage; it really wants a flagship-class phone with lots of RAM, and budget Infinix or Tecno models will struggle; and like other gacha RPGs it sells random-item pulls, so set a spending limit first. Best for gamers with a strong phone who want a proper open-world RPG, not a casual time-killer.",
+   "seo_description": "Silver Palace launched on Google Play on 14 December 2026 after 35 million pre-registrations. Unreal Engine 5 open-world detective RPG, free to play with in-app purchases.",
+   "seo_title": "Silver Palace Download — Open-World Detective RPG | App Ustaad",
+   "slug": "silver-palace"
   },
   {
-   "slug": "manifesto-capitalism-roguelike",
-   "name": "MANIFESTO Capitalism Roguelike",
    "category": "gaming",
    "developer": "No More Robots",
-   "package": "com.breakpointgames.manifesto",
-   "seo_title": "MANIFESTO Capitalism Roguelike Download — Office Sim Game | App Ustaad",
-   "seo_description": "MANIFESTO Capitalism Roguelike is December 2026's breakout Android game: a satirical office-management roguelike, free to start with a one-time unlock and no ads.",
    "features": [
     "Satirical office-management sim: run a company, hit impossible sales targets",
     "Roguelike runs — every failed quarter teaches you a new trick",
@@ -5328,16 +5325,16 @@
     "No ads at all, per the Play listing",
     "Play the beginning free; one in-app purchase unlocks the full game"
    ],
-   "review": "MANIFESTO Capitalism Roguelike is the surprise hit of December 2026 — it passed a million Google Play downloads within about ten days of its 4 December release and topped global trending charts. You are the new CEO of a company that exists only to make money: hire employees, push them to hit unrealistic sales targets, stack power-ups, and when the quarter collapses, start again smarter, roguelike-style. Pros: the humour lands if you have ever worked in an office; there are no ads, which is rare for a trending free game; and the pricing is honest — the start is free and a single one-time purchase unlocks everything, instead of endless coin packs. Cons: the early Play rating sits around 3.3-3.4 stars, so launch bugs and difficulty spikes are real, even though the developer is patching fast; the full game is not free, so budget for the unlock if the demo hooks you; and the jokes are in English, so some satire may not land for every player. Best for anyone who likes management sims and dark comedy in short sessions."
+   "name": "MANIFESTO Capitalism Roguelike",
+   "package": "com.breakpointgames.manifesto",
+   "review": "MANIFESTO Capitalism Roguelike is the surprise hit of December 2026 — it passed a million Google Play downloads within about ten days of its 4 December release and topped global trending charts. You are the new CEO of a company that exists only to make money: hire employees, push them to hit unrealistic sales targets, stack power-ups, and when the quarter collapses, start again smarter, roguelike-style. Pros: the humour lands if you have ever worked in an office; there are no ads, which is rare for a trending free game; and the pricing is honest — the start is free and a single one-time purchase unlocks everything, instead of endless coin packs. Cons: the early Play rating sits around 3.3-3.4 stars, so launch bugs and difficulty spikes are real, even though the developer is patching fast; the full game is not free, so budget for the unlock if the demo hooks you; and the jokes are in English, so some satire may not land for every player. Best for anyone who likes management sims and dark comedy in short sessions.",
+   "seo_description": "MANIFESTO Capitalism Roguelike is December 2026's breakout Android game: a satirical office-management roguelike, free to start with a one-time unlock and no ads.",
+   "seo_title": "MANIFESTO Capitalism Roguelike Download — Office Sim Game | App Ustaad",
+   "slug": "manifesto-capitalism-roguelike"
   },
   {
-   "slug": "claude-duet",
-   "name": "Claude Duet",
    "category": "ai",
    "developer": "Anthropic, PBC",
-   "package": "com.anthropic.aibo",
-   "seo_title": "Claude Duet Download — Anthropic Proactive AI Agent | App Ustaad",
-   "seo_description": "Claude Duet is Anthropic's proactive AI agent app, out of research preview since 10 December 2026. Morning briefs and task help for paid Claude plans.",
    "features": [
     "Proactive AI agent: sends a morning brief before you ask",
     "Prepares you for meetings and starts first drafts of your work",
@@ -5346,16 +5343,16 @@
     "Checks with you before sensitive actions like sending mail or paying",
     "Included with Claude Pro, Max, Ultra and Team plans"
    ],
-   "review": "Claude Duet is Anthropic's newest app and a different idea from the regular Claude chatbot: instead of waiting for your question, it checks the tools you have connected — email, calendar and more — and comes to you with a morning brief, meeting prep and first drafts. It left research preview on 10 December 2026 with no waitlist in over 150 countries, and the Play listing showed about 3.7 stars from a few hundred early reviews at our check. Pros: it genuinely saves time if your work lives in email and documents; it asks before sensitive actions like sending a message or making a payment; and it is included in existing paid Claude plans at no extra charge. Cons: there is no free plan — you need Claude Pro or higher, which is a real monthly cost in rupees; availability depends on your billing country, so Pakistani subscribers should confirm inside the app before paying; and heavy tasks eat the same usage limits as the rest of Claude. Best for professionals already paying for Claude who want an assistant that starts work on its own."
+   "name": "Claude Duet",
+   "package": "com.anthropic.aibo",
+   "review": "Claude Duet is Anthropic's newest app and a different idea from the regular Claude chatbot: instead of waiting for your question, it checks the tools you have connected — email, calendar and more — and comes to you with a morning brief, meeting prep and first drafts. It left research preview on 10 December 2026 with no waitlist in over 150 countries, and the Play listing showed about 3.7 stars from a few hundred early reviews at our check. Pros: it genuinely saves time if your work lives in email and documents; it asks before sensitive actions like sending a message or making a payment; and it is included in existing paid Claude plans at no extra charge. Cons: there is no free plan — you need Claude Pro or higher, which is a real monthly cost in rupees; availability depends on your billing country, so Pakistani subscribers should confirm inside the app before paying; and heavy tasks eat the same usage limits as the rest of Claude. Best for professionals already paying for Claude who want an assistant that starts work on its own.",
+   "seo_description": "Claude Duet is Anthropic's proactive AI agent app, out of research preview since 10 December 2026. Morning briefs and task help for paid Claude plans.",
+   "seo_title": "Claude Duet Download — Anthropic Proactive AI Agent | App Ustaad",
+   "slug": "claude-duet"
   },
   {
-   "slug": "video-player-status-saver",
-   "name": "Video Player - Status Saver",
    "category": "utilities",
    "developer": "Innovate AI",
-   "package": "com.valortechnologies.statussaver",
-   "seo_title": "Video Player - Status Saver Download — Save WhatsApp Status | App Ustaad",
-   "seo_description": "Video Player - Status Saver combines an HD video player with one-tap WhatsApp status saving. Over a million installs since its 10 December 2026 Play launch.",
    "features": [
     "Save photo and video statuses to your gallery in one tap",
     "Built-in HD video player for MP4, MKV, AVI, MOV and more",
@@ -5364,16 +5361,16 @@
     "Smart gallery that organises all videos on your phone",
     "Quick repost and share of saved statuses"
    ],
-   "review": "Video Player - Status Saver is one of the fastest-rising utility apps on Google Play this month, passing a million installs within days of its 10 December 2026 release. It combines two things Pakistani users install separately all the time: a status saver for keeping WhatsApp photo and video statuses before they vanish, and a full HD video player for the files already on your phone. Pros: one app instead of two saves storage on budget phones; saving is genuinely one tap after you have viewed the status; and the player handles common formats like MKV without conversion. Cons: it is a brand-new app with almost no reviews yet, so quality is still unproven; it contains ads and in-app purchases, and free status savers are notorious for aggressive ads; and it needs storage permission to work, so only grant what it asks for and never share saved statuses without the owner's permission. It is not affiliated with WhatsApp or Meta. Best for heavy WhatsApp users who keep losing statuses they wanted to save."
+   "name": "Video Player - Status Saver",
+   "package": "com.valortechnologies.statussaver",
+   "review": "Video Player - Status Saver is one of the fastest-rising utility apps on Google Play this month, passing a million installs within days of its 10 December 2026 release. It combines two things Pakistani users install separately all the time: a status saver for keeping WhatsApp photo and video statuses before they vanish, and a full HD video player for the files already on your phone. Pros: one app instead of two saves storage on budget phones; saving is genuinely one tap after you have viewed the status; and the player handles common formats like MKV without conversion. Cons: it is a brand-new app with almost no reviews yet, so quality is still unproven; it contains ads and in-app purchases, and free status savers are notorious for aggressive ads; and it needs storage permission to work, so only grant what it asks for and never share saved statuses without the owner's permission. It is not affiliated with WhatsApp or Meta. Best for heavy WhatsApp users who keep losing statuses they wanted to save.",
+   "seo_description": "Video Player - Status Saver combines an HD video player with one-tap WhatsApp status saving. Over a million installs since its 10 December 2026 Play launch.",
+   "seo_title": "Video Player - Status Saver Download — Save WhatsApp Status | App Ustaad",
+   "slug": "video-player-status-saver"
   },
   {
-   "slug": "darepk-worker",
-   "name": "DarePK Worker",
    "category": "finance",
    "developer": "ATICMATIC (SMC-PRIVATE) LIMITED",
-   "package": "com.aticmatic.darepkworker",
-   "seo_title": "DarePK Worker Download — Micro Tasks Earn in Pakistan | App Ustaad",
-   "seo_description": "DarePK Worker is a Pakistani micro-task earning app: surveys, photo checks and small online tasks, with withdrawals to JazzCash or Easypaisa from Rs 100. No joining fee.",
    "features": [
     "Browse micro-tasks by category: surveys, photo proof, data checks, short writing",
     "Reward and requirements shown before you start each task",
@@ -5382,16 +5379,16 @@
     "No joining fee and no deposit for workers",
     "Urdu language option, made for Pakistani users"
    ],
-   "review": "DarePK Worker is the Android app for Dare.pk, a Pakistani micro-task marketplace where businesses post small jobs — surveys, photo checks, app feedback, data checks and short writing — and workers complete them from their phone. The Play listing showed about 4.5 stars from over 4,600 reviews at our check. Pros: there is no joining fee or deposit, which is the single most important safety test for any earning app in Pakistan; payouts go to your own JazzCash or Easypaisa account with a low Rs 100 minimum; and each task shows its reward before you start, so you can skip anything not worth your time. Cons: task availability varies and some users report slow approvals and thin task supply, so income is small and irregular — treat it as pocket money, not a salary; a few Play reviews complain about rejected submissions, so follow instructions and proof requirements exactly; and earnings and withdrawals are managed on the dare.pk website, with the app linking out for wallet actions. Never pay anyone who claims a fee will unlock tasks or faster payouts. Best for students and beginners who want a no-investment way to earn small amounts in spare time."
+   "name": "DarePK Worker",
+   "package": "com.aticmatic.darepkworker",
+   "review": "DarePK Worker is the Android app for Dare.pk, a Pakistani micro-task marketplace where businesses post small jobs — surveys, photo checks, app feedback, data checks and short writing — and workers complete them from their phone. The Play listing showed about 4.5 stars from over 4,600 reviews at our check. Pros: there is no joining fee or deposit, which is the single most important safety test for any earning app in Pakistan; payouts go to your own JazzCash or Easypaisa account with a low Rs 100 minimum; and each task shows its reward before you start, so you can skip anything not worth your time. Cons: task availability varies and some users report slow approvals and thin task supply, so income is small and irregular — treat it as pocket money, not a salary; a few Play reviews complain about rejected submissions, so follow instructions and proof requirements exactly; and earnings and withdrawals are managed on the dare.pk website, with the app linking out for wallet actions. Never pay anyone who claims a fee will unlock tasks or faster payouts. Best for students and beginners who want a no-investment way to earn small amounts in spare time.",
+   "seo_description": "DarePK Worker is a Pakistani micro-task earning app: surveys, photo checks and small online tasks, with withdrawals to JazzCash or Easypaisa from Rs 100. No joining fee.",
+   "seo_title": "DarePK Worker Download — Micro Tasks Earn in Pakistan | App Ustaad",
+   "slug": "darepk-worker"
   },
   {
-   "slug": "x-video-downloader-player",
-   "name": "X Video Downloader & Player",
    "category": "utilities",
    "developer": "HongKong Daocheng Network Technology Co. Limited",
-   "package": "video.downloader.tiktok.instagram.file.saver.vault",
-   "seo_title": "X Video Downloader & Player Download — Save Videos HD | App Ustaad",
-   "seo_description": "X Video Downloader & Player detects and saves videos and photos from websites and social apps in HD, with MP3/MP4 formats and a built-in player. Free on Google Play.",
    "features": [
     "Automatic detection of downloadable videos and images while you browse",
     "Save from TikTok, Facebook, Instagram and other websites",
@@ -5400,16 +5397,16 @@
     "Built-in player and file manager for downloaded media",
     "HD video support for saving in higher quality"
    ],
-   "review": "X Video Downloader & Player is a fast-rising video downloader on Google Play, showing about 4.2 stars from over 66,000 reviews at our check. While you browse a website or social app it detects downloadable videos and photos, then lets you save them in the format and resolution you choose. Pros: automatic detection saves the copy-paste-link routine most downloaders need; format choice including MP3 is handy if you only want the audio of a clip; and pause/resume plus a built-in player make it practical on slow Pakistani mobile data. Cons: like all downloaders it contains ads, and some features may sit behind a paid tier; downloaders are frequently removed or restricted on Play, so always install from the official listing and expect occasional breakage when social apps change; and only download content you have the right to save — respect creators and each platform's rules. Best for users who regularly save reels, TikToks and clips to rewatch offline or share on WhatsApp."
+   "name": "X Video Downloader & Player",
+   "package": "video.downloader.tiktok.instagram.file.saver.vault",
+   "review": "X Video Downloader & Player is a fast-rising video downloader on Google Play, showing about 4.2 stars from over 66,000 reviews at our check. While you browse a website or social app it detects downloadable videos and photos, then lets you save them in the format and resolution you choose. Pros: automatic detection saves the copy-paste-link routine most downloaders need; format choice including MP3 is handy if you only want the audio of a clip; and pause/resume plus a built-in player make it practical on slow Pakistani mobile data. Cons: like all downloaders it contains ads, and some features may sit behind a paid tier; downloaders are frequently removed or restricted on Play, so always install from the official listing and expect occasional breakage when social apps change; and only download content you have the right to save — respect creators and each platform's rules. Best for users who regularly save reels, TikToks and clips to rewatch offline or share on WhatsApp.",
+   "seo_description": "X Video Downloader & Player detects and saves videos and photos from websites and social apps in HD, with MP3/MP4 formats and a built-in player. Free on Google Play.",
+   "seo_title": "X Video Downloader & Player Download — Save Videos HD | App Ustaad",
+   "slug": "x-video-downloader-player"
   },
   {
-   "slug": "hexa-word-relaxing-puzzle",
-   "name": "Hexa Word - Relaxing Puzzle",
    "category": "gaming",
    "developer": "Agave Plus",
-   "package": "com.agavegames.hexaword",
-   "seo_title": "Hexa Word Download — Relaxing Word Puzzle Game | App Ustaad",
-   "seo_description": "Hexa Word - Relaxing Puzzle is December 2026's breakout word game: slide across honeycomb letter tiles to build words. 4.9 stars and 100K+ installs on Google Play.",
    "features": [
     "Honeycomb board: slide your finger across hexagon letter tiles",
     "Build words to complete each level's hidden word list",
@@ -5418,16 +5415,16 @@
     "Short sessions that fit a chai break",
     "English vocabulary practice while you play"
    ],
-   "review": "Hexa Word - Relaxing Puzzle is the word game everyone is installing this December: it climbed into the top 10 free games on Google Play with a 4.9-star rating from thousands of reviews and over 100,000 installs at our check. Letters sit on a honeycomb board and you slide across touching tiles to build words and clear the hidden list. Pros: the honeycomb twist makes familiar word-search gameplay feel fresh; sessions are short and genuinely relaxing, with no timer pressure; and it doubles as light English vocabulary practice, useful for students. Cons: it is free with ads and in-app purchases ranging up to premium prices, so watch accidental taps, especially with kids; the word lists are English-only, which may frustrate Urdu-first players on harder levels; and at around 138 MB it is not tiny for low-storage phones. Best for word-puzzle fans who want a calm daily game instead of another battle royale."
+   "name": "Hexa Word - Relaxing Puzzle",
+   "package": "com.agavegames.hexaword",
+   "review": "Hexa Word - Relaxing Puzzle is the word game everyone is installing this December: it climbed into the top 10 free games on Google Play with a 4.9-star rating from thousands of reviews and over 100,000 installs at our check. Letters sit on a honeycomb board and you slide across touching tiles to build words and clear the hidden list. Pros: the honeycomb twist makes familiar word-search gameplay feel fresh; sessions are short and genuinely relaxing, with no timer pressure; and it doubles as light English vocabulary practice, useful for students. Cons: it is free with ads and in-app purchases ranging up to premium prices, so watch accidental taps, especially with kids; the word lists are English-only, which may frustrate Urdu-first players on harder levels; and at around 138 MB it is not tiny for low-storage phones. Best for word-puzzle fans who want a calm daily game instead of another battle royale.",
+   "seo_description": "Hexa Word - Relaxing Puzzle is December 2026's breakout word game: slide across honeycomb letter tiles to build words. 4.9 stars and 100K+ installs on Google Play.",
+   "seo_title": "Hexa Word Download — Relaxing Word Puzzle Game | App Ustaad",
+   "slug": "hexa-word-relaxing-puzzle"
   },
   {
-   "slug": "zudo-short-courses",
-   "name": "Zudo: 100+ Short Courses",
    "category": "education",
    "developer": "Airblack Technologies",
-   "package": "com.zudo",
-   "seo_title": "Zudo App Download — 100+ Short Courses to Earn Online | App Ustaad",
-   "seo_description": "Zudo offers 100+ short courses on Instagram growth, YouTube, freelancing, AI and e-commerce with certificates. Over 10 million installs on Google Play.",
    "features": [
     "100+ short courses: Instagram growth, YouTube earnings, freelancing, AI, e-commerce, beauty and fashion",
     "Lessons by creators and business experts, in short video format",
@@ -5436,16 +5433,16 @@
     "Aimed at students, homemakers and aspiring online earners",
     "Updated frequently, with new courses added through December 2026"
    ],
-   "review": "Zudo is one of the biggest new education apps on Google Play right now, passing 10 million installs with 100+ short courses on the skills Pakistanis search for most: Instagram growth, YouTube earnings, freelancing, AI tools, e-commerce and beauty. Pros: the course list matches real earning goals instead of school subjects; short video lessons fit around a job or studies; and certificates give beginners something to show clients. Cons: full access needs a paid subscription, and Play reviews include complaints about trial and AutoPay pricing being confusing — read every price screen carefully and check how cancellation works before subscribing; it is an Indian app, so some examples, prices and payment options may not match Pakistan, and you should confirm your payment method works before paying; and no course guarantees income, whatever the marketing suggests. Best for beginners who want structured, short lessons on earning online and are willing to practise, not just watch."
+   "name": "Zudo: 100+ Short Courses",
+   "package": "com.zudo",
+   "review": "Zudo is one of the biggest new education apps on Google Play right now, passing 10 million installs with 100+ short courses on the skills Pakistanis search for most: Instagram growth, YouTube earnings, freelancing, AI tools, e-commerce and beauty. Pros: the course list matches real earning goals instead of school subjects; short video lessons fit around a job or studies; and certificates give beginners something to show clients. Cons: full access needs a paid subscription, and Play reviews include complaints about trial and AutoPay pricing being confusing — read every price screen carefully and check how cancellation works before subscribing; it is an Indian app, so some examples, prices and payment options may not match Pakistan, and you should confirm your payment method works before paying; and no course guarantees income, whatever the marketing suggests. Best for beginners who want structured, short lessons on earning online and are willing to practise, not just watch.",
+   "seo_description": "Zudo offers 100+ short courses on Instagram growth, YouTube, freelancing, AI and e-commerce with certificates. Over 10 million installs on Google Play.",
+   "seo_title": "Zudo App Download — 100+ Short Courses to Earn Online | App Ustaad",
+   "slug": "zudo-short-courses"
   },
   {
-   "slug": "sindh-youth-card",
-   "name": "Sindh Youth Card",
    "category": "finance",
    "developer": "Sapphire Consulting Services",
-   "package": "pk.gos.sindhyouthcard",
-   "seo_title": "Sindh Youth Card App Download — Apply Online 2026 | App Ustaad",
-   "seo_description": "Sindh Youth Card is the official Government of Sindh app for youth aged 15-29: register for education help, skills training, internships and financial support.",
    "features": [
     "Official registration app for the Sindh Youth Card programme",
     "For eligible youth aged 15-29 across all 30 districts of Sindh",
@@ -5454,16 +5451,16 @@
     "Banking facilities via Zindigi by JS Bank, the programme partner",
     "Biometric sign-up and digital card activation inside the app"
    ],
-   "review": "Sindh Youth Card is the official app of the Government of Sindh youth programme launched on 23 November 2026, and registration happens only through this app — the official portal sindhyouthcard.gos.pk links straight to this Play listing. It connects eligible young people aged 15 to 29 with educational assistance, skills training, internships, employment opportunities and financial support, with banking through Zindigi by JS Bank. Pros: it is a genuine government programme with a verifiable official portal and developer, unlike the fake 'youth card' copies circulating on WhatsApp; one app covers education, training and banking instead of separate office visits; and registration is free. Cons: it is only for Sindh residents in the eligible age group, so youth in other provinces cannot use it; the app is new, so expect queues, verification delays and early bugs; and you must share CNIC and biometric details, so only ever install it from Google Play via the official portal — never from an APK link, and never pay anyone who promises faster approval. Best for Sindh students and young job-seekers who want scholarships, training or internship access through the official channel."
+   "name": "Sindh Youth Card",
+   "package": "pk.gos.sindhyouthcard",
+   "review": "Sindh Youth Card is the official app of the Government of Sindh youth programme launched on 23 November 2026, and registration happens only through this app — the official portal sindhyouthcard.gos.pk links straight to this Play listing. It connects eligible young people aged 15 to 29 with educational assistance, skills training, internships, employment opportunities and financial support, with banking through Zindigi by JS Bank. Pros: it is a genuine government programme with a verifiable official portal and developer, unlike the fake 'youth card' copies circulating on WhatsApp; one app covers education, training and banking instead of separate office visits; and registration is free. Cons: it is only for Sindh residents in the eligible age group, so youth in other provinces cannot use it; the app is new, so expect queues, verification delays and early bugs; and you must share CNIC and biometric details, so only ever install it from Google Play via the official portal — never from an APK link, and never pay anyone who promises faster approval. Best for Sindh students and young job-seekers who want scholarships, training or internship access through the official channel.",
+   "seo_description": "Sindh Youth Card is the official Government of Sindh app for youth aged 15-29: register for education help, skills training, internships and financial support.",
+   "seo_title": "Sindh Youth Card App Download — Apply Online 2026 | App Ustaad",
+   "slug": "sindh-youth-card"
   },
   {
-   "slug": "instinct-ai-assistant",
-   "name": "Instinct: Personal Assistant",
    "category": "ai",
    "developer": "Spear Street Technology",
-   "package": "co.instinct.mobile",
-   "seo_title": "Instinct AI Assistant Download — Personal AI Agent App | App Ustaad",
-   "seo_description": "Instinct is the viral personal AI assistant that now has its own Android app: chat, voice notes, files, calendar and contacts, free for now on Google Play.",
    "features": [
     "Chat with your personal AI assistant by text or voice note",
     "Send photos, files and scanned documents for it to work on",
@@ -5472,16 +5469,16 @@
     "Also reachable on Telegram, Signal and RCS messaging",
     "Free for now, with no subscription charged at launch"
    ],
-   "review": "Instinct is the personal AI assistant everyone was texting on WhatsApp this autumn, and in December 2026 it finally got its own Android app after Meta restricted third-party assistants on WhatsApp from 14 December. Instead of a dashboard, you simply message it like a human assistant — it can plan trips, handle reservations, order groceries and make phone calls, checking with you before sensitive actions or payments. Pros: the chat-first design needs no learning curve; memory, connected accounts and ongoing tasks carry across the app, Telegram and Signal; and it is free for now, earning from commerce partners rather than user fees. Cons: access has been invite-led, so not everyone gets in immediately; many of its booking and shopping partners are US services, so usefulness in Pakistan is still limited; and giving any assistant your contacts, calendar, location and a vault of logins is a serious privacy decision — connect only what you truly need. Best for early adopters in Pakistan who want to see where personal AI agents are heading, with eyes open about privacy."
+   "name": "Instinct: Personal Assistant",
+   "package": "co.instinct.mobile",
+   "review": "Instinct is the personal AI assistant everyone was texting on WhatsApp this autumn, and in December 2026 it finally got its own Android app after Meta restricted third-party assistants on WhatsApp from 14 December. Instead of a dashboard, you simply message it like a human assistant — it can plan trips, handle reservations, order groceries and make phone calls, checking with you before sensitive actions or payments. Pros: the chat-first design needs no learning curve; memory, connected accounts and ongoing tasks carry across the app, Telegram and Signal; and it is free for now, earning from commerce partners rather than user fees. Cons: access has been invite-led, so not everyone gets in immediately; many of its booking and shopping partners are US services, so usefulness in Pakistan is still limited; and giving any assistant your contacts, calendar, location and a vault of logins is a serious privacy decision — connect only what you truly need. Best for early adopters in Pakistan who want to see where personal AI agents are heading, with eyes open about privacy.",
+   "seo_description": "Instinct is the viral personal AI assistant that now has its own Android app: chat, voice notes, files, calendar and contacts, free for now on Google Play.",
+   "seo_title": "Instinct AI Assistant Download — Personal AI Agent App | App Ustaad",
+   "slug": "instinct-ai-assistant"
   },
   {
-   "slug": "downloader-video-downloader-vitmate",
-   "name": "Downloader - Video Downloader",
    "category": "utilities",
    "developer": "Leap Health Fitness Limited",
-   "package": "downloader.vitmate.downloaderapp",
-   "seo_title": "Downloader - Video Downloader App — Save Videos HD | App Ustaad",
-   "seo_description": "Downloader - Video Downloader auto-detects and saves videos from social apps and websites in HD. Rated about 4.7 stars from over 566,000 reviews on Google Play.",
    "features": [
     "Built-in browser that auto-detects downloadable videos",
     "One-click saving from social media sites and websites",
@@ -5490,16 +5487,16 @@
     "Fast download engine for large files",
     "Free on Google Play with optional ad-removal payment"
    ],
-   "review": "Downloader - Video Downloader is one of the highest-rated video downloaders on Google Play, showing about 4.7 stars from over 566,000 reviews at our check. You browse inside the app, play a video, and the built-in detector offers a one-click save in the format you choose. Pros: auto-detection is genuinely simple, even for non-technical users; format support is wide, including MP3 if you only want audio; and a one-time payment option removes ads forever instead of a monthly subscription. Cons: recent reviews complain that the free version's ads are frequent, long and sometimes tricky, with fake close buttons — tap carefully; like every downloader it cannot save YouTube videos due to Google policy; and downloaders are often removed or restricted on Play, so always install from the official listing. Only download content you have the right to save, and respect creators and each platform's rules. Best for Pakistani users who regularly save reels and clips to rewatch offline without burning mobile data twice."
+   "name": "Downloader - Video Downloader",
+   "package": "downloader.vitmate.downloaderapp",
+   "review": "Downloader - Video Downloader is one of the highest-rated video downloaders on Google Play, showing about 4.7 stars from over 566,000 reviews at our check. You browse inside the app, play a video, and the built-in detector offers a one-click save in the format you choose. Pros: auto-detection is genuinely simple, even for non-technical users; format support is wide, including MP3 if you only want audio; and a one-time payment option removes ads forever instead of a monthly subscription. Cons: recent reviews complain that the free version's ads are frequent, long and sometimes tricky, with fake close buttons — tap carefully; like every downloader it cannot save YouTube videos due to Google policy; and downloaders are often removed or restricted on Play, so always install from the official listing. Only download content you have the right to save, and respect creators and each platform's rules. Best for Pakistani users who regularly save reels and clips to rewatch offline without burning mobile data twice.",
+   "seo_description": "Downloader - Video Downloader auto-detects and saves videos from social apps and websites in HD. Rated about 4.7 stars from over 566,000 reviews on Google Play.",
+   "seo_title": "Downloader - Video Downloader App — Save Videos HD | App Ustaad",
+   "slug": "downloader-video-downloader-vitmate"
   },
   {
-   "slug": "island-17-merge-build",
-   "name": "Island 17: Merge & Build",
    "category": "gaming",
    "developer": "Erdi Yapım Apps",
-   "package": "com.daha17.game",
-   "seo_title": "Island 17 Merge & Build Download — Turkish Drama Game | App Ustaad",
-   "seo_description": "Island 17: Merge & Build is the official game of the Turkish series Daha 17 (Torn Apart): merge items, fill orders and build a seaside town. Free on Google Play.",
    "features": [
     "Official game of the Turkish TV series Daha 17 (Torn Apart)",
     "Merge matching items to complete friends' orders",
@@ -5508,16 +5505,16 @@
     "Daily tasks, weekly goals and neighbourhood races",
     "Visit neighbours' islands and decorate your own corner"
    ],
-   "review": "Island 17: Merge & Build is the official mobile game of Daha 17, the Turkish drama known internationally as Torn Apart, and it has been climbing free-game charts since its late-November 2026 release, passing 100,000 installs on Google Play. You merge items on a board to fill characters' orders, then spend the rewards building cafés, paths and buildings on your own island. Pros: Turkish dramas have a huge audience in Pakistan, and playing inside that world with familiar characters is the main attraction; merge gameplay is relaxing and easy to learn in minutes; and daily tasks plus neighbourhood visits give reasons to return. Cons: it needs an internet connection, so it is not an offline game for load-shedding hours; in-app purchases run up to premium prices, so watch accidental taps, especially with kids; and at roughly 700 MB it is heavy for low-storage phones. Best for Turkish-drama fans and casual players who enjoy merge-and-build games with a story flavour."
+   "name": "Island 17: Merge & Build",
+   "package": "com.daha17.game",
+   "review": "Island 17: Merge & Build is the official mobile game of Daha 17, the Turkish drama known internationally as Torn Apart, and it has been climbing free-game charts since its late-November 2026 release, passing 100,000 installs on Google Play. You merge items on a board to fill characters' orders, then spend the rewards building cafés, paths and buildings on your own island. Pros: Turkish dramas have a huge audience in Pakistan, and playing inside that world with familiar characters is the main attraction; merge gameplay is relaxing and easy to learn in minutes; and daily tasks plus neighbourhood visits give reasons to return. Cons: it needs an internet connection, so it is not an offline game for load-shedding hours; in-app purchases run up to premium prices, so watch accidental taps, especially with kids; and at roughly 700 MB it is heavy for low-storage phones. Best for Turkish-drama fans and casual players who enjoy merge-and-build games with a story flavour.",
+   "seo_description": "Island 17: Merge & Build is the official game of the Turkish series Daha 17 (Torn Apart): merge items, fill orders and build a seaside town. Free on Google Play.",
+   "seo_title": "Island 17 Merge & Build Download — Turkish Drama Game | App Ustaad",
+   "slug": "island-17-merge-build"
   },
   {
-   "slug": "video-downloader-fast-easy",
-   "name": "Video Downloader: Fast & Easy",
    "category": "utilities",
    "developer": "GOD HITECH JOINT STOCK COMPANY",
-   "package": "com.godhitech.video.downloader",
-   "seo_title": "Video Downloader — Save Videos Offline | App Ustaad",
-   "seo_description": "Video Downloader: Fast & Easy saves videos from most websites for offline viewing, with a built-in browser, quality choice and PIN-locked private folder. Free on Google Play.",
    "features": [
     "Paste a link or browse in the built-in browser to find videos",
     "Choose quality up to 1080p when the source offers it, with file size shown first",
@@ -5526,16 +5523,16 @@
     "PIN or fingerprint private folder that stays out of the gallery",
     "Built-in player with pop-up playback and screen-off listening"
    ],
-   "review": "Video Downloader: Fast & Easy is a straightforward offline saver for videos you own or have permission to keep: paste a link, or open the page in its built-in browser and tap download when a video is detected. Files land in your gallery, and the Wi-Fi-only setting is genuinely useful in Pakistan, where a few HD downloads can eat a small mobile data bundle. Pros: quality and file size are shown before you commit, so storage surprises are rare on budget phones; failed downloads resume instead of restarting from zero; and the PIN-locked private folder keeps saved clips out of the gallery. Cons: YouTube downloads are not supported, as Play Store policy requires; private or login-only videos cannot be saved; and it is ad-supported, so expect ads between downloads. Best for students and travellers who save lectures, recipes or their own clips to watch offline during load-shedding or long bus rides — only download content you have the rights or permission to save."
+   "name": "Video Downloader: Fast & Easy",
+   "package": "com.godhitech.video.downloader",
+   "review": "Video Downloader: Fast & Easy is a straightforward offline saver for videos you own or have permission to keep: paste a link, or open the page in its built-in browser and tap download when a video is detected. Files land in your gallery, and the Wi-Fi-only setting is genuinely useful in Pakistan, where a few HD downloads can eat a small mobile data bundle. Pros: quality and file size are shown before you commit, so storage surprises are rare on budget phones; failed downloads resume instead of restarting from zero; and the PIN-locked private folder keeps saved clips out of the gallery. Cons: YouTube downloads are not supported, as Play Store policy requires; private or login-only videos cannot be saved; and it is ad-supported, so expect ads between downloads. Best for students and travellers who save lectures, recipes or their own clips to watch offline during load-shedding or long bus rides — only download content you have the rights or permission to save.",
+   "seo_description": "Video Downloader: Fast & Easy saves videos from most websites for offline viewing, with a built-in browser, quality choice and PIN-locked private folder. Free on Google Play.",
+   "seo_title": "Video Downloader — Save Videos Offline | App Ustaad",
+   "slug": "video-downloader-fast-easy"
   },
   {
-   "slug": "reelshort-stream-drama-tv",
-   "name": "ReelShort - Stream Drama & TV",
    "category": "entertainment",
    "developer": "NewLeaf Publishing",
-   "package": "com.newleaf.app.android.victor",
-   "seo_title": "ReelShort App — Short Dramas Pakistan | App Ustaad",
-   "seo_description": "ReelShort streams one-minute vertical drama episodes in HD, with free episodes unlocked by ads, coins or a VIP subscription. Free to download on Google Play.",
    "features": [
     "One-minute vertical drama episodes made for phone viewing",
     "Romance, revenge and billionaire melodrama series in HD",
@@ -5543,16 +5540,16 @@
     "Free episodes via daily check-in, reward coins and watching ads",
     "VIP subscription removes coins and ads for unlimited access"
    ],
-   "review": "ReelShort is the short-drama app behind the one-minute vertical series format that has flooded social feeds: cliffhanger episodes of romance, revenge and secret-billionaire stories, each ending exactly where you need the next one. It is a legitimate Play Store streaming service, free to download, and early episodes of most series play without paying. Pros: episodes fit perfectly into rickshaw rides, tea breaks and load-shedding gaps; new series arrive constantly, so the catalogue never feels stale; and daily check-ins plus ad unlocks let patient viewers watch free. Cons: the coin system gets expensive fast once a series hooks you, and VIP pricing is steep in rupee terms; stories are melodramatic by design, not quality television; and streaming in HD uses serious data, so Wi-Fi is your friend. Best for Pakistani drama fans who enjoy Turkish and Urdu serial twists in bite-size form — set a spending limit before the cliffhangers do it for you."
+   "name": "ReelShort - Stream Drama & TV",
+   "package": "com.newleaf.app.android.victor",
+   "review": "ReelShort is the short-drama app behind the one-minute vertical series format that has flooded social feeds: cliffhanger episodes of romance, revenge and secret-billionaire stories, each ending exactly where you need the next one. It is a legitimate Play Store streaming service, free to download, and early episodes of most series play without paying. Pros: episodes fit perfectly into rickshaw rides, tea breaks and load-shedding gaps; new series arrive constantly, so the catalogue never feels stale; and daily check-ins plus ad unlocks let patient viewers watch free. Cons: the coin system gets expensive fast once a series hooks you, and VIP pricing is steep in rupee terms; stories are melodramatic by design, not quality television; and streaming in HD uses serious data, so Wi-Fi is your friend. Best for Pakistani drama fans who enjoy Turkish and Urdu serial twists in bite-size form — set a spending limit before the cliffhangers do it for you.",
+   "seo_description": "ReelShort streams one-minute vertical drama episodes in HD, with free episodes unlocked by ads, coins or a VIP subscription. Free to download on Google Play.",
+   "seo_title": "ReelShort App — Short Dramas Pakistan | App Ustaad",
+   "slug": "reelshort-stream-drama-tv"
   },
   {
-   "slug": "google-one",
-   "name": "Google One",
    "category": "utilities",
    "developer": "Google LLC",
-   "package": "com.google.android.apps.subscriptions.red",
-   "seo_title": "Google One — Backup & Storage Pakistan | App Ustaad",
-   "seo_description": "Google One backs up your phone and manages Google Account storage across Drive, Gmail and Photos, starting with the free 15 GB. Free on Google Play.",
    "features": [
     "Automatic backup of photos, contacts and messages",
     "See how your 15 GB free storage is split across Drive, Gmail and Photos",
@@ -5560,16 +5557,16 @@
     "Optional paid membership for more storage space",
     "Manage your plan and family sharing in one place"
    ],
-   "review": "Google One is Google's own backup and storage manager, and for most Pakistani Android users it is the simplest protection against a lost, stolen or dead phone. It backs up photos, contacts and messages into the 15 GB that comes free with every Google Account, and shows exactly whether Drive, Gmail or Photos is eating that space. Pros: backup is automatic once set up, so it protects people who never remember to copy files; restoring onto a new phone is built into Android setup; and the storage breakdown finally explains the dreaded 'storage full' warning that also breaks WhatsApp backups. Cons: 15 GB fills quickly if you shoot lots of video, and extra space means a monthly subscription; it only covers Google services, not every app's data; and large backups need Wi-Fi and charging time. Best for anyone whose family photos and contacts live only on one phone — set it up before you need it, not after."
+   "name": "Google One",
+   "package": "com.google.android.apps.subscriptions.red",
+   "review": "Google One is Google's own backup and storage manager, and for most Pakistani Android users it is the simplest protection against a lost, stolen or dead phone. It backs up photos, contacts and messages into the 15 GB that comes free with every Google Account, and shows exactly whether Drive, Gmail or Photos is eating that space. Pros: backup is automatic once set up, so it protects people who never remember to copy files; restoring onto a new phone is built into Android setup; and the storage breakdown finally explains the dreaded 'storage full' warning that also breaks WhatsApp backups. Cons: 15 GB fills quickly if you shoot lots of video, and extra space means a monthly subscription; it only covers Google services, not every app's data; and large backups need Wi-Fi and charging time. Best for anyone whose family photos and contacts live only on one phone — set it up before you need it, not after.",
+   "seo_description": "Google One backs up your phone and manages Google Account storage across Drive, Gmail and Photos, starting with the free 15 GB. Free on Google Play.",
+   "seo_title": "Google One — Backup & Storage Pakistan | App Ustaad",
+   "slug": "google-one"
   },
   {
-   "slug": "applock-photo-vault",
-   "name": "AppLock",
    "category": "utilities",
    "developer": "PIPS Tech",
-   "package": "com.domobile.applock.ind",
-   "seo_title": "AppLock App — Lock Apps & Hide Photos Pakistan | App Ustaad",
-   "seo_description": "AppLock locks WhatsApp, gallery and other apps with PIN, pattern or fingerprint, and hides photos and videos in a vault. Free on Google Play.",
    "features": [
     "Lock WhatsApp, Instagram, Facebook, gallery and any chosen app",
     "PIN, pattern, invisible pattern and fingerprint unlock",
@@ -5578,16 +5575,16 @@
     "Disguise the icon as a calculator or compass",
     "Incognito private browser and time-based auto-lock"
    ],
-   "review": "AppLock is one of Pakistan's most downloaded tools apps for a simple reason: phones here are often shared with family, and not everything on them is for everyone. It puts a PIN, pattern or fingerprint in front of WhatsApp, gallery, banking and social apps, and hides private photos and videos in a separate vault. Pros: fingerprint unlock keeps it fast enough to use every day, not just once; the intruder selfie shows you who kept trying your pattern; and the disguised calculator icon plus invisible pattern stop shoulder-surfers. Cons: it asks for powerful permissions like device administrator and accessibility, so only install it from the official Play Store listing; ads appear in the free version; and forgetting your PIN is a headache, so keep recovery details safe. Best for anyone who hands their phone to kids, cousins or colleagues and wants chats, photos and wallets to stay private."
+   "name": "AppLock",
+   "package": "com.domobile.applock.ind",
+   "review": "AppLock is one of Pakistan's most downloaded tools apps for a simple reason: phones here are often shared with family, and not everything on them is for everyone. It puts a PIN, pattern or fingerprint in front of WhatsApp, gallery, banking and social apps, and hides private photos and videos in a separate vault. Pros: fingerprint unlock keeps it fast enough to use every day, not just once; the intruder selfie shows you who kept trying your pattern; and the disguised calculator icon plus invisible pattern stop shoulder-surfers. Cons: it asks for powerful permissions like device administrator and accessibility, so only install it from the official Play Store listing; ads appear in the free version; and forgetting your PIN is a headache, so keep recovery details safe. Best for anyone who hands their phone to kids, cousins or colleagues and wants chats, photos and wallets to stay private.",
+   "seo_description": "AppLock locks WhatsApp, gallery and other apps with PIN, pattern or fingerprint, and hides photos and videos in a vault. Free on Google Play.",
+   "seo_title": "AppLock App — Lock Apps & Hide Photos Pakistan | App Ustaad",
+   "slug": "applock-photo-vault"
   },
   {
-   "slug": "deikhlo-live-tv-dramas",
-   "name": "Deikhlo",
    "category": "entertainment",
    "developer": "DMDMAX PAKISTAN (PVT.) LIMITED",
-   "package": "com.dmdmax.goonj",
-   "seo_title": "Deikhlo — Live TV, Web Series & Movies | App Ustaad",
-   "seo_description": "Deikhlo is a Pakistani streaming app with live TV channels, web series, TV shows and movies in one free app. Download from the official Google Play Store.",
    "features": [
     "Live TV channels you can watch anytime on your phone",
     "Web series and TV shows alongside a movie library",
@@ -5595,16 +5592,16 @@
     "Made by a Pakistani company, DMDMAX Pakistan",
     "Free to download from the official Play Store listing"
    ],
-   "review": "Deikhlo is a home-grown Pakistani streaming app that puts live TV channels, web series, TV shows and movies behind one icon, so you do not need a separate app for every channel. It comes from DMDMAX Pakistan, the Islamabad-based media company, which makes it a legitimate local service rather than another anonymous streaming clone. Pros: live TV plus on-demand shows in one place suits households that have given up the cable connection; the mix of comedy, drama and lifestyle content matches what Pakistani families actually watch; and it is free to download from the official Play Store listing. Cons: it is a newer service, so the catalogue is still growing next to bigger rivals like Tamasha; streaming live TV eats mobile data quickly, so Wi-Fi or a large bundle is wise; and picture quality depends heavily on your connection speed. Best for Pakistani viewers who want local live channels and dramas on the phone without juggling several apps."
+   "name": "Deikhlo",
+   "package": "com.dmdmax.goonj",
+   "review": "Deikhlo is a home-grown Pakistani streaming app that puts live TV channels, web series, TV shows and movies behind one icon, so you do not need a separate app for every channel. It comes from DMDMAX Pakistan, the Islamabad-based media company, which makes it a legitimate local service rather than another anonymous streaming clone. Pros: live TV plus on-demand shows in one place suits households that have given up the cable connection; the mix of comedy, drama and lifestyle content matches what Pakistani families actually watch; and it is free to download from the official Play Store listing. Cons: it is a newer service, so the catalogue is still growing next to bigger rivals like Tamasha; streaming live TV eats mobile data quickly, so Wi-Fi or a large bundle is wise; and picture quality depends heavily on your connection speed. Best for Pakistani viewers who want local live channels and dramas on the phone without juggling several apps.",
+   "seo_description": "Deikhlo is a Pakistani streaming app with live TV channels, web series, TV shows and movies in one free app. Download from the official Google Play Store.",
+   "seo_title": "Deikhlo — Live TV, Web Series & Movies | App Ustaad",
+   "slug": "deikhlo-live-tv-dramas"
   },
   {
-   "slug": "hub-video-downloader",
-   "name": "Hub Video Downloader",
    "category": "utilities",
    "developer": "DOSA Apps",
-   "package": "hub.browser.video.downloader.saver",
-   "seo_title": "Hub Video Downloader — Save Videos Offline | App Ustaad",
-   "seo_description": "Hub Video Downloader uses a private built-in browser to save videos you own or may keep, with quality choice and background downloads. Free on Google Play.",
    "features": [
     "Private built-in browser that detects videos on pages you open",
     "Tap the download icon and pick the quality you need, up to HD where offered",
@@ -5613,16 +5610,16 @@
     "Saved videos go straight to your gallery for offline playback",
     "No YouTube downloading, in line with Play Store policy"
    ],
-   "review": "Hub Video Downloader, also listed as Save Hub, is a browser-based saver for videos you own or have permission to keep: open a page in its private browser, play the video, tap the download icon and choose a quality. It is one of the more established downloaders on the Play Store and was updated again in December 2026. Pros: the private browser keeps your viewing separate from your main browser history; pause and resume saves your data bundle when a connection drops mid-download; and background downloading lets you keep using the phone while large files finish. Cons: the free version is heavy on ads, and recent reviews complain they get in the way; the premium subscription is expensive and renews automatically, so check the price carefully before any trial; and copyrighted or YouTube content cannot be downloaded. Best for saving your own uploads, lectures and permitted clips to watch offline during load-shedding or travel — only download content you have the rights or permission to save."
+   "name": "Hub Video Downloader",
+   "package": "hub.browser.video.downloader.saver",
+   "review": "Hub Video Downloader, also listed as Save Hub, is a browser-based saver for videos you own or have permission to keep: open a page in its private browser, play the video, tap the download icon and choose a quality. It is one of the more established downloaders on the Play Store and was updated again in December 2026. Pros: the private browser keeps your viewing separate from your main browser history; pause and resume saves your data bundle when a connection drops mid-download; and background downloading lets you keep using the phone while large files finish. Cons: the free version is heavy on ads, and recent reviews complain they get in the way; the premium subscription is expensive and renews automatically, so check the price carefully before any trial; and copyrighted or YouTube content cannot be downloaded. Best for saving your own uploads, lectures and permitted clips to watch offline during load-shedding or travel — only download content you have the rights or permission to save.",
+   "seo_description": "Hub Video Downloader uses a private built-in browser to save videos you own or may keep, with quality choice and background downloads. Free on Google Play.",
+   "seo_title": "Hub Video Downloader — Save Videos Offline | App Ustaad",
+   "slug": "hub-video-downloader"
   },
   {
-   "slug": "preply-language-lessons",
-   "name": "Preply: Language Learning App",
    "category": "education",
    "developer": "Preply Inc.",
-   "package": "com.preply",
-   "seo_title": "Preply — Learn & Teach Languages Online | App Ustaad",
-   "seo_description": "Preply connects learners with 1-to-1 language tutors in 90+ languages, and Pakistanis can also earn by teaching Urdu, English or Arabic. Free on Google Play.",
    "features": [
     "1-to-1 live lessons with real tutors in over 90 languages",
     "Filter tutors by price, ratings and specialisation",
@@ -5630,16 +5627,16 @@
     "Progress tracking with personalised lesson plans",
     "Teach on the platform: offer Urdu, English or Arabic lessons and set your own rate"
    ],
-   "review": "Preply is a language platform built around real human tutors instead of game-style drills: you pick a teacher for English, Arabic, Korean or 90-plus other languages and take live 1-to-1 lessons from your phone. For Pakistanis it also works the other way round — fluent Urdu, English or Arabic speakers can register as tutors and earn from students abroad, which makes it one of the few legitimate skill-based earning routes in this catalog. Pros: real conversation builds speaking confidence faster than tapping through exercises; tutor prices and ratings are shown upfront, so you can start within a student budget; and as a tutor you set your own rate and hours from home. Cons: lessons are paid, and the subscription model with automatic payments draws complaints, so read the terms before subscribing; trial lessons for new tutors are unpaid and commission is high early on; and tutor earnings are withdrawn through Payoneer or Skrill, not directly to JazzCash or Easypaisa. Best for students preparing for IELTS, jobs or moving abroad, and for teachers in Pakistan who want foreign students without leaving home."
+   "name": "Preply: Language Learning App",
+   "package": "com.preply",
+   "review": "Preply is a language platform built around real human tutors instead of game-style drills: you pick a teacher for English, Arabic, Korean or 90-plus other languages and take live 1-to-1 lessons from your phone. For Pakistanis it also works the other way round — fluent Urdu, English or Arabic speakers can register as tutors and earn from students abroad, which makes it one of the few legitimate skill-based earning routes in this catalog. Pros: real conversation builds speaking confidence faster than tapping through exercises; tutor prices and ratings are shown upfront, so you can start within a student budget; and as a tutor you set your own rate and hours from home. Cons: lessons are paid, and the subscription model with automatic payments draws complaints, so read the terms before subscribing; trial lessons for new tutors are unpaid and commission is high early on; and tutor earnings are withdrawn through Payoneer or Skrill, not directly to JazzCash or Easypaisa. Best for students preparing for IELTS, jobs or moving abroad, and for teachers in Pakistan who want foreign students without leaving home.",
+   "seo_description": "Preply connects learners with 1-to-1 language tutors in 90+ languages, and Pakistanis can also earn by teaching Urdu, English or Arabic. Free on Google Play.",
+   "seo_title": "Preply — Learn & Teach Languages Online | App Ustaad",
+   "slug": "preply-language-lessons"
   },
   {
-   "slug": "prequel-photo-editor-filters",
-   "name": "PREQUEL: Photo Editor, Filters",
    "category": "photography",
    "developer": "Prequel Inc.",
-   "package": "com.prequel.app",
-   "seo_title": "PREQUEL — Photo Filters & Video Editor | App Ustaad",
-   "seo_description": "PREQUEL gives photos and videos the same aesthetic look with 200+ film, vintage and AI filters, face retouch and templates. Free on Google Play.",
    "features": [
     "Over 200 filters that work on both photos and videos",
     "Film, grain, VHS, polaroid and Y2K vintage camera looks",
@@ -5648,7 +5645,66 @@
     "Batch editing for up to 10 photos in one style",
     "Video templates and AI filter presets for quick edits"
    ],
-   "review": "PREQUEL is the filter app behind many of the aesthetic, film-style reels on Instagram and TikTok: pick a look once and apply the same grain, faded colour or VHS effect to both your photos and your videos. Its December 2026 update added fresh winter filters and presets, keeping it current with the trends Pakistani creators copy. Pros: matching photo and video filters give a whole feed one consistent style; vintage camera looks need no skill, just one tap; and batch editing styles a full set of wedding or trip photos in minutes. Cons: the best filters sit behind the Prequel Gold subscription, which renews automatically; premium filters are not always clearly marked before you apply them, which frustrates free users; and some AI features cost extra credits on top. Best for creators and students who want Snapchat-style effects and a polished feed without learning a full editor — cancel any trial in time if you do not plan to pay."
+   "name": "PREQUEL: Photo Editor, Filters",
+   "package": "com.prequel.app",
+   "review": "PREQUEL is the filter app behind many of the aesthetic, film-style reels on Instagram and TikTok: pick a look once and apply the same grain, faded colour or VHS effect to both your photos and your videos. Its December 2026 update added fresh winter filters and presets, keeping it current with the trends Pakistani creators copy. Pros: matching photo and video filters give a whole feed one consistent style; vintage camera looks need no skill, just one tap; and batch editing styles a full set of wedding or trip photos in minutes. Cons: the best filters sit behind the Prequel Gold subscription, which renews automatically; premium filters are not always clearly marked before you apply them, which frustrates free users; and some AI features cost extra credits on top. Best for creators and students who want Snapchat-style effects and a polished feed without learning a full editor — cancel any trial in time if you do not plan to pay.",
+   "seo_description": "PREQUEL gives photos and videos the same aesthetic look with 200+ film, vintage and AI filters, face retouch and templates. Free on Google Play.",
+   "seo_title": "PREQUEL — Photo Filters & Video Editor | App Ustaad",
+   "slug": "prequel-photo-editor-filters"
+  },
+  {
+   "category": "entertainment",
+   "developer": "SALAM ENTERTAINMENT PRIVATE LIMITED",
+   "features": [
+    "Urdu cartoons and stories made for Urdu-speaking children",
+    "Curated, handpicked shows promoting learning, values and creativity",
+    "Exclusive original series, including Islamic cartoon content",
+    "Safe, child-friendly environment with no random algorithm feed",
+    "Free content plus an optional premium subscription",
+    "Made in Pakistan by Salam Entertainment, Faisalabad"
+   ],
+   "name": "Salam Kids TV",
+   "package": "tv.salamkids",
+   "review": "Salam Kids TV is a Pakistani streaming app built only for children, with cartoons, stories and original series in Urdu instead of the endless English algorithm feed of YouTube Kids. It crossed 100K+ downloads on Google Play, and in December 2026 it began streaming Quaid Ki Kahani, Dadi Amma Ki Zubani, short Urdu episodes about Quaid-e-Azam for the next generation. Pros: everything is curated for Muslim, Urdu-speaking families, so parents are not gambling on what autoplay serves next; the company positions it as free of ads and algorithms, which matters for small children; and local stories in simple Urdu help kids connect with their own language and history. Cons: the library is still small next to YouTube, and parents in reviews ask for more videos; some content sits behind a premium subscription; and streaming video still needs a decent connection or Wi-Fi at home. Best for Pakistani parents who want safe Urdu screen time for children aged roughly 2 to 12 without handing them an open video feed.",
+   "seo_description": "Salam Kids TV is a Pakistani Urdu streaming app for children: curated cartoons, Islamic stories and original series in a safe, ad-free space. Free on Google Play.",
+   "seo_title": "Salam Kids TV — Urdu Cartoons for Kids | App Ustaad",
+   "slug": "salam-kids-tv"
+  },
+  {
+   "category": "shopping",
+   "developer": "ZAMA SHOPS (PRIVATE) LIMITED",
+   "features": [
+    "Post buy-and-sell ads in a few taps with photos and details",
+    "Categories from mobiles, cars and property to jobs, animals and services",
+    "Verified sellers and businesses to reduce fake listings",
+    "Built-in voice chat messaging between buyers and sellers",
+    "Referral and invite system with rewards for bringing new users",
+    "Payments integrated with Bank Alfalah, Easypaisa and JazzCash"
+   ],
+   "name": "ZAMA SHOPS Buy & Sell Pakistan",
+   "package": "com.zamashops",
+   "review": "Zama Shops is a Pakistani classified marketplace in the OLX mould: post an ad for a phone, bike, sofa or service, chat with buyers, and agree the price and delivery directly. It was updated again in December 2026 and adds two twists — verified sellers and a referral system that pays rewards for inviting new users, which puts it in the earning-apps conversation too. Pros: listing is free and takes minutes, so anyone can sell household items without a shop; seller verification and in-app voice chat make dealing with strangers a little safer; and Easypaisa, JazzCash and Bank Alfalah integration suits how Pakistanis actually pay. Cons: it is far smaller than OLX, so buyers may take longer to find your ad, especially outside big cities; referral rewards are a bonus, not an income — check the payout terms before inviting everyone you know; and classified scams still exist, so never send advance payment to an unverified seller and meet in a public place. Best for people in smaller cities and towns who want a local buy-sell option plus a small referral bonus on the side.",
+   "seo_description": "Zama Shops is a Pakistani classified marketplace to buy and sell new or used items, promote a business and earn referral rewards. Free on Google Play.",
+   "seo_title": "Zama Shops — Buy, Sell & Earn in Pakistan | App Ustaad",
+   "slug": "zama-shops-buy-sell-pakistan"
+  },
+  {
+   "category": "utilities",
+   "developer": "DC Mobile Studio",
+   "features": [
+    "Built-in browser with multiple search engines and auto video detection",
+    "Background and simultaneous multi-file downloads with real-time progress",
+    "Choose resolutions from 480p to 1080p and HD where the source offers them",
+    "Save in MP4, MP3, JPEG, PNG and other common formats",
+    "Built-in all-format player with casting and speed-up playback",
+    "Password protection for downloads, history and bookmarks, plus SD card support"
+   ],
+   "name": "W Video Downloader & Player",
+   "package": "wdownloader.webpage.picture.saver.video.downloader",
+   "review": "W Video Downloader & Player, also called WDownloader, is a browser-based saver for videos you own or have permission to keep: browse in the built-in browser, the app auto-detects playable videos, and you pick a quality and download in the background. It was updated again on 17 December 2026 and is one of the higher-rated downloaders on the Play Store. Pros: auto-detection plus multi-file background downloads make saving several permitted clips painless on a slow connection; resolution choice lets you protect a small data bundle and limited storage on budget phones; and password protection keeps downloads and history out of the gallery. Cons: it advertises a 1TB cloud service, but uploading personal videos to an unknown cloud is a privacy decision — think before you sync; free downloaders of this type are usually ad-supported, so expect ads; and copyrighted or YouTube content must not be downloaded, as the listing itself warns. Best for saving your own uploads, lectures and permitted clips to watch offline during load-shedding or travel — only download content you have the rights or permission to save.",
+   "seo_description": "W Video Downloader & Player auto-detects videos in its built-in browser and saves them for offline playback, with password protection. Free on Google Play.",
+   "seo_title": "W Video Downloader — Save Videos Offline | App Ustaad",
+   "slug": "w-video-downloader-player"
   }
  ],
  "categories": [
@@ -5979,28 +6035,34 @@
    "title": "Best Home Workout & Fitness Apps in Pakistan 2026"
   },
   {
-   "slug": "best-made-in-pakistan-apps-2026",
-   "title": "Best Made-in-Pakistan Apps 2026",
+   "content": "1. ChatT Messenger — Pakistan’s own messenger with end-to-end encrypted chats and calls, Urdu interface and data stored on servers inside Pakistan. Our review: /apps/chatt-messenger-pakistan/.\n2. StocksPK — the SECP and CDC’s official gateway to the Pakistan Stock Exchange: one-time digital KYC and applications to multiple brokers from your phone. Our review: /apps/stockspk/.\n3. Pakistan TV Digital — PTV’s official news app with live blogs, an interactive news globe and the AI-powered Kasauti quiz. Our review: /apps/pakistan-tv-digital/.\n4. Zayyrah Business — a digital khata book for shopkeepers: udhar tracking, daily sales and customer balances, even offline. Our review: /apps/zayyrah-business-khata/.\n5. Markaz — resell products on WhatsApp and Facebook with zero investment while Markaz handles stock, delivery and returns; profit lands in Easypaisa or JazzCash. Our review: /apps/markaz/.\n6. Muslim Launcher — a free, open-source home screen built around prayer times, Hijri date, Qibla and Tasbih, with Urdu support and no ads. Our review: /apps/muslim-launcher/.\n7. JazzCash and Easypaisa — the two mobile wallets almost every Pakistani phone needs for bills, transfers and payments. Our reviews: /apps/jazzcash/ and /apps/easypaisa/.\n8. Stay safe: install only from the official Google Play listings linked on each review page, never from APK sites, and never pay anyone who promises to 'activate' a Pakistani government or banking app for you.",
    "excerpt": "ChatT, StocksPK, Pakistan TV Digital and more — the best Pakistani apps of 2026 for chat, investing, news, business and earning, all free on Google Play.",
-   "content": "1. ChatT Messenger — Pakistan’s own messenger with end-to-end encrypted chats and calls, Urdu interface and data stored on servers inside Pakistan. Our review: /apps/chatt-messenger-pakistan/.\n2. StocksPK — the SECP and CDC’s official gateway to the Pakistan Stock Exchange: one-time digital KYC and applications to multiple brokers from your phone. Our review: /apps/stockspk/.\n3. Pakistan TV Digital — PTV’s official news app with live blogs, an interactive news globe and the AI-powered Kasauti quiz. Our review: /apps/pakistan-tv-digital/.\n4. Zayyrah Business — a digital khata book for shopkeepers: udhar tracking, daily sales and customer balances, even offline. Our review: /apps/zayyrah-business-khata/.\n5. Markaz — resell products on WhatsApp and Facebook with zero investment while Markaz handles stock, delivery and returns; profit lands in Easypaisa or JazzCash. Our review: /apps/markaz/.\n6. Muslim Launcher — a free, open-source home screen built around prayer times, Hijri date, Qibla and Tasbih, with Urdu support and no ads. Our review: /apps/muslim-launcher/.\n7. JazzCash and Easypaisa — the two mobile wallets almost every Pakistani phone needs for bills, transfers and payments. Our reviews: /apps/jazzcash/ and /apps/easypaisa/.\n8. Stay safe: install only from the official Google Play listings linked on each review page, never from APK sites, and never pay anyone who promises to 'activate' a Pakistani government or banking app for you."
+   "slug": "best-made-in-pakistan-apps-2026",
+   "title": "Best Made-in-Pakistan Apps 2026"
   },
   {
-   "slug": "best-status-saver-apps-pakistan-2026",
-   "title": "Best Status Saver Apps in Pakistan 2026",
+   "content": "1. Video Player - Status Saver — December 2026's fastest-rising saver: one-tap status saving plus a full HD video player in a single app, over a million installs in its first days. Our review: /apps/video-player-status-saver/.\n2. SnapDownloader: HD Video Saver — a dedicated HD video saver for statuses and clips when you want saving without the extra player. Our review: /apps/snapdownloader-hd-video-saver/.\n3. InSaver: All Video Downloader — an all-in-one downloader for saving videos from multiple apps, handy if statuses are only part of what you keep. Our review: /apps/insaver-all-video-downloader/.\n4. TikVid - TikTok Downloader — for TikTok specifically: save videos you want to rewatch or share on WhatsApp. Our review: /apps/tikvid-tiktok-downloader/.\n5. 1DM: Browser & Video Download — a download manager with a built-in browser for bigger files and resumable downloads on slow connections. Our review: /apps/1dm-browser-video-download/.\n6. How status savers work: view the status in WhatsApp first, then open the saver app — it reads the already-viewed status from your phone's storage. If a status does not appear, you probably have not viewed it yet.\n7. Stay safe: install only from the official Google Play listings linked on each review page, never from APK sites. No status saver is affiliated with WhatsApp or Meta, and you should always ask before reposting someone else's status.",
    "excerpt": "Save WhatsApp photo and video statuses before they vanish — the best status saver and video downloader apps for Pakistani Android users, all free on Google Play.",
-   "content": "1. Video Player - Status Saver — December 2026's fastest-rising saver: one-tap status saving plus a full HD video player in a single app, over a million installs in its first days. Our review: /apps/video-player-status-saver/.\n2. SnapDownloader: HD Video Saver — a dedicated HD video saver for statuses and clips when you want saving without the extra player. Our review: /apps/snapdownloader-hd-video-saver/.\n3. InSaver: All Video Downloader — an all-in-one downloader for saving videos from multiple apps, handy if statuses are only part of what you keep. Our review: /apps/insaver-all-video-downloader/.\n4. TikVid - TikTok Downloader — for TikTok specifically: save videos you want to rewatch or share on WhatsApp. Our review: /apps/tikvid-tiktok-downloader/.\n5. 1DM: Browser & Video Download — a download manager with a built-in browser for bigger files and resumable downloads on slow connections. Our review: /apps/1dm-browser-video-download/.\n6. How status savers work: view the status in WhatsApp first, then open the saver app — it reads the already-viewed status from your phone's storage. If a status does not appear, you probably have not viewed it yet.\n7. Stay safe: install only from the official Google Play listings linked on each review page, never from APK sites. No status saver is affiliated with WhatsApp or Meta, and you should always ask before reposting someone else's status."
+   "slug": "best-status-saver-apps-pakistan-2026",
+   "title": "Best Status Saver Apps in Pakistan 2026"
   },
   {
-   "slug": "best-micro-task-earning-apps-pakistan-2026",
-   "title": "Best Micro Task Earning Apps in Pakistan 2026",
+   "content": "1. DarePK Worker — Pakistan's own micro-task marketplace: surveys, photo checks and data tasks, no joining fee, withdraw to JazzCash or Easypaisa from Rs 100. Our review: /apps/darepk-worker/.\n2. Toloka: Earn online — AI-training micro-tasks like labelling and answer checking, paid via Payoneer; good if your English is decent. Our review: /apps/toloka-earn-online/.\n3. Freecash: Earn Money — offers, games and surveys with multiple payout options; check which methods actually work from Pakistan before grinding. Our review: /apps/freecash-earn-money/.\n4. Google Opinion Rewards — tiny but reliable: short surveys paid as Google Play credit, perfect for buying apps and games. Our review: /apps/google-opinion-rewards/.\n5. Markaz — not micro-tasks but reselling: share products on WhatsApp, keep the profit, withdraw to JazzCash or Easypaisa. Our review: /apps/markaz/.\n6. PomPak – Learn to Earn — financial-literacy lessons with small rewards; mainly a learning app, backed by a serious programme. Our review: /apps/pompak-learn-to-earn/.\n7. The golden rule: if an earning app asks for a deposit, joining fee or 'activation' payment, it is not earning — it is a risk. Legitimate apps pay you; you never pay them first.\n8. Set expectations: micro-tasks are pocket money, not a salary. Use spare time, withdraw as soon as you hit the minimum, and never share your CNIC or wallet PIN with any app or 'agent'.",
    "excerpt": "Earn small amounts from surveys, micro-tasks and offers with no investment — the legitimate apps that pay Pakistanis via JazzCash, Easypaisa or Payoneer.",
-   "content": "1. DarePK Worker — Pakistan's own micro-task marketplace: surveys, photo checks and data tasks, no joining fee, withdraw to JazzCash or Easypaisa from Rs 100. Our review: /apps/darepk-worker/.\n2. Toloka: Earn online — AI-training micro-tasks like labelling and answer checking, paid via Payoneer; good if your English is decent. Our review: /apps/toloka-earn-online/.\n3. Freecash: Earn Money — offers, games and surveys with multiple payout options; check which methods actually work from Pakistan before grinding. Our review: /apps/freecash-earn-money/.\n4. Google Opinion Rewards — tiny but reliable: short surveys paid as Google Play credit, perfect for buying apps and games. Our review: /apps/google-opinion-rewards/.\n5. Markaz — not micro-tasks but reselling: share products on WhatsApp, keep the profit, withdraw to JazzCash or Easypaisa. Our review: /apps/markaz/.\n6. PomPak – Learn to Earn — financial-literacy lessons with small rewards; mainly a learning app, backed by a serious programme. Our review: /apps/pompak-learn-to-earn/.\n7. The golden rule: if an earning app asks for a deposit, joining fee or 'activation' payment, it is not earning — it is a risk. Legitimate apps pay you; you never pay them first.\n8. Set expectations: micro-tasks are pocket money, not a salary. Use spare time, withdraw as soon as you hit the minimum, and never share your CNIC or wallet PIN with any app or 'agent'."
+   "slug": "best-micro-task-earning-apps-pakistan-2026",
+   "title": "Best Micro Task Earning Apps in Pakistan 2026"
   },
   {
-   "slug": "best-phone-backup-storage-apps-pakistan-2026",
-   "title": "Best Phone Backup & Storage Apps in Pakistan 2026",
+   "content": "1. Google One — start here: it backs up photos, contacts and messages into your free 15 GB Google storage and shows whether Drive, Gmail or Photos is filling it. Our review: /apps/google-one/.\n2. Google Photos — automatic photo and video backup that frees space on your phone once copies are safely uploaded. Our review: /apps/google-photos/.\n3. Google Drive — keep documents, CNIC scans, CVs and receipts in the cloud, reachable from any phone or computer. Our review: /apps/google-drive/.\n4. Files by Google — finds duplicate photos, huge videos and junk files so backups stay small and fast on slow connections. Our review: /apps/files-by-google/.\n5. Zapya - File Transfer — move everything to a new phone over Wi-Fi without internet, useful when upgrading or handing a phone to family. Our review: /apps/zapya-file-transfer/.\n6. The WhatsApp rule: chat backups fail when Google storage is full, so check Google One monthly and delete old forwarded videos before they block your backup.\n7. Back up on Wi-Fi while charging, ideally overnight — a half-finished backup on mobile data helps nobody and eats your bundle.\n8. Never trust one copy: cloud backup plus an occasional copy to a laptop or memory card means a lost phone is an inconvenience, not a disaster.",
    "excerpt": "Protect family photos, chats and contacts before your phone is lost or breaks — the free backup and storage apps that actually work in Pakistan, and how to stop 'storage full' for good.",
-   "content": "1. Google One — start here: it backs up photos, contacts and messages into your free 15 GB Google storage and shows whether Drive, Gmail or Photos is filling it. Our review: /apps/google-one/.\n2. Google Photos — automatic photo and video backup that frees space on your phone once copies are safely uploaded. Our review: /apps/google-photos/.\n3. Google Drive — keep documents, CNIC scans, CVs and receipts in the cloud, reachable from any phone or computer. Our review: /apps/google-drive/.\n4. Files by Google — finds duplicate photos, huge videos and junk files so backups stay small and fast on slow connections. Our review: /apps/files-by-google/.\n5. Zapya - File Transfer — move everything to a new phone over Wi-Fi without internet, useful when upgrading or handing a phone to family. Our review: /apps/zapya-file-transfer/.\n6. The WhatsApp rule: chat backups fail when Google storage is full, so check Google One monthly and delete old forwarded videos before they block your backup.\n7. Back up on Wi-Fi while charging, ideally overnight — a half-finished backup on mobile data helps nobody and eats your bundle.\n8. Never trust one copy: cloud backup plus an occasional copy to a laptop or memory card means a lost phone is an inconvenience, not a disaster."
+   "slug": "best-phone-backup-storage-apps-pakistan-2026",
+   "title": "Best Phone Backup & Storage Apps in Pakistan 2026"
+  },
+  {
+   "content": "1. OLX Pakistan — the biggest classified marketplace in the country: the most buyers for mobiles, cars, property and household items, so most ads sell fastest here. Our review: /apps/olx-pakistan/.\n2. Zama Shops — a growing Pakistani alternative with verified sellers, in-app voice chat, Easypaisa and JazzCash payments, plus referral rewards for inviting users. Our review: /apps/zama-shops-buy-sell-pakistan/.\n3. PakWheels — the specialist for used cars and bikes, with price guides and inspection services when the purchase is big. Our review: /apps/pakwheels/.\n4. Zameen — the property specialist for plots, houses and rentals when you are buying or selling real estate, not small items. Our review: /apps/zameen/.\n5. Markaz — different model: instead of selling your own items, resell catalogue products on WhatsApp and keep the profit, withdrawn to JazzCash or Easypaisa. Our review: /apps/markaz/.\n6. Price your item honestly: check five similar ads first, take clear photos in daylight, and mention faults upfront — honest ads sell faster and avoid arguments at the meeting.\n7. Stay safe: never send advance payment to an unverified seller, never share your wallet PIN or OTP, meet in a public place, and check the item fully before paying.\n8. Install only from the official Google Play listings linked on each review page — fake classified apps and APK sites are a common scam route in Pakistan.",
+   "excerpt": "Sell a phone, bike or sofa, or hunt for a used bargain — the classified and buy-sell apps Pakistanis actually use, and how to deal safely with strangers.",
+   "slug": "best-classified-buy-sell-apps-pakistan-2026",
+   "title": "Best Classified & Buy-Sell Apps in Pakistan 2026"
   }
  ]
 }
