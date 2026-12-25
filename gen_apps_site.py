@@ -60,11 +60,19 @@ def head(title, desc, canon, og_img=None):
 <meta property="og:title" content="{h.escape(title)}" />
 <meta property="og:description" content="{h.escape(desc)}" />
 <meta property="og:url" content="{canon}" />
+<meta property="og:image" content="{og_img or MAIN + '/assets/logo.png'}" />
 {STYLE}
 </head>
 <body>
 <div class="wrap">
-<a class="back" href="{BASE}/">📱 App Ustaad</a> <span class="meta">· by <a href="{MAIN}/">Mobile Ustaad</a></span>
+<nav style="display:flex;flex-wrap:wrap;gap:14px;align-items:center">
+<a class="back" href="{BASE}/" style="margin:12px 0">📱 App Ustaad</a>
+<a href="{BASE}/categories/gaming/">Games</a>
+<a href="{BASE}/categories/finance/">Finance</a>
+<a href="{BASE}/categories/utilities/">Utilities</a>
+<a href="{BASE}/guides/best-earning-apps-pakistan/">Guides</a>
+<span class="meta">by <a href="{MAIN}/">Mobile Ustaad</a></span>
+</nav>
 """
 
 FOOT = f"""<footer><p>App Ustaad · Safe Android apps for Pakistan · All downloads via official Google Play Store links only. We never host APK files.</p>
@@ -79,13 +87,13 @@ def _icon_file(slug):
 def app_icon(name, slug):
     # Official app icon when available (user feedback 2026-10-13: no fake-looking tiles)
     if os.path.exists(_icon_file(slug)):
-        return f'<img class="appic" src="/assets/app-icons/{h.escape(slug)}.png" alt="{h.escape(name)} icon" loading="lazy" />'
+        return f'<img class="appic" src="/assets/app-icons/{h.escape(slug)}.png" alt="{h.escape(name)} icon" width="72" height="72" loading="lazy" />'
     return f'<div class="appic">{h.escape(name[0].upper())}</div>'
 
 def card_icon(a, fallback_emoji):
     # Official app icon on cards when available, else the emoji fallback
     if os.path.exists(_icon_file(a['slug'])):
-        return f'<img class="icimg" src="/assets/app-icons/{h.escape(a["slug"])}.png" alt="{h.escape(a["name"])}" loading="lazy" />'
+        return f'<img class="icimg" src="/assets/app-icons/{h.escape(a["slug"])}.png" alt="{h.escape(a["name"])}" width="44" height="44" loading="lazy" />'
     return h.escape(fallback_emoji)
 
 def play_url(pkg):
@@ -106,22 +114,45 @@ def home(apps, cats, guides):
     gcards = ''.join(
         f'<a class="card" href="{BASE}/guides/{g["slug"]}/"><div class="ic">📖</div><b>{h.escape(g["title"])}</b><div class="d">{h.escape(g["excerpt"])}</div></a>'
         for g in guides)
+    ld = {"@context": "https://schema.org", "@type": "WebSite",
+          "name": "App Ustaad", "url": BASE + '/',
+          "publisher": {"@type": "Organization", "name": "Mobile Ustaad"}}
     return (head('Best Android Apps in Pakistan 2026 | App Ustaad',
                  'Safe, reviewed Android apps for Pakistan — games, video editors, finance apps and more. Official Play Store links only.',
-                 BASE + '/') +
+                 BASE + '/')
+            .replace('</head>', f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n</head>') +
         f'<div class="hero"><h1>📱 App Ustaad</h1><p class="tag">Hand-picked Android apps for Pakistan — reviewed, safe, and linked only to the official Google Play Store. No APKs, ever.</p></div>'
         f'<h2>Categories</h2><div class="grid">{catcards}</div>'
         f'<h2>Featured Apps</h2><div class="grid">{cards}</div>'
         f'<h2>Guides</h2><div class="grid">{gcards}</div>' + FOOT)
 
 def category_page(c, apps):
+    members = [a for a in apps if a['category'] == c['slug']]
     cards = ''.join(
         f'<a class="card" href="{BASE}/apps/{a["slug"]}/"><div class="ic">{card_icon(a, "📲")}</div><b>{h.escape(a["name"])}</b><div class="d">{h.escape(a["developer"])}</div></a>'
-        for a in apps if a['category'] == c['slug'])
+        for a in members)
+    names = ', '.join(a['name'] for a in members[:6])
+    intro = (f'<p>We currently review {len(members)} {h.escape(c["name"].lower())} apps for Pakistani users'
+             + (f', including {h.escape(names)}' if names else '') +
+             '. Each review explains what the app does, who it suits, its honest pros and cons, '
+             'and any safety warning that matters in Pakistan — such as stranger contact, unrealistic '
+             'earning claims, or heavy data and storage use on budget phones. Ratings and install counts '
+             'in reviews are as listed on Google Play when reviewed, so check the current listing before '
+             'deciding. Every download button on App Ustaad goes to the official Google Play Store '
+             'listing only; we never host APK files, because sideloaded files are the most common route '
+             'for Android malware in Pakistan. Before installing, check the developer name, permissions '
+             'and Data safety section on the Play Store page, and be wary of clone apps with similar '
+             'names and very few reviews.</p>')
+    ld = {"@context": "https://schema.org", "@type": "ItemList",
+          "name": f'{c["name"]} Apps in Pakistan',
+          "itemListElement": [{"@type": "ListItem", "position": i + 1,
+                               "url": f'{BASE}/apps/{a["slug"]}/', "name": a['name']}
+                              for i, a in enumerate(members)]}
     return (head(c.get('seo_title') or f'{c["name"]} Apps in Pakistan | App Ustaad',
-                 c.get('seo_description') or c['description'], f'{BASE}/categories/{c["slug"]}/') +
+                 c.get('seo_description') or c['description'], f'{BASE}/categories/{c["slug"]}/')
+            .replace('</head>', f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n</head>') +
         f'<div class="cathead"><div class="ic">{c["icon"]}</div><h1>{h.escape(c["name"])} Apps</h1></div><p class="tag">{h.escape(c["description"])}</p>'
-        f'<div class="grid">{cards}</div>' + FOOT)
+        + intro + f'<div class="grid">{cards}</div>' + FOOT)
 
 CONTACT_EMAIL = 'shoaibhashmi263@gmail.com'  # already public on mobileustaad.com/contact
 
@@ -132,11 +163,11 @@ def app_title(a):
     if a.get('seo_title'):
         return a['seo_title']
     return _pick(a['slug'], [
-        f'{a["name"]} for Android — Review & Download | App Ustaad',
-        f'{a["name"]} App Download in Pakistan — Review | App Ustaad',
-        f'{a["name"]} Android App Review & Play Store Link | App Ustaad',
-        f'{a["name"]} for Android: Features, Pros & Cons | App Ustaad',
-        f'{a["name"]} App Review for Pakistan — Safe Download | App Ustaad',
+        f'{a["name"]} App Review in Pakistan | App Ustaad',
+        f'{a["name"]} Download in Pakistan | App Ustaad',
+        f'{a["name"]} Android App Review | App Ustaad',
+        f'{a["name"]} for Android: Pros & Cons | App Ustaad',
+        f'{a["name"]} App — Safe Download | App Ustaad',
     ])
 
 def app_desc(a, c):
@@ -168,7 +199,7 @@ def app_page(a, cats, apps):
           "applicationCategory": c['name'], "author": {"@type": "Organization", "name": a['developer']},
           "url": f'{BASE}/apps/{a["slug"]}/',
           "installUrl": play_url(a['package'])}
-    og = f'<meta property="og:image" content="{BASE}/assets/app-icons/{h.escape(a["slug"])}.png" />\n' if os.path.exists(_icon_file(a['slug'])) else ''
+    og = f'{BASE}/assets/app-icons/{a["slug"]}.png' if os.path.exists(_icon_file(a['slug'])) else None
     note = CLAIM_NOTE if CLAIM_RE.search(a['review'] + ' ' + ' '.join(a['features'])) else ''
     related = [x for x in apps if x['category'] == a['category'] and x['slug'] != a['slug']][:4]
     rel = ''
@@ -177,8 +208,8 @@ def app_page(a, cats, apps):
             f'<a class="card" href="{BASE}/apps/{x["slug"]}/"><div class="ic">{card_icon(x, c["icon"])}</div><b>{h.escape(x["name"])}</b><div class="d">{h.escape(x["developer"])}</div></a>'
             for x in related)
         rel = f'<h2>More {h.escape(c["name"])} Apps</h2><div class="grid">{cards}</div>'
-    return (head(app_title(a), app_desc(a, c), f'{BASE}/apps/{a["slug"]}/')
-        .replace('</head>', f'{og}<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n</head>') +
+    return (head(app_title(a), app_desc(a, c), f'{BASE}/apps/{a["slug"]}/', og_img=og)
+        .replace('</head>', f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n</head>') +
         f'{app_icon(a["name"], a["slug"])}<h1>{h.escape(a["name"])}</h1>'
         f'<p class="meta">By {h.escape(a["developer"])} · Category: <a href="{BASE}/categories/{c["slug"]}/">{h.escape(c["name"])}</a></p>'
         f'<p>{h.escape(a["review"])}</p>{note}'
@@ -200,8 +231,14 @@ def _linkify(text, apps_by_slug):
 def guide_page(g, apps_by_slug):
     steps = ''.join(f'<li>{_linkify(x.strip(), apps_by_slug)}</li>'
                     for x in g['content'].split('\n') if x.strip())
+    ld = {"@context": "https://schema.org", "@type": "Article",
+          "headline": g['title'], "description": g['excerpt'],
+          "url": f'{BASE}/guides/{g["slug"]}/',
+          "author": {"@type": "Organization", "name": "App Ustaad"},
+          "publisher": {"@type": "Organization", "name": "Mobile Ustaad"}}
     return (head(g.get('seo_title') or f'{g["title"]} | App Ustaad',
-                 g.get('seo_description') or g['excerpt'], f'{BASE}/guides/{g["slug"]}/') +
+                 g.get('seo_description') or g['excerpt'], f'{BASE}/guides/{g["slug"]}/')
+            .replace('</head>', f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n</head>') +
         f'<h1>{h.escape(g["title"])}</h1><p class="tag">{h.escape(g["excerpt"])}</p>'
         f'<ol class="steps">{steps}</ol>' + FOOT)
 
@@ -268,7 +305,10 @@ TRUST_PAGES = [
 ]
 
 def trust_page(slug, title, desc, h1, body):
-    return (head(title, desc, f'{BASE}/{slug}/') +
+    ld = {"@context": "https://schema.org", "@type": "WebPage",
+          "name": h1, "description": desc, "url": f'{BASE}/{slug}/'}
+    return (head(title, desc, f'{BASE}/{slug}/')
+            .replace('</head>', f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n</head>') +
             f'<h1>{h.escape(h1)}</h1>{body}' + FOOT)
 
 def main():
