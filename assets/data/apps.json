@@ -6099,6 +6099,74 @@
    ],
    "review": "Pure is a straightforward video downloader with an unusually honest listing: paste a supported link, check the preview, pick the quality the link actually offers and tap Download, with no account and no sign-up. It shows file sizes before saving, which helps when mobile data and storage are tight, offers an audio-only M4A option for talks and lessons, and runs up to three downloads at once with pause, cancel and notification progress. Finished videos land in a gallery folder as normal files you can play offline or share. The limits are stated plainly too: supported sites and qualities vary by source, private or protected videos may not work, and quality above 720p is open on the first day and afterwards unlocked for 24 hours with a rewarded ad, unless you buy the one-time purchase that removes ads. Like every downloader it shows ads, and it only makes sense for content you own or have permission to keep, such as your own posted clips, family videos or lessons. Pros: clean flow with preview and sizes, audio extraction, and no fake promises about every site. Cons: HD is gated behind ads after day one, and some links simply will not resolve. Best for saving your own content for offline viewing on weak signal. Respect copyright and each source's terms when you download.",
    "seo_title": "Pure Video Downloader & Saver App | App Ustaad"
+  },
+  {
+   "slug": "yougov-surveys-rewards",
+   "name": "YouGov - Surveys & Rewards",
+   "package": "com.yougov.mobile.online",
+   "developer": "YouGov PLC",
+   "category": "finance",
+   "features": [
+    "Opinion surveys on brands, politics and daily life",
+    "Points for every completed survey, tracked in the app",
+    "Rewards claimed inside the app at the local threshold",
+    "Pakistan is an official YouGov panel market",
+    "Optional YouGov Pulse study, only with your consent",
+    "Free to join, no deposit or activation fee"
+   ],
+   "review": "YouGov is the official app of the British market research company YouGov PLC, and Pakistan is one of its panel markets, which already puts it ahead of the many earning apps circulating on WhatsApp that have no real company behind them. The idea is simple: you complete your profile, wait for survey invitations matched to you, answer questions about brands, shopping, entertainment and public issues, and collect points that you exchange for rewards once you reach the threshold shown in your account. The honest catch for Pakistan is the payout route. Points are not cash, the local reward catalogue is only visible inside your own account, and PayPal does not offer receiving accounts here, so check exactly which gift cards or vouchers your account offers before investing weeks of spare minutes. Survey supply is irregular, points build slowly, and the optional Pulse study asks for accessibility and VPN access, which you should only grant if you fully understand it. Pros: a genuine research firm, free to join with no deposit, and surveys that are usually more interesting than tap-to-earn tasks. Cons: slow points, an unclear local reward list, and long gaps between invitations. Best for patient students treating it as pocket money, never as income. Never pay anyone promising YouGov accounts or faster payouts; the real app never asks for money.",
+   "seo_title": "YouGov Surveys & Rewards App Pakistan | App Ustaad"
+  },
+  {
+   "slug": "mjunoon-live-tv-news",
+   "name": "mjunoon: Live TV, News",
+   "package": "com.convex.mjunoon.TV",
+   "developer": "Convex Interactive Pvt Limited",
+   "category": "entertainment",
+   "features": [
+    "Licensed live Pakistani TV and radio channels, free",
+    "News, entertainment, regional and religious channels",
+    "Turkish dramas dubbed in Urdu on channels like TV One",
+    "Kids, music and movie channels in one guide",
+    "Optional Plus tier: ad-free with 7-day rewind",
+    "Plus listed at Rs 25/week, Rs 99/month, Rs 999/year"
+   ],
+   "review": "mjunoon is a Pakistani live TV app from Convex Interactive that bundles licensed channels into one free guide, which makes it a sensible legal alternative to the random live-TV APKs shared in Facebook groups. The line-up leans local: news channels such as Samaa, Abb Takk and GNN, entertainment like TV One and Urdu 1 with Turkish serials dubbed in Urdu, regional Sindhi, Pashto and Punjabi stations, religious channels including Madani Channel, plus kids and music options and a few international news feeds. Watching is free with ads, and the optional Plus tier, listed on the Play Store at Rs 25 a week, Rs 99 a month or Rs 999 a year with a short free trial, removes in-app ads and adds seven-day rewind, though ads inside the channel feed itself remain. Most content is restricted to Pakistan, channel availability changes with licensing, and live streams will buffer on weak mobile data, so Wi-Fi or a good 4G signal matters. Pros: genuinely free legal channels, a strong regional mix other apps skip, and a cheap Plus tier in rupees. Cons: ads on the free plan, a dated interface, and sports rights that come and go by season. Best for households replacing a second TV with a phone, especially for news and Urdu-dubbed dramas.",
+   "seo_title": "mjunoon Live TV App Pakistan Free | App Ustaad"
+  },
+  {
+   "slug": "shoq-live-tv-ptcl",
+   "name": "SHOQ - Live TV, News, Sports",
+   "package": "com.parsifal.shoq",
+   "developer": "Pakistan Telecommunication Company Limited",
+   "category": "entertainment",
+   "features": [
+    "PTCL streaming: live TV, news, sports and dramas",
+    "Pakistani favourites plus movies and K-dramas",
+    "Download and watch offline",
+    "Full HD streaming at no extra cost",
+    "Parental controls for younger viewers",
+    "Register up to 5 devices, stream on multiple screens"
+   ],
+   "review": "SHOQ is PTCL's own streaming app, and it makes the most sense for people who already have a PTCL connection, because Shoq TV is bundled with many Flash Fiber and broadband packages at no extra cost. Inside you get live Pakistani channels, news and sports, local dramas, movies, series and Korean dramas, with downloads for offline viewing, full HD playback and parental controls, and you can register several devices for the family. If you are not a PTCL customer you can still subscribe on its own, with app plans reported around Rs 300 a month for Premium before tax, payable through a PTCL bill, Ufone balance or an MDN account number paid via Easypaisa or JazzCash, plus cheaper Lite, weekly and daily options. Check the current price inside the app before paying, because PTCL's own pages have shown different figures. The app line-up is smaller than the Shoq TV box channel list, and users have reported some sports channels missing or not playing at times. Pros: one legal app for live TV and on-demand shows, offline downloads, and no extra cost on many PTCL packages. Cons: it is a paid service rather than free, and the channel bouquet changes. Best for PTCL households who want TV on phones and tablets around the home.",
+   "seo_title": "SHOQ PTCL Live TV App Pakistan | App Ustaad"
+  },
+  {
+   "slug": "perfect365-soreal-ai",
+   "name": "Perfect365 SoReal AI",
+   "package": "com.perfect365.ai",
+   "developer": "Perfect365, Inc.",
+   "category": "photography",
+   "features": [
+    "One-tap AI selfie enhancement with face detection",
+    "AI avatars in glam, night-out, warrior and more styles",
+    "AI effects: magazine, movie poster, neon, golden hour",
+    "Virtual makeup with accurate feature placement",
+    "Copy a filter look from another photo",
+    "Made for Instagram, TikTok, Facebook and Snapchat posts"
+   ],
+   "review": "Perfect365 SoReal AI is the AI selfie and avatar maker from the team behind the long-running Perfect365 makeup app, aimed squarely at the Snapchat and TikTok look. One tap enhances a selfie using face detection, and the AI avatar styles turn a single photo into glam, night-out, fresh or warrior portraits, while effects such as magazine covers, movie posters, neon lights and golden hour give ready-made posts for Instagram, WhatsApp status and Facebook. The virtual makeup placement is the strongest part, because the original app was built for exactly that, and you can copy a filter style from a photo you like instead of hunting through menus. The catches are familiar for this category: the best avatar packs and effects sit behind a subscription, so read every payment screen and cancel trials in the Play Store if you do not want to pay, and your photos are processed online, so avoid uploading sensitive family pictures. Results also depend on a clear, front-facing photo; blurry group shots produce strange faces. Pros: polished makeup and avatar results, fast one-tap flow, and effects matched to current social trends. Cons: subscription pressure and online photo processing. Best for profile pictures and status posts when you want the Snapchat style without a Snapchat account.",
+   "seo_title": "Perfect365 SoReal AI Selfie App | App Ustaad"
   }
  ],
  "categories": [
@@ -6475,6 +6543,12 @@
    "title": "Best Face Swap & AI Photo Apps in Pakistan 2026",
    "excerpt": "Face swap clips and AI selfies are everywhere on Pakistani TikTok and WhatsApp. Here are the apps worth installing, what each one does best, and the subscription traps to avoid.",
    "content": "1. Reface — best for viral face swap videos: one clear selfie drops your face into trending scenes, dance templates and movie moments, and the newer AI tools add hairstyle try-on and headshots. The catch is the weekly subscription, so read every payment screen and stay on the free tier unless you truly want to pay. Our review: /apps/reface-face-swap-editor/.\n2. FaceApp — best for age and style filters: the long-running favourite for old-age, young and hairstyle transformations of a single portrait. Results are polished, but the best filters sit behind a subscription and photos are processed online, so avoid uploading sensitive family pictures. Our review: /apps/faceapp/.\n3. Hypic — best free photo editor with AI effects: from the CapCut team, built for editing selfies after you take them, with trendy filters, makeup and natural retouching with an intensity slider. A good pick if you want the Snapchat look on photos already in your gallery. Our review: /apps/hypic/.\n4. B612 — best live selfie camera: real-time beauty filters, AR stickers and effects while you shoot, closer to Snapchat than to an editor. Works well on mid-range phones and needs no social account. Our review: /apps/b612-ai-photo-video-editor/.\n5. SNOW — best for AR stickers and AI profile images: a camera app with face filters and AI-generated profile pictures that suit WhatsApp and Instagram display photos. Check which effects are free before building a whole set. Our review: /apps/snow-ai-profile/.\n6. PICNIC — best for outdoor photos: its AI swaps a washed-out, hazy sky for a clean blue or sunset one, which fixes the most common problem in Pakistani rooftop and park photos, and its templates suit Instagram carousels. Our review: /apps/picnic-ai-editor-sky-filter/.\n7. AirBrush — best for gentle retouching: skin smoothing, blemish removal and makeup tools that keep faces looking like themselves, useful for profile and CV photos. Keep the strength moderate so results stay believable. Our review: /apps/airbrush-face-photo-editor/.\nSafety rules before you install any of them — only download from the official Google Play links in our reviews, never from APK sites; check whether a trial converts into a weekly charge and cancel it the same day if you will not pay; remember your face photo is usually uploaded to a server for AI processing, so read the privacy section; and never face-swap another person into a clip without their permission, because sharing it can cause real harm and legal trouble in Pakistan."
+  },
+  {
+   "slug": "best-paid-survey-apps-pakistan-2026",
+   "title": "Best Paid Survey Apps in Pakistan 2026",
+   "excerpt": "Real survey panels that accept Pakistanis, how each one actually pays, and the deposit scams to delete on sight.",
+   "content": "Paid surveys will never replace a salary, but a few genuine research panels do accept Pakistan and pay small amounts for spare minutes. These are the ones with a real company, a Play Store listing and no deposit. 1. MOBROG — best overall: a German research firm with a Pakistan panel, the reward shown in cash before each survey and withdrawal from around $5 via Skrill, bank or vouchers; PayPal does not receive money in Pakistan, so plan your payout route first. Our review: /apps/mobrog-paid-surveys/. 2. YouGov — best for interesting questions: the British research company's app pays points for opinion surveys on brands and public issues; check the reward catalogue inside your own account before counting on any payout. Our review: /apps/yougov-surveys-rewards/. 3. AttaPoll — best for short phone surveys: quick surveys and offers in one app, though whether Pakistani accounts can cash out smoothly should be tested with a small first withdrawal. Our review: /apps/attapoll-surveys/. 4. Premise — best if you are already out of the house: paid field tasks such as price checks and photos, but confirm live paid tasks exist in your city before travelling for one. Our review: /apps/premise-earn-money-tasks/. Honest rules for all of them: screening questions can reject you partway with no reward, invitations come in bursts, and balances build slowly, so treat this as pocket money. Delete any app that asks for a deposit, activation fee or upgrade payment before withdrawal, never pay anyone selling survey accounts or referrals, and use a separate email for panels so invitations do not bury your main inbox."
   }
  ]
 }
